@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495.27559055118115" height="177" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 177" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495.27559055118115" height="177"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-177)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="495.27559055118115" height="177" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,94%,90%); fill-rule: evenodd;"/>
+			<rect x="0" y="173" width="495.27559055118115" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="18" y="153" style="font-family: SansB; font-size: 13px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,306) scale(1,-1)">52% dei casi chiusi</text>
+			<text x="18" y="137" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,274) scale(1,-1)">Controversie extragiudiziali • primo semestre 2025</text>
+			<rect x="18" y="79" width="459" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(84%,85%,85%); fill-rule: evenodd;"/>
+			<rect x="18" y="79" width="238.68" height="22" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,41%,43%); fill-rule: evenodd;"/>
+			<text x="27" y="86" style="font-family: SansB; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,172) scale(1,-1)">52% — decisioni ribaltate</text>
+			<text x="397.82" y="86" style="font-family: Sans; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,172) scale(1,-1)">48% — altri esiti</text>
+			<text x="18" y="61" style="font-family: Sans; font-size: 10px;fill: rgb(13%,18%,22%); stroke:none;" transform="translate(0,122) scale(1,-1)">Oltre 1.800 controversie esaminate sulle tre piattaforme indicate.</text>
+			<text x="18" y="44" style="font-family: SansB; font-size: 9px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,88) scale(1,-1)">La percentuale si riferisce ai casi chiusi, non al totale delle moderazioni.</text>
+			<text x="18" y="12" style="font-family: Sans; font-size: 8px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,24) scale(1,-1)">Fonte: Commissione europea, 17.02.2026 (P53-S12).</text>
+			<text x="455.44062961368115" y="10" style="font-family: SerifI; font-size: 10px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,20) scale(1,-1)">Terzi</text>
+		</g>
+	</g>
+</svg>

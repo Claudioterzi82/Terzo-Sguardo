@@ -1,0 +1,28 @@
+IL DIRITTO ALL’INEDITO — PROMPT PRONTI PER NOTEBOOKLM
+Terzo Sguardo Cultura · Un format di Claudio Terzi
+29 novembre 2026
+
+PRIMA DI INCOLLARE
+Aggiungi come fonte Il_diritto_all_inedito_Testo_NotebookLM.txt oppure il PDF illustrato. Il TXT contiene l’articolo integrale; non occorre riscriverlo. La guida e il copione sono complementi distinti. Seleziona le fonti pertinenti al tipo di lavoro che chiedi.
+
+PROMPT A — SPIEGAMI L’ARTICOLO
+
+Spiegami in italiano «Il diritto all’inedito», un saggio di Terzo Sguardo Cultura, format di Claudio Terzi, elaborato con Raffaello, voce editoriale IA. Parti dalla scena del bar e dal gesto del barista che posa la tazza. Accompagnami attraverso tutti i passaggi dell’articolo: utilità della memoria, rischio di trasformare il passato in un confine, fatica della supervisione, distinzione fra scopo ed esecuzione, facoltà di restare uguali, memoria ospitale e possibilità di dissentire nel coro. Collega ogni passaggio al precedente e spiega perché conduce alla domanda finale.
+
+Usa un linguaggio chiaro e coinvolgente. Tratta la tesi come una proposta etica e culturale: il “diritto” del titolo non è una norma giuridica descritta dal testo. La scena del bar è immaginaria e la sedia libera è una metafora. Distingui citazioni letterali, parafrasi ed eventuali nuovi esempi immaginari. Non aggiungere statistiche, studi, biografie o opinioni attribuite a persone non presenti nelle fonti. Affronta almeno due obiezioni serie, senza risolverle con frasi generiche. Per i passaggi fondamentali indica il riferimento alla fonte. Concludi con tre domande aperte per aiutarmi a formulare la mia posizione.
+
+PROMPT B — DIALOGO AUDIO A DUE VOCI
+
+Crea un approfondimento audio in italiano su «Il diritto all’inedito», per Terzo Sguardo Cultura. Presentalo come “Un format di Claudio Terzi, elaborato con Raffaello, voce editoriale IA”. Cerca una durata orientativa di 10–15 minuti, lasciando spazio a pause e obiezioni: è un obiettivo narrativo, non un minutaggio da dichiarare se non è stato misurato.
+
+Le due voci devono avere funzioni diverse. La prima conduce il racconto e chiarisce i collegamenti; la seconda fa domande concrete e mette alla prova la tesi. Entrambe possono correggersi. Apri con «Il solito?» e con «Oggi no», spiegando che si tratta della scena immaginaria del saggio. Attraversa tutte le sei sezioni nell’ordine dell’articolo, conservando il valore dell’aiuto e della memoria, il problema della supervisione continua e la libertà di mantenere le proprie abitudini. Spiega “memoria ospitale” con l’immagine della sedia libera. Riporta fedelmente la frase dell’OltreCanto e chiarisci che è un principio poetico. Torna infine al bar e lascia risuonare la domanda conclusiva.
+
+Sostieni una conversazione naturale, senza adulare l’autore e senza imitare personaggi reali. Evita di trasformare ogni turno in una conferma del precedente. Non inventare dati, esperimenti, citazioni o funzioni tecniche già operative. Se aggiungi un esempio, dichiaralo immaginario. Distingui il ragionamento del saggio da ciò che è documentato nelle fonti. La parola “diritto” è usata in senso etico, non come una legge vigente. Non presentare la tesi come una scoperta scientifica. Il risultato è un adattamento didattico: non annunciarlo come lettura integrale parola per parola.
+
+PROMPT C — METTI ALLA PROVA LA TESI
+
+Esamina «Il diritto all’inedito» con rispetto e rigore. Formula la sua tesi centrale, poi tre obiezioni diverse: il costo della supervisione, l’utilità delle previsioni e il rischio di imporre la novità. Per ciascuna, ricostruisci la risposta che il testo offre, cita il passaggio pertinente e indica quale questione rimane aperta. Proponi infine un piccolo scenario d’uso immaginario che permetta di osservare la differenza fra una preferenza correggibile e una descrizione rigida. Non attribuire questo scenario a un esperimento realmente effettuato. Concludi con sei domande aperte, non con un voto all’autore.
+
+PROMPT D — CONVERSAZIONE DI STUDIO, UNA DOMANDA ALLA VOLTA
+
+Aiutami a comprendere «Il diritto all’inedito». Fammi una sola domanda aperta alla volta, seguendo l’ordine dell’articolo. Aspetta la mia risposta prima di continuare. Dopo ogni risposta, restituisci il punto che ho colto, l’eventuale distinzione da precisare e una breve citazione pertinente della fonte. Se propongo una lettura diversa, confrontala con il testo senza fingere che l’articolo dica ciò che non dice. Accompagnami fino alla domanda finale, lasciando a me la conclusione personale.

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Terzo Sguardo · Подкасты (Русский)</title>
+    <link>https://terzosguardo.com/ru/podcast/</link>
+    <description>Редакционные обсуждения и полные статьи с иллюстрациями и источниками.</description>
+    <language>ru-RU</language>
+    <atom:link href="https://terzosguardo.com/ru/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Claudio Terzi</itunes:author>
+    <itunes:summary>Редакционные обсуждения и полные статьи с иллюстрациями и источниками.</itunes:summary>
+    <itunes:image href="https://terzosguardo.com/assets/podcast-cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Куба после удара. Может ли разговор о воде вернуть стороны за стол переговоров?</title>
+      <link>https://terzosguardo.com/ru/notizie/cuba-28-dicembre-2026/</link>
+      <guid isPermaLink="false">terzosguardo:ru-cuba-20261228</guid>
+      <description>Дональд Трамп заявил The Wall Street Journal, что Вашингтон не стремится нанести новый удар в ближайшее время. Страны Карибского бассейна предложили посредничество. Первым шагом могла бы стать доставка запчастей для водопровода Гаваны. Диалог с голосами ИИ · Sound</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:49 GMT</pubDate>
+      <itunes:author>Claudio Terzi</itunes:author>
+      <enclosure url="https://terzosguardo.com/ascolto/cuba28/ru.mp3" length="910964" type="audio/mpeg" />
+      <itunes:duration>66</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Падший ангел · Обсуждение NotebookLM, а не полное чтение текста</title>
+      <link>https://terzosguardo.com/ru/leggi/angelo-caduto/</link>
+      <guid isPermaLink="false">terzosguardo:ru-angelo-caduto</guid>
+      <description>Свет, оставшийся в ране. Взгляд Кабанеля: слеза, тело, крылья. Обсуждение NotebookLM, а не полное чтение текста</description>
+      <enclosure url="https://terzosguardo.com/media/angelo-caduto/ru-eb82a83cd05c.m4a" length="11567979" type="audio/mp4" />
+      <itunes:duration>948</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-11-17 — IL TERZO SGUARDO — Последствия прежде лозунгов · Обсуждение NotebookLM, а не полное чтение текста</title>
+      <link>https://terzosguardo.com/ru/leggi/news-2026-11-17/</link>
+      <guid isPermaLink="false">terzosguardo:ru-news-2026-11-17</guid>
+      <description>Миграция, воздушное пространство, диагностика, ИИ и труд, психическое здоровье: пять решений и их проверяемые последствия. Обсуждение NotebookLM, а не полное чтение текста</description>
+      <enclosure url="https://terzosguardo.com/media/news-2026-11-17/ru-eb33837694b5.m4a" length="9574290" type="audio/mp4" />
+      <itunes:duration>784</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

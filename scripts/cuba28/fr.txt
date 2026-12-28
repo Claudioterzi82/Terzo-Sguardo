@@ -1,0 +1,46 @@
+title|Cuba après la frappe américaine. Et si le dialogue reprenait autour de l’eau ?
+short|La Havane après la frappe. La proposition des Caraïbes
+deck|Donald Trump a confié au Wall Street Journal que Washington ne cherchait pas à frapper de nouveau dans l’immédiat. Les pays des Caraïbes ont offert leur médiation. Acheminer des pièces de rechange pour le réseau d’eau de La Havane pourrait être un premier objectif.
+date|28 décembre 2026
+clock|Dernière vérification · Bruxelles {B} · La Havane {H}
+news|Actualités
+by|Claudio Terzi avec Raffaello · R³∞
+audio|Écouter la conversation
+audionote|Deux voix générées par IA en français · Sound
+download|Télécharger
+past|L’enquête du 27 décembre
+alt|Un avion en papier journal en équilibre sur un verre d’eau, face au port de La Havane.
+cap|Un verre d’eau face à la baie. Illustration symbolique signée Terzi.
+lead|À 4 h 36, heure cubaine, le Wall Street Journal a publié une réponse de Donald Trump. Après le raid américain sur le port de La Havane, d’autres frappes étaient-elles imminentes ? Le président a déclaré que Washington ne le souhaitait pas, tout en prévenant qu’une riposte cubaine pourrait changer la donne. [16]
+local|Une minute plus tard, alors qu’arrivaient les premières images de la fumée au-dessus du port, la compagnie d’électricité de La Havane a diffusé un avis. Elle teste un service qui prévient les habitants par téléphone de l’état de leur ligne électrique. À 4 h 38, un autre message signalait une coupure à Casino Deportivo pour des travaux sur les lignes. [1][2][3]
+reply|Les habitants du quartier ont besoin de savoir quand le courant reviendra. De part et d’autre du détroit, les dirigeants ont besoin de savoir qui appeler avant de prendre leur prochaine décision.
+h1|Une nuit sur le port
+p11|Les États-Unis ont frappé La Havane dans la nuit de dimanche à lundi. Donald Trump a déclaré avoir ordonné une attaque contre une installation militaire et un chantier naval pour détruire un programme de drones et de missiles. Il a menacé Cuba d’une seconde attaque, plus lourde, si le pays passait à l’offensive. [4]
+p12|Des habitants de La Havane interrogés par le Wall Street Journal évoquent six explosions et des colonnes de fumée au-dessus de Casablanca, le quartier qui abrite le chantier naval. Sur une photographie d’Adalberto Roque pour l’AFP, on voit de la fumée s’élever d’un entrepôt derrière un navire. L’ampleur des dégâts et le bilan humain restent à établir. L’affirmation américaine selon laquelle toutes les armes offensives auraient été détruites reste à vérifier. [1][5]
+p13|Lors de sa première intervention sur la radio espagnole Cadena SER, l’ambassadeur cubain Marcelino Medina a dit attendre encore une confirmation de La Havane. Si les faits étaient avérés, a-t-il ajouté, l’attaque serait criminelle et injustifiée. À Washington, la représentante démocrate Pramila Jayapal, qui s’était rendue à Cuba en avril, a contesté la décision du président et attiré l’attention sur les risques pour les civils. [6][1]
+h2|Une offre qui a précédé les explosions
+p21|Dimanche 27 décembre, la Communauté des Caraïbes, ou CARICOM, a proposé de faciliter le dialogue entre les États-Unis et Cuba. Ses quinze membres ont des positions diverses sur la crise. Ils ont su proposer une médiation malgré leurs divergences sur les événements qui ont conduit à la situation actuelle. [7]
+p22|C’est un atout précieux. Un voisin capable de réunir autour d’une table des gouvernements divisés sur Cuba pourrait peut-être amener les deux capitales à s’entendre sur un point précis. Reste à savoir si les deux parties accepteront l’offre.
+p23|La Barbade, le Guyana, la Jamaïque et Trinité-et-Tobago ont établi des relations diplomatiques avec Cuba le même jour, le 8 décembre 1972. En mars dernier, le secrétariat de la CARICOM, à Georgetown, au Guyana, a annoncé qu’il préparait un envoi d’aide. Sur la liste, aux côtés du lait en poudre, figuraient des panneaux solaires, des batteries et des réservoirs d’eau. [8][9]
+pull|Entre une déclaration de paix et un verre plein, il y a un moteur, une pièce de rechange et quelqu’un qui doit pouvoir la livrer.
+h3|Ce qui a déjà fait ses preuves à La Havane
+p31|Le 24 décembre, la compagnie des eaux Aguas de La Habana a dressé un bilan. Fin août, plus de 577 000 habitants de la capitale avaient du mal à s’approvisionner en eau. En décembre, ils étaient environ 170 000, selon la compagnie. **Une baisse de près de 70 %**, avant la frappe. Ces deux estimations du même opérateur ne disent pas combien d’heures par jour l’eau coule dans chaque logement. [10][11]
+p32|Comment ont-ils fait ? Les techniciens ont modifié les raccordements électriques de certaines stations, remplacé des transformateurs, installé des groupes électrogènes, réparé des pompes et colmaté des fuites sur les conduites principales. Dans le quartier de Mulgoba, des habitants racontaient pourtant avoir passé le réveillon de Noël à faire la queue pour avoir de l’eau. C’est dans cet écart entre deux réalités que se dessine une priorité. [10][11]
+p33|Dimanche soir, à la Planta de Filtro, les pompes se sont arrêtées à 18 heures faute de courant. Elles ont redémarré à 21 heures. À Las Víboras, la distribution prévue a été annulée à la suite d’une panne de pompe à Palatino. Les deux incidents ont précédé l’attaque. Dans le premier cas, un groupe électrogène peut aider. Dans le second, avec toute l’électricité du monde, il faut encore réparer la pompe. [12][13][14]
+p34|Un projet prévoit aussi d’installer 200 mégawatts de puissance solaire pour alimenter les sites de captage de la capitale. Pour mesurer ce que cela changerait à l’échelle d’un quartier, nous aimerions connaître, en plus de la puissance installée, le nombre d’heures pendant lesquelles les pompes peuvent tourner quand le réseau électrique est en panne. [10]
+h4|Un précédent entre Washington et La Havane
+p41|Le 18 janvier 2017, les deux gouvernements ont signé un accord pour coordonner les opérations de recherche et de sauvetage en mer et dans les airs. Ce document ne suffit pas à établir si ces contacts fonctionnent encore aujourd’hui. Il rappelle que les deux administrations ont déjà su définir ensemble comment agir quand une vie dépend de la rapidité des secours. [15]
+p42|Un navire chargé de marchandises civiles pose d’autres questions qu’une opération de sauvetage. Il faut des garanties sur la destination du matériel, les conditions d’accès et la sécurité des personnes qui le transportent. C’est là que les voisins de Cuba pourraient offrir davantage qu’une salle de négociation.
+p43|**Voici la proposition de Terzo Sguardo.** Choisir une panne signalée par les techniciens cubains, convenir de la livraison de la pièce nécessaire avec la médiation d’un pays des Caraïbes et vérifier le résultat jusque chez les habitants. Pour l’heure, c’est une piste à débattre.
+r1|La panne
+s1|Les techniciens locaux identifient la pièce à remplacer et les secteurs qui retrouveraient l’eau.
+r2|La livraison
+s2|Un pays médiateur recueille les garanties des parties et s’assure auprès du destinataire que le matériel est bien arrivé.
+r3|Le service
+s3|Après la réparation, la compagnie publie les horaires effectifs de distribution. Les habitants peuvent les comparer à ce qu’ils constatent au robinet.
+h5|La question du quatrième étage
+p51|Dans notre enquête d’hier, le Martien qui nous accompagnait à travers l’histoire de Cuba demandait si l’eau était revenue au quatrième étage. Aujourd’hui, cette question a une adresse possible, Mulgoba, et un deuxième interlocuteur, les pays des Caraïbes qui ont offert leur aide.
+p52|Pour une famille, pouvoir compter chaque soir sur l’arrivée de l’eau à heure fixe, c’est pouvoir décider quand rentrer, faire la lessive, préparer le dîner. C’est aussi pouvoir quitter la file d’attente.
+end|Le premier dividende de la diplomatie pourrait être une heure rendue à ceux qui la passent aujourd’hui un seau à la main.
+sources|Sources et documents
+credits|Texte et analyse avec l’aide de l’IA. Le Martien est un personnage imaginaire. L’illustration a été générée par IA. L’heure indiquée correspond à la vérification des sources accessibles. La rédaction assure les mises à jour.

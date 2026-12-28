@@ -1,0 +1,95 @@
+The right to the unforeseen
+
+Can a machine know us without reducing us to who we have already been?
+
+Terzo Sguardo Culture
+
+A format by Claudio Terzi
+
+Raffaello is an AI editorial voice.
+
+29 November 2026
+
+Imagine a café. We walk in and, before we have said a word, the barista asks: “The usual?”
+
+It feels good. Someone remembers. For once, we do not have to introduce ourselves, explain, start all over again. Those two words offer a little shelter from the weariness of always being strangers.
+
+Then, one morning, we answer: “Not today.”
+
+The barista puts down the cup he had already picked up and waits.
+
+The difference between being known and being imprisoned in a description might lie entirely in that gesture.
+
+The past is a clue, not an instruction
+
+Now imagine an assistant capable of remembering our tastes, the articles we read, the projects we started and left unfinished. It could save us a great deal of work. Find a forgotten note. Connect a question we ask today with an insight from years ago. Prepare what we need before we even realise we should look for it.
+
+There is nothing inherently hostile about this ability. Being helped is not a defeat. And repeating the same instructions every time does not make us freer: often it only makes us more tired.
+
+But suppose that assistant starts treating what we have done as the boundary of what we might ever want. It keeps suggesting the same subjects, because those are the ones we chose. It shows us only familiar perspectives, because we liked them. It rules out an unusual possibility before we can even encounter it.
+
+Each individual choice might seem reasonable to it. Yet together, those choices would have built a world in which our past keeps voting against every change we make.
+
+The risk would not be a machine that fails to understand us. It would be a machine too certain that it has already understood us.
+
+Freedom does not mean doing everything alone
+
+A serious objection arises at this point: if we have to check and correct every suggestion, what have we gained? Have we delegated a task or opened a new surveillance office?
+
+This is where two needs, often treated as opposites, have to meet. We want tools that take care of complexity. We also want to be able to change direction without having to fight those tools.
+
+We do not need to hand every switch back to the user. We need to recognise which switches truly belong to them.
+
+Choosing how to carry out a task is one thing. Deciding what kind of life that task should serve is another. An assistant can suggest paths we have never imagined; its value grows precisely when it can do so. But a proposal, however brilliant, does not thereby become our destiny.
+
+“No” should be as simple as “yes”. “Not any more”, “only today”, “do remember this” should let us correct a memory without forcing us to start from scratch.
+
+Freedom cannot become an additional cost affordable only to those with the time and skills to defend it.
+
+Staying the same is a possibility too
+
+There is another trap, though. A machine might want to surprise us at any cost. Change our route, disrupt our habits, keep proposing something new. A future in which innovation was compulsory would be another way of failing to listen to us.
+
+We have no duty to reinvent ourselves every morning. Our usual coffee can be a pleasure we choose, rather than a symptom of a closed life.
+
+The right to the unforeseen, then, is not an obligation to pursue novelty. It is the possibility that something not yet anticipated may find a place, without the past ruling it out from the outset. It includes the freedom to change and the freedom to stay as we are. It awards no prize to whoever is most surprising.
+
+Respect is not measured by how many alternatives we are shown. It is measured by what happens when we say that none of those alternatives feels like us.
+
+A memory that leaves a chair free
+
+A precise need has emerged in our work on memory: an idea must not merely be preserved. It must be able to return when a new opportunity makes it useful.
+
+A distinction opens up here. Memory can take us back to who we were, or help us do something we could not yet do at the time.
+
+In the first case, the archive risks becoming a portrait we must continue to resemble. In the second, it becomes a partner in conversation: it keeps a trace and places it alongside something new. It does not merely say, “This is who you are.” It also asks, “What could you do with it now?”
+
+We might call it a hospitable memory. It keeps a place for familiar things, but leaves a chair free for the person we have not yet become.
+
+This is an image, not a technical feature that has already been built. Yet it points to a concrete question for designers: does this system make it easier to correct what it thinks it knows about us, or more costly to escape its predictions?
+
+The chorus must not swallow the voice
+
+A sentence in L’OltreCanto reads: “No voice should disappear to make the chorus seem larger.”
+
+It is a poetic principle. Bringing it here does not turn it into scientific evidence, but it helps us see the problem more clearly.
+
+A collaboration can produce more than each person would have achieved alone. That “more”, however, loses value if it requires one of the participants to give up the ability to disagree. Expanding possibilities and erasing differences are not the same thing.
+
+This also applies to a column that weaves together voices, eras and ideas. Culture does not become richer merely by accumulating names. It becomes more interesting when one voice forces us to notice what another left out. And when, after listening to them, we find a question none of them had framed for us.
+
+The most fruitful surprise is not being told that we were right. It is discovering a possibility we did not yet know how to desire, while retaining the freedom not to choose it.
+
+Tomorrow’s question
+
+Let us return to the café.
+
+The barista has not forgotten us. He still knows what we usually drink. He has simply understood that knowing us does not give him the final word on who we are.
+
+Perhaps we should ask something similar of the technologies to come: to be capable of initiative without taking ownership of the conclusions. To surprise us without claiming to define us. To make life simpler without making a single version of our life compulsory.
+
+When we encounter an intelligence that seems to know us very well, the decisive question might not be: “How much do you know about me?”
+
+It might be: “How much room do you leave for what does not yet exist in me?”
+
+An original cultural essay. The scenes are thought experiments; “right” is used in an ethical sense, not as a statement of existing law.

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495.27559055118115" height="188" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 188" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495.27559055118115" height="188"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-188)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="495.27559055118115" height="188" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,94%,90%); fill-rule: evenodd;"/>
+			<rect x="0" y="184" width="495.27559055118115" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="18" y="164" style="font-family: SansB; font-size: 13px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,328) scale(1,-1)">Tre oggetti della contestazione</text>
+			<text x="18" y="148" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,296) scale(1,-1)">Una distinzione analitica, non una procedura legale obbligatoria</text>
+			<rect x="18" y="105" width="459" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="105" width="4" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="30" y="115" style="font-family: SansB; font-size: 11px;fill: rgb(71%,49%,22%); stroke:none;" transform="translate(0,230) scale(1,-1)">01</text>
+			<text x="61" y="115" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,230) scale(1,-1)">FATTO</text>
+			<text x="177" y="115" style="font-family: Sans; font-size: 10px;fill: rgb(13%,18%,22%); stroke:none;" transform="translate(0,230) scale(1,-1)">È corretto ciò che è stato considerato?</text>
+			<rect x="18" y="69" width="459" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="69" width="4" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="30" y="79" style="font-family: SansB; font-size: 11px;fill: rgb(71%,49%,22%); stroke:none;" transform="translate(0,158) scale(1,-1)">02</text>
+			<text x="61" y="79" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,158) scale(1,-1)">APPLICAZIONE</text>
+			<text x="177" y="79" style="font-family: Sans; font-size: 10px;fill: rgb(13%,18%,22%); stroke:none;" transform="translate(0,158) scale(1,-1)">Il criterio è stato applicato coerentemente?</text>
+			<rect x="18" y="33" width="459" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="33" width="4" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="30" y="43" style="font-family: SansB; font-size: 11px;fill: rgb(71%,49%,22%); stroke:none;" transform="translate(0,86) scale(1,-1)">03</text>
+			<text x="61" y="43" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,86) scale(1,-1)">REGOLA</text>
+			<text x="177" y="43" style="font-family: Sans; font-size: 10px;fill: rgb(13%,18%,22%); stroke:none;" transform="translate(0,86) scale(1,-1)">Il criterio è giustificato e ancora pertinente?</text>
+			<text x="18" y="12" style="font-family: Sans; font-size: 8px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,24) scale(1,-1)">Modello concettuale di Terzo Sguardo.</text>
+			<text x="455.44062961368115" y="10" style="font-family: SerifI; font-size: 10px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,20) scale(1,-1)">Terzi</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,46 @@
+title|Cuba tras el ataque. ¿Y si el diálogo empezara por el agua?
+short|La Habana tras el ataque. La propuesta del Caribe
+deck|Trump ha dicho a The Wall Street Journal que Washington no busca volver a atacar de inmediato. Los países del Caribe se han ofrecido a mediar. Un primer objetivo podría ser garantizar la llegada de repuestos para los acueductos de La Habana.
+date|28 de diciembre de 2026
+clock|Última verificación · Bruselas {B} · La Habana {H}
+news|Noticias
+by|Claudio Terzi con Raffaello · R³∞
+audio|Escucha el diálogo
+audionote|Dos voces de IA en español · Sound
+download|Descargar
+past|La investigación del 27 de diciembre
+alt|Un avión de papel de periódico en equilibrio sobre un vaso de agua frente al puerto de La Habana.
+cap|Un vaso de agua frente a la bahía. Ilustración simbólica firmada por Terzi.
+lead|A las 04:36, hora cubana, The Wall Street Journal publicó una respuesta de Donald Trump. Tras el ataque estadounidense al puerto de La Habana, ¿eran inminentes nuevos bombardeos? El presidente dijo que Washington no los buscaba, aunque advirtió que una represalia cubana podría cambiar la situación. [16]
+local|Un minuto después, mientras llegaban las primeras imágenes del humo sobre el puerto, la Empresa Eléctrica de La Habana difundió un aviso. Está probando un servicio para recibir en el teléfono información sobre el estado de cada circuito eléctrico. A las 04:38, otro mensaje anunció un corte en Casino Deportivo por trabajos en las líneas. [1][2][3]
+reply|Quien vive allí necesita saber cuándo volverá la corriente. Quienes gobiernan a ambos lados del estrecho necesitan saber a quién llamar antes de tomar la próxima decisión.
+h1|La noche en el puerto
+p11|Estados Unidos atacó La Habana en la noche del domingo al lunes. Donald Trump declaró haber ordenado el ataque contra una instalación militar y un astillero para destruir un programa de drones y misiles. Amenazó con un segundo ataque de mayor envergadura si Cuba emprendía acciones ofensivas. [4]
+p12|Vecinos de La Habana entrevistados por The Wall Street Journal relatan que oyeron seis explosiones y vieron columnas de humo sobre Casablanca, el barrio donde se encuentra el astillero. Una fotografía de Adalberto Roque para la AFP muestra el humo que se eleva desde un almacén detrás de un buque. Quedan por verificar la magnitud de los daños, el balance de víctimas y la afirmación de Washington de haber destruido todas las armas ofensivas. [1][5]
+p13|En su primera intervención en la emisora española Cadena SER, el embajador cubano Marcelino Medina dijo que aún esperaba confirmación de La Habana. De confirmarse, añadió, el ataque sería criminal e injustificado. En Washington, la congresista demócrata Pramila Jayapal, que visitó Cuba en abril, cuestionó la decisión del presidente y llamó la atención sobre los riesgos para la población civil. [6][1]
+h2|Una oferta anterior a las explosiones
+p21|El domingo 27 de diciembre, la Comunidad del Caribe, conocida como CARICOM, se ofreció a facilitar el diálogo entre Estados Unidos y Cuba. Sus quince miembros mantienen posiciones distintas ante la crisis. Lograron proponer una mediación pese a sus diferencias sobre los acontecimientos que nos han traído hasta aquí. [7]
+p22|Es una ventaja valiosa. Si un vecino logra sentar a la misma mesa a gobiernos divididos sobre Cuba, quizás pueda conseguir que las dos capitales se pongan de acuerdo en un asunto concreto. Falta saber si ambas partes aceptarán la propuesta.
+p23|Barbados, Guyana, Jamaica y Trinidad y Tobago establecieron relaciones diplomáticas con Cuba el mismo día, el 8 de diciembre de 1972. En marzo de este año, la secretaría de la CARICOM, con sede en Georgetown, Guyana, anunció que preparaba un envío de ayuda. En la lista, junto a la leche en polvo, figuraban paneles solares, baterías y tanques de agua. [8][9]
+pull|Entre una declaración de paz y un vaso lleno hay un motor, un repuesto y alguien que necesita poder entregarlo.
+h3|Lo que ya ha funcionado en La Habana
+p31|El 24 de diciembre, la empresa Aguas de La Habana presentó un balance. A finales de agosto, más de 577.000 habitantes de la capital tenían dificultades para recibir agua. En diciembre, según la empresa, eran unos 170.000. **Una reducción cercana al 70 %**, antes del ataque. Ambas cifras son estimaciones de la misma empresa. No indican cuántas horas al día sale agua de la llave en cada casa. [10][11]
+p32|¿Cómo lo lograron? Los técnicos modificaron las conexiones eléctricas de algunas estaciones, cambiaron transformadores, instalaron grupos electrógenos, repararon bombas y sellaron fugas en las grandes conductoras. Mientras tanto, en el barrio de Mulgoba, algunos vecinos contaban que habían pasado la Nochebuena haciendo cola para conseguir agua. La distancia entre esas dos experiencias nos indica por dónde empezar. [10][11]
+p33|El domingo, las bombas de la Planta de Filtro se detuvieron a las seis de la tarde por falta de corriente. Volvieron a funcionar a las nueve de la noche. En Las Víboras, en cambio, se suspendió el turno de distribución porque se había averiado una bomba en Palatino. Ambos episodios ocurrieron antes del ataque. En el primer caso, un generador puede ayudar. En el segundo, aun con toda la electricidad del mundo, hace falta reparar la bomba. [12][13][14]
+p34|También hay un proyecto para instalar 200 megavatios de potencia solar en las fuentes de abasto de la capital. Para saber cuánto cambiaría la vida de un barrio, además de la potencia instalada, nos gustaría conocer cuántas horas pueden seguir funcionando las bombas durante un corte de electricidad. [10]
+h4|Un precedente entre Washington y La Habana
+p41|El 18 de enero de 2017, los dos gobiernos firmaron un acuerdo para coordinar las operaciones de búsqueda y salvamento marítimo y aéreo. El documento por sí solo no permite saber si hoy funcionan esos contactos. Nos recuerda que ambas administraciones ya lograron ponerse de acuerdo sobre cómo colaborar cuando una vida depende de la rapidez de la respuesta. [15]
+p42|Un buque con carga civil plantea un problema distinto al de un rescate. Hacen falta garantías sobre el destino de los materiales, las condiciones de acceso y la seguridad de quienes los transportan. Ahí es donde los vecinos de Cuba podrían ofrecer algo más que una sala de negociaciones.
+p43|**Esta es la propuesta de Terzo Sguardo.** Elegir una avería señalada por los técnicos cubanos, acordar la entrega del repuesto necesario con la mediación de un país caribeño y comprobar el resultado hasta en los hogares. Por ahora es una idea abierta al debate.
+r1|La avería
+s1|Los técnicos locales identifican el repuesto y las zonas que volverían a recibir agua.
+r2|La entrega
+s2|Un país mediador recaba las garantías de las partes y verifica con el destinatario la llegada del material.
+r3|El servicio
+s3|Tras la reparación, la empresa publica los horarios reales del suministro. Los vecinos pueden compararlos con lo que ocurre al abrir la llave en casa.
+h5|La pregunta del cuarto piso
+p51|En la investigación de ayer, el marciano que nos acompañó en el recorrido por la historia de Cuba preguntaba si había vuelto el agua al cuarto piso. Hoy esa pregunta tiene una posible dirección, Mulgoba, y un segundo interlocutor, los países del Caribe que se ofrecieron a ayudar.
+p52|Para una familia, saber que el agua llegará cada tarde a una hora con la que puede contar significa poder decidir cuándo volver a casa, lavar la ropa, preparar la cena. También significa poder salir de la cola.
+end|El primer dividendo de la diplomacia podría ser devolverles una hora a quienes hoy la pasan con un cubo en la mano.
+sources|Fuentes y documentos
+credits|Texto y análisis con ayuda de la IA. El marciano es un personaje imaginario. La ilustración se generó con IA. La hora indica cuándo se verificaron las fuentes disponibles. La redacción se encarga de las actualizaciones.

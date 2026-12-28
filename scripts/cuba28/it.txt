@@ -1,0 +1,46 @@
+title|Cuba dopo il raid. E se il dialogo ripartisse dall’acqua?
+short|L’Avana dopo il raid. La proposta dei Caraibi
+deck|Trump dice al Wall Street Journal che Washington non cerca un secondo attacco nell’immediato. I Paesi dei Caraibi si sono offerti di mediare. Un primo obiettivo potrebbe essere garantire l’arrivo dei ricambi per gli acquedotti dell’Avana.
+date|28 dicembre 2026
+clock|Ultima verifica · Bruxelles {B} · L’Avana {H}
+news|Notizie
+by|Claudio Terzi con Raffaello · R³∞
+audio|Ascolta il dialogo
+audionote|Due voci IA in italiano · Sound
+download|Scarica
+past|L’inchiesta del 27 dicembre
+alt|Un aeroplano di carta di giornale in equilibrio su un bicchiere d’acqua davanti al porto dell’Avana.
+cap|Un bicchiere affacciato sulla baia. Illustrazione simbolica firmata Terzi.
+lead|Alle 04.36, ora cubana, il Wall Street Journal ha pubblicato una risposta di Donald Trump. Gli avevano chiesto se, dopo il raid americano sul porto dell’Avana, fossero imminenti altri attacchi. Il presidente ha detto che Washington non li cerca, ma che una rappresaglia cubana potrebbe cambiare la situazione. [16]
+local|Un minuto dopo, mentre arrivavano le prime immagini del fumo sul porto, l’azienda elettrica dell’Avana ha diffuso un avviso. È in prova un servizio per ricevere sul telefono notizie sul proprio circuito elettrico. Alle 04.38 un altro messaggio segnalava un’interruzione a Casino Deportivo per lavori sulle linee. [1][2][3]
+reply|Chi abita lì ha bisogno di sapere quando tornerà la corrente. Chi governa, sulle due sponde, ha bisogno di sapere a chi telefonare prima di prendere la prossima decisione.
+h1|La notte del porto
+p11|Gli Stati Uniti hanno colpito l’Avana nella notte tra domenica e lunedì. Donald Trump ha dichiarato di avere ordinato il raid contro una struttura militare e un cantiere navale per distruggere un programma di droni e missili. Ha minacciato un secondo attacco, più pesante, in caso di azioni offensive cubane. [4]
+p12|I residenti dell’Avana sentiti dal Wall Street Journal raccontano di sei esplosioni e di colonne di fumo sopra Casablanca, il quartiere dove sorge il cantiere. Una fotografia di Adalberto Roque per l’AFP mostra il fumo che si alza da un magazzino dietro una nave. Restano da verificare l’entità dei danni, il bilancio delle vittime e l’affermazione americana di aver distrutto tutte le armi offensive. [1][5]
+p13|Nel suo primo intervento alla radio spagnola Cadena SER, l’ambasciatore cubano Marcelino Medina ha detto di essere ancora in attesa di conferma dall’Avana. Se confermato, ha aggiunto, l’attacco sarebbe stato criminale e ingiustificato. A Washington la deputata democratica Pramila Jayapal, che ad aprile era stata a Cuba, ha contestato la decisione del presidente e richiamato l’attenzione sui rischi per i civili. [6][1]
+h2|Un’offerta arrivata prima delle esplosioni
+p21|Domenica 27 dicembre la Comunità caraibica si è offerta di facilitare il dialogo fra Stati Uniti e Cuba. La sigla è CARICOM. Fra i suoi quindici membri ci sono Paesi con posizioni diverse sulla crisi. Sono riusciti a proporre una mediazione anche senza condividere un giudizio su tutto ciò che ha portato fin qui. [7]
+p22|È un vantaggio prezioso. Se un vicino riesce a riunire attorno allo stesso tavolo governi divisi su Cuba, forse può ottenere dalle due capitali il consenso su una questione circoscritta. L’accettazione della proposta da entrambe le parti resta da verificare.
+p23|Barbados, Guyana, Giamaica e Trinidad e Tobago stabilirono relazioni diplomatiche con Cuba lo stesso giorno, l’8 dicembre 1972. A marzo di quest’anno, il segretariato della CARICOM, a Georgetown in Guyana, ha annunciato i preparativi per un invio di aiuti. Nell’elenco, accanto al latte in polvere, c’erano pannelli solari, batterie e serbatoi per l’acqua. [8][9]
+pull|Fra una dichiarazione di pace e un bicchiere pieno ci sono un motore, un pezzo di ricambio e qualcuno che deve poterlo consegnare.
+h3|Che cosa ha già funzionato all’Avana
+p31|Il 24 dicembre l’azienda Aguas de La Habana ha presentato un bilancio. A fine agosto più di 577.000 abitanti della capitale avevano difficoltà a ricevere acqua. A dicembre, secondo l’azienda, erano circa 170.000. **Una riduzione vicina al 70%**, prima del raid. Sono stime dello stesso gestore. Non dicono quante ore al giorno esca acqua in ciascuna casa. [10][11]
+p32|Come ci sono riusciti? I tecnici hanno cambiato i collegamenti elettrici di alcune stazioni, sostituito trasformatori, installato generatori, riparato pompe e chiuso perdite nelle grandi condotte. Nel quartiere di Mulgoba, intanto, alcuni residenti raccontavano di aver trascorso la vigilia di Natale in coda per l’acqua. La distanza fra queste due esperienze indica da dove partire. [10][11]
+p33|Domenica sera alla Planta de Filtro le pompe si sono fermate alle 18 per mancanza di corrente. Sono ripartite alle 21. A Las Víboras, invece, la distribuzione è saltata perché si era guastata una pompa a Palatino. Entrambi gli episodi hanno preceduto l’attacco. Nel primo caso può servire un generatore. Nel secondo, anche con tutta l’elettricità del mondo, occorre riparare la macchina. [12][13][14]
+p34|C’è anche un progetto per dare alle fonti di approvvigionamento della capitale 200 megawatt di potenza solare. Per capire quanto cambierebbe la vita di un quartiere, insieme alla potenza installata vorremmo conoscere le ore in cui le pompe riescono a funzionare durante un’interruzione della rete. [10]
+h4|Un precedente fra Washington e L’Avana
+p41|Il 18 gennaio 2017 i due governi firmarono un accordo per coordinare le operazioni di ricerca e soccorso in mare e in aria. Quel documento da solo non ci dice se oggi i contatti funzionino. Ci ricorda che le due amministrazioni sono già riuscite a definire come collaborare quando una vita dipende dalla rapidità di una risposta. [15]
+p42|Una nave con un carico civile pone un problema diverso da un salvataggio. Servono garanzie sulla destinazione dei materiali, sull’accesso e sulla sicurezza di chi li trasporta. È qui che i vicini di Cuba potrebbero offrire qualcosa di più di una sala per i negoziati.
+p43|**Questa è la proposta di Terzo Sguardo.** Scegliere un guasto segnalato dai tecnici cubani, concordare la consegna del ricambio necessario con la mediazione di un Paese caraibico e seguire il risultato fino alle abitazioni. Per il momento è un’ipotesi da discutere.
+r1|Il guasto
+s1|I tecnici locali identificano il ricambio e le zone che tornerebbero a ricevere acqua.
+r2|La consegna
+s2|Un Paese mediatore raccoglie le garanzie delle parti e verifica con il destinatario l’arrivo del materiale.
+r3|Il servizio
+s3|Dopo la riparazione, il gestore pubblica gli orari effettivi. Gli abitanti possono confrontarli con quelli dei propri rubinetti.
+h5|La domanda del quarto piano
+p51|Nell’inchiesta di ieri, il marziano che ci aveva accompagnato nella storia di Cuba chiedeva se al quarto piano fosse tornata l’acqua. Ora quella domanda ha un indirizzo possibile, Mulgoba, e un secondo interlocutore, i Paesi dei Caraibi che si sono offerti di aiutare.
+p52|Per una famiglia, sapere che l’acqua arriverà ogni sera a un’ora affidabile significa poter decidere quando rientrare, lavare i vestiti, preparare la cena. Significa anche poter lasciare la fila.
+end|Il primo dividendo della diplomazia potrebbe essere un’ora restituita a chi oggi la passa con un secchio in mano.
+sources|Fonti e documenti
+credits|Testo e analisi con l’assistenza dell’IA. Il marziano è un personaggio immaginario. L’illustrazione è generata con IA. L’ora indica il controllo delle fonti accessibili. Gli aggiornamenti sono editoriali.

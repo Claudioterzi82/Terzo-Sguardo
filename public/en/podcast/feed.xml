@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Terzo Sguardo · Podcast (English)</title>
+    <link>https://terzosguardo.com/en/podcast/</link>
+    <description>Editorial audio by Claudio Terzi about news and culture. These are separate audio works; complete texts, images and sources remain in the articles.</description>
+    <language>en-GB</language>
+    <atom:link href="https://terzosguardo.com/en/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Claudio Terzi</itunes:author>
+    <itunes:summary>Editorial audio by Claudio Terzi about news and culture. These are separate audio works; complete texts, images and sources remain in the articles.</itunes:summary>
+    <itunes:image href="https://terzosguardo.com/assets/podcast-cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Cuba after the strike. Could water get the two sides talking?</title>
+      <link>https://terzosguardo.com/en/notizie/cuba-28-dicembre-2026/</link>
+      <guid isPermaLink="false">terzosguardo:en-cuba-20261228</guid>
+      <description>Trump told The Wall Street Journal the US was not seeking another immediate strike. Caribbean leaders have offered to mediate. One place to start would be getting spare parts to Havana’s waterworks. Discussion with AI voices · Sound</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:49 GMT</pubDate>
+      <itunes:author>Claudio Terzi</itunes:author>
+      <enclosure url="https://terzosguardo.com/ascolto/cuba28/en.mp3" length="1054474" type="audio/mpeg" />
+      <itunes:duration>75</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Fallen Angel · NotebookLM discussion, not an unabridged reading</title>
+      <link>https://terzosguardo.com/en/leggi/angelo-caduto/</link>
+      <guid isPermaLink="false">terzosguardo:en-angelo-caduto</guid>
+      <description>The light that remains in the wound. Inside Cabanel’s gaze: the tear, the body and the wings. NotebookLM discussion, not an unabridged reading</description>
+      <enclosure url="https://terzosguardo.com/media/angelo-caduto/en-dc9995089bbf.m4a" length="13591921" type="audio/mp4" />
+      <itunes:duration>1114</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Consequences before slogans · NotebookLM discussion, not an unabridged reading</title>
+      <link>https://terzosguardo.com/en/leggi/news-2026-11-17/</link>
+      <guid isPermaLink="false">terzosguardo:en-news-2026-11-17</guid>
+      <description>Five stories distinguish announcements, decisions and effects: a return hub in Rwanda, Japanese airspace, AMR diagnostics, AI and work, and mental health in Lebanon. NotebookLM discussion, not an unabridged reading</description>
+      <enclosure url="https://terzosguardo.com/media/news-2026-11-17/en-45f8ebd56fdc.m4a" length="17376751" type="audio/mp4" />
+      <itunes:duration>1425</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Architecture of Saying No</title>
+      <link>https://terzosguardo.com/en/leggi/puntata-38/</link>
+      <guid isPermaLink="false">terzosguardo:en-puntata-38</guid>
+      <description>From Antigone to Bartleby: freedom, consent and relationships in which a no makes a yes authentic. Editorial audio by Claudio Terzi about news and culture. These are separate audio works; complete texts, images and sources remain in the articles.</description>
+      <enclosure url="https://terzosguardo.com/media/en/puntata-38.m4a" length="35110987" type="audio/mp4" />
+      <itunes:duration>2881</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>What Happens After the Headline Fades</title>
+      <link>https://terzosguardo.com/en/leggi/news-2026-11-16/</link>
+      <guid isPermaLink="false">terzosguardo:en-news-2026-11-16</guid>
+      <description>Five stories reveal the passage from rules to effects: the ITU, Gagauzia, intergenerational fairness, access to insulin and rescue in the Canary Islands. Editorial audio by Claudio Terzi about news and culture. These are separate audio works; complete texts, images and sources remain in the articles.</description>
+      <enclosure url="https://terzosguardo.com/media/en/news-2026-11-16.m4a" length="31848592" type="audio/mp4" />
+      <itunes:duration>2613</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

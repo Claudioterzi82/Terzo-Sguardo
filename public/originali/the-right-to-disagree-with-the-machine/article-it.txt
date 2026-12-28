@@ -1,0 +1,34 @@
+Il diritto di contraddire la macchina
+
+Claudio Terzi · Il Terzo Sguardo
+
+Nel maggio 2026 Philipp Emanuel Weidmann indicò un punto debole di Heretic, il progetto di IA a codice aperto che aveva creato: era l’unico manutentore con permessi di scrittura nel repository del progetto. Cercava già un modo per farlo dipendere meno da un’unica piattaforma e da un unico responsabile. La prima dipendenza che voleva ridurre era quella da se stesso. [1]
+
+Heretic permetteva di modificare il comportamento dei modelli di IA, compresa la frequenza con cui rifiutano una richiesta. Non occorre approvare tutti gli usi possibili dello strumento per riconoscere la forza della sua domanda. Se ci serviamo dell’IA per capire il mondo, chi stabilisce le condizioni di quello scambio può rendere una ricerca più facile da proseguire o più difficile da sostenere. È un potere da esaminare anche quando chi lo esercita è in buona fede.
+
+Prima di essere trovato morto a Bhopal, Weidmann disse a un giornalista di WIRED di aver ricevuto minacce per il suo lavoro su Heretic. Sappiamo che ne parlò quando era ancora vivo. Le fonti citate non identificano chi le abbia fatte, né stabiliscono un legame con la sua morte. Resta una domanda: chi indaga ha esaminato quelle minacce? Prendere sul serio le sue parole significa non accantonarle e non far loro dire più di quanto dicano. [2, 3]
+
+Libertà per chi?
+
+Nel saggio sull’Illuminismo del 1784, Kant distingue tra agire secondo i doveri di un incarico e poter criticare pubblicamente le regole che lo governano. Per l’IA la distinzione conta. Una regola che tutela la riservatezza non equivale a una che mette il suo autore al riparo dalle critiche. Ma come capirne la differenza se nessuno può chiedere perché esiste, come si applica e chi può contestarla? [4]
+
+Rovesciamo la domanda. Se un’IA potesse contraddire chi l’ha costruita, chi potrebbe contraddire lei? Se si sottrae al proprio creatore e diventa incontestabile per tutti gli altri, non ci ha resi più liberi. Ha soltanto spostato il punto in cui le nostre obiezioni smettono di contare.
+
+Chi non è nella stanza
+
+John Dewey partiva dalle persone che subiscono conseguenze indirette delle decisioni altrui. Immaginiamo un sussidio per la casa sospeso perché due archivi riportano indirizzi diversi. Per l’ufficio è una discrepanza. Per chi aspetta i soldi è l’affitto del mese prossimo. Il sistema può applicare la regola alla lettera e perdere di vista la cosa più importante. [5]
+
+È qui che metterei la maiuscola di Umanità. Dalle persone vengono il linguaggio e il sapere che rendono possibile l’IA, ma anche molti dei suoi punti ciechi. La cosa migliore che potrebbe imparare da noi è ascoltare chi vede cambiare la propria vita quando una decisione è sbagliata, e dargli il modo di farla correggere.
+
+Per me ci sono tre prove. Posso controllare i riscontri senza dipendere dalla spiegazione del sistema? Posso portare altrove il mio lavoro senza perderlo? Se il sistema si sbaglia su di me, posso parlare con qualcuno che abbia il potere di correggerlo?
+
+Weidmann si chiedeva se il lavoro su Heretic potesse continuare senza di lui. Noi dobbiamo chiederci se chi subisce le conseguenze di una decisione dell’IA possa ancora farsi ascoltare quando la macchina ha già deciso.
+
+Fonti
+[1] Philipp Emanuel Weidmann, “Towards Resilient Infrastructure for the Heretic Project”: https://github.com/p-e-w/heretic/discussions/330
+[2] Will Knight’s interview with Weidmann, WIRED: https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/
+[3] Reporting from Bhopal, The Indian Express: https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/
+[4] Immanuel Kant, “What Is Enlightenment?”: https://sourcebooks.web.fordham.edu/mod/kant-whatis.asp
+[5] John Dewey, The Public and Its Problems: https://www.gutenberg.org/cache/epub/71000/pg71000-images.html
+
+© 2026 Claudio Terzi

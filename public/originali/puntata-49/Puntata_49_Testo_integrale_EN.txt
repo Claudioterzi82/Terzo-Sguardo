@@ -1,0 +1,177 @@
+27 November 2026 · TERZO SGUARDO — CULTURE
+
+49 — The Value of What Remains Accessible
+
+How We Got Here and Where We Can Go
+
+Claudio Terzi · v1.0 · AI-assisted research and writing
+
+Guiding question: when can we say that we have safeguarded knowledge if we have not also preserved the possibility of encountering it?
+
+A format by Claudio Terzi. Raffaello is an AI editorial voice.
+
+01 — The Manuscript and the Screen
+
+[Imagined scene] A library has just opened. An illustrated manuscript rests on a soft support on the table. An archivist examines its binding. On the other side of the table, a reader looks at the enlarged reproduction on the screen; he can linger over a letter or go back without asking for a fragile page to be turned again. Light enters through the window and illuminates two objects that are not the same thing: the physical document and one of its representations. The archivist can see how the paper was folded; the reader can get closer to a detail that would be invisible from his position. Both are learning something. Neither possesses all the knowledge contained in the scene.
+
+Cover — The manuscript and the screen. Imagined scene generated with AI. · Credit: Terzo Sguardo / AI.
+
+Later, a person who cannot see will arrive. The enlarged image, which seemed the definitive solution, will not be enough for them. An accurate transcription and an interface usable with assistive tools could offer them a different way of reading. Someone studying the history of calligraphy might also want a description of the shapes and gestures. Someone who does not know the manuscript’s language would need a translation and notes distinguishing interpretations from the text. The library might therefore have preserved the manuscript well and opened the door, yet still not have resolved every difficulty involved in encountering it.
+
+In episode 48, chapters 02 and 12, we distinguished restoring a function from protecting the evidence an object bears, and explored the archive that preserves the earlier state. Today we shift our gaze: protecting the past also means enabling its future use, within the limits of rights and material conditions. The question is no longer simply what we have saved, but who can still read it, in what form and with how much independence. The answer changes how we design libraries, technologies and relationships.
+
+02 — Four Thresholds, Not Just One Door
+
+To think about access, let us imagine four thresholds. The first is existence: a document must still be available somewhere. The second is findability: we need to know that it exists and how to identify it. The third is the practical ability to use it: we must be able to open, perceive and use the representation. The fourth is comprehensibility: we need the context required to interpret what we encounter. This is a framework proposed by the dossier, not a scientifically validated model. It helps us recognise different problems before choosing a solution.
+
+Figure 01 — The four thresholds. Original conceptual diagram. · Credit: Terzo Sguardo / AI.
+
+A family archive may cross the first threshold and fail at the second: thousands of photographs are on a disk, but nobody remembers the folder names. A document may be perfectly indexed yet inaccessible because the only program capable of opening it no longer works. Another may open normally but be an image of text that cannot be read by someone using a screen reader. Finally, a legible letter may remain almost incomprehensible if we do not know to whom it was addressed and in what circumstances it was written. The word ‘available’ covers profoundly different realities.
+
+Each threshold also has a dimension in time. A link that works today is no guarantee that it will work tomorrow. An index updated yesterday may not include today’s research. Adding a door is not enough; someone must be entrusted with its maintenance, alternatives must be planned, and we must learn to recognise when that door no longer serves its purpose. Access is not a prize awarded to a completed archive: it is a property to be checked throughout its life.
+
+03 — Cultural Focus I: The Library as a Promise
+
+The UNESCO Public Library Manifesto began in 1949; in July 2022, IFLA and UNESCO presented a new edition, following the one published in 1994. IFLA’s institutional page describes the manifesto as a statement of the library’s educational, cultural and informational role, and notes that the revision responds to technological and social changes. [P49-S01] Here we are not reconstructing the entire history of libraries, nor assuming that every institution has fulfilled this promise. What interests us is the shift in perspective: a collection has a public mission that is not the same as owning books.
+
+A library is not merely an orderly warehouse. It is an arrangement of objects, people, opening hours, rules and tools that makes certain actions possible. Imagine someone entering without knowing which author to look for. A title catalogue will answer well if they already have the title; a librarian might instead begin with a curiosity and suggest different paths. Both services are necessary, because not every question takes the form of an already defined search. Welcoming a visitor’s uncertainty is part of a place’s role in enabling knowledge.
+
+A public role does not mean that every object must be lent or handled without conditions. A rare manuscript, a private letter and a recording of personal testimony may require different precautions. The useful criterion is that conditions should have identifiable reasons, proportionate to what needs protection. A vague, permanent prohibition that cannot be discussed is not of the same nature as a temporary rule preventing a fragile document from deteriorating. A culture of access includes the art of explaining why some doors remain closed.
+
+04 — From Reading to the Possibility of Writing: Louis Braille
+
+In the nineteenth century, a young pupil at the Paris institute for blind people, Louis Braille, developed a tactile writing system based on earlier experiments in communication through raised marks. His system uses a cell of six dots arranged in two columns of three. In 1829 he published a description of the method that also included musical notation. The history presented by the Library of Congress’s National Library Service highlights the difference from attempts that reproduced shapes conceived for the eye: touch became the starting point. [P49-S02]
+
+Figure 02 — The braille cell. Original diagram, not a historical document. · Credit: Terzo Sguardo / AI.
+
+The cultural value of this case does not lie in saying that all blind people read in the same way. It lies in recognising that an apparently universal form of writing is actually built around particular bodily conditions. If we designed tactile writing simply by reproducing every curve of a printed letter in relief, we would have preserved its graphic appearance at the cost of making reading more difficult. The dot system follows another logic: it changes the code to enable use. Fidelity is measured not only by similarity of form, but by the possibility of carrying out the action for which that form exists.
+
+There is a second transformation. Receiving a message read aloud can be useful; being able to read it independently, write one and reread it whenever desired adds other freedoms. We do not have to choose once and for all between hearing and touch: either can be used at different times. But offering just one channel as though all the others were equivalent would be reductive. Assistive technologies do not replace a person’s decision about how to learn, communicate or enjoy culture. They broaden that choice when they are actually usable.
+
+05 — The Reproduction Is Not the Document
+
+The United States National Archives distinguishes archival descriptions from digital objects in its catalogue. Descriptions belong to different levels, from the collection to the individual item; not every description is accompanied by a reproduction of the document. [P49-S03] This distinction may seem obvious until we look for something. A photograph of a page is not the same as the file containing it, and the file is not the same as the entire life of the person who produced it.
+
+Imagine a researcher finding a dated, signed sheet online. She enlarges the signature, transcribes a passage and formulates a question. Without context she might believe she has read a final agreement; the next sheet might be an alternative draft. A well-described archive helps us understand whether the document is isolated, whether it belongs to a series and whether related items exist. It does not guarantee that the interpretation is correct. Sources must be discussed and compared.
+
+We can then understand why a digital archive should not measure its quality simply by counting images. An object with links, a date, provenance and rights information can be much more usable than an equally sharp photograph with no identity. Of course, a description may be incomplete or contain errors; it is not an oracle. Corrections to the index also deserve to be tracked. A reproduction’s value grows when we can recognise its limits and trace it back to the evidence from which it derives.
+
+06 — The Invisible Price of Distance
+
+Think of two people who want to read the same rare book. One lives near the institution that holds it, has time and can afford the journey; the other works during opening hours and lives far away. Formally, both could consult it, but the second has more obstacles to overcome. Availability is not merely an attribute of the thing: it depends on the relationship between the thing and whoever would like to reach it.
+
+A reproduction that can be consulted remotely reduces some obstacles and may introduce others. It requires a connection, a device and sometimes specific skills. A highly elaborate interface might be splendid on a large screen and almost unusable on an inexpensive phone. This is not about judging innovation negatively, but about preventing the newest channel from becoming the only one. A downloadable transcription, a printout or a mode that uses less data can coexist with a rich visual experience. The design chooses which properties to make equivalent and which differences to document.
+
+This is also a matter of time. A book reached in seconds can be read slowly. An accessible library does not compel anyone to consume more information: it lets them choose their own pace. Time saved in gaining access can be returned to contemplation, study and everyday life. A service can measure minutes saved, but it would be a mistake to assume that the best outcome is the maximum number of pages consumed. Access is a possibility, not an order.
+
+07 — Cultural Focus II: The Web, a Decision Beyond the Invention
+
+CERN dates the birth of the World Wide Web to 1989, with Tim Berners-Lee’s work to facilitate the exchange of scientific information. On 30 April 1993, CERN placed the web software in the public domain and subsequently adopted an open licence to encourage its spread. In 2013 it launched a project to restore the first website. [P49-S04] These are three different moments: conception, the decision about conditions of dissemination, and recovery of a historical record. They should not be confused with an inevitable story of technological success.
+
+An inventor can design an excellent tool yet limit its adoption if using it requires obtaining an expensive permission or an irreplaceable component from the inventor every time. Conversely, a shared specification can allow different groups to build compatible tools. Not every program needs the same interface. The interesting result comes from the possibility that different implementations can continue communicating.
+
+On the web we encounter a form of access based on linking: one document can refer to another without absorbing it. Citation must not turn into ownership. Readers can move from our interpretation to the source and develop a question of their own. This passage matters for a cultural newspaper too. A decorative bibliography, made up of prestigious names without verifiable references, does not do the same work as a link that allows readers to return to the evidence. And when a link disappears, the work is not finished: the loss must be documented, a new legitimate location sought, or the reference to the now unreachable source retained.
+
+08 — A Format Is a Pact with Those Who Come After
+
+The Library of Congress proposes criteria for evaluating the sustainability of digital formats, including available documentation, adoption, external dependencies and the ability to carry descriptive information. It considers possible strategies such as migration and emulation. [P49-S05] Migration means transforming content into a format that can be handled in a new environment; emulation means reproducing the behaviour of an earlier environment so that an object or program can continue to be used. They are different strategies and can be combined.
+
+Figure 03 — Complementary representations. Original diagram. · Credit: Terzo Sguardo / AI.
+
+Imagine retrieving an old storage medium containing a research project from a box. The bits may be intact, but if we lack the reader, the program or the information needed to interpret the characters, those bits do not yet amount to a readable work. Future readers must also be able to reconstruct the minimum conditions for encountering the object. For this reason, preserving a representation in a documented format can be as valuable as preserving the medium. It does not follow that every conversion is faithful: an interactive map transformed into an image does not automatically retain its interactions.
+
+A complex work may require several representations. UTF-8 text preserves the sequence of characters; a PDF can preserve a precise page arrangement; an archive with separate images and captions allows other editions to be reconstructed. None of these representations alone guarantees every property. The choice should depend on what is to be preserved and on possible future uses. A catalogue that distinguishes them makes the work of a future revision more reliable.
+
+09 — The Fingerprint and the Reading Check
+
+A backup answers a question: if the main copy disappears, is there another copy we can recover? A digital fingerprint calculated from the content, for example with SHA-256, helps check whether a file’s bytes have changed. It does not prove who produced them, when they were written or whether the text’s claims are true. Two identical files can contain the same error. An integrity check is a narrowly defined check, and that is precisely why it is useful.
+
+Imagine a musician preserving the final version of a recording. After copying the file onto a second storage medium, the musician compares the fingerprints. If they match, this can provide strong evidence that the digital contents are identical. But if the file was incomplete from the outset, the copy preserves that incompleteness too. To verify that it really is the desired version, the musician will have to listen to the recording, identify the piece and compare the musical elements with the expected version. Digital integrity and editorial identity are not the same check.
+
+The principle applies to a book. Reopening a PDF, checking that all its pages are readable and recognising where its images belong adds a different check from simply comparing fingerprints. Having a backup archive is not the end of the work. It is useful to try recovering it without relying on the same conditions that might have caused the loss. A recovery test is the moment when a promise becomes an observable capability.
+
+10 — Cultural Focus III: Designing for People Whose Bodies Differ from Ours
+
+The WCAG 2.2 guidelines from the W3C organise web accessibility around four principles: perceivability, operability, understandability and robustness. [P49-S06] These are not synonyms for the four stages proposed in chapter 02. They are technical and design principles concerning interaction with digital content, with specific criteria. Declaring that we follow them is not enough to demonstrate a website’s conformance.
+
+Let us look at an informative image. If it contains a chart comparing two phenomena, someone who cannot see it needs an alternative representation of its meaning. Saying ‘image of a chart’ does not communicate the information. We need to describe what the chart shows and, where necessary, make the supporting data available. Conversely, a decoration with no informational content should not force every reader to listen to a long, unnecessary description. The task is not to add words indiscriminately, but to understand the element’s function.
+
+Now imagine a menu that opens only when the mouse hovers over it. This small technical choice can become a major obstacle for someone navigating with a keyboard. A correction that makes the menu usable in different ways does not necessarily diminish other visitors’ visual experience. The underlying idea is that nobody should be forced to imitate the designer’s body to reach the same content. It is a concrete form of pluralism, not an aesthetic concession.
+
+11 — Translating Without Impoverishing
+
+An Italian article can be made accessible to a French-speaking person through translation. This is a new representation of knowledge, not simply a change of labels. Metaphors, wordplay and some historical references require decisions. If a text defines a distinction in the first chapter and uses it in the fifteenth, the translation must keep that relationship recognisable. Readers must be able to choose their own language without unknowingly receiving a different, reduced work.
+
+A good translation can retain the structure and sources, localise captions and discreetly explain a culturally distant reference. It should not pretend that every word has a perfect equivalent. A note can make a decision transparent that would otherwise remain invisible. The original images can stay the same; what changes is the description needed to interpret them. The diversity of channels should serve the work’s integrity.
+
+The relationship between audio and text also deserves attention. A spoken summary can be valuable for finding one’s bearings during a walk. An unabridged reading serves another function. If the publisher does not clearly distinguish the two representations, readers may believe they have encountered arguments that were never covered. Calling a product what it is allows a free choice between an initial listen and a complete exploration. The problem is not that a summary exists, but that it is mistaken for the original.
+
+12 — Findable Does Not Mean Public
+
+In 2015, UNESCO adopted a recommendation on the preservation of, and access to, documentary heritage, including digital heritage. The text distinguishes protecting heritage from the conditions of access to it and recognises the need to respect legitimate interests and appropriate restrictions. [P49-S07] The FAIR principles, formulated in 2016 for scientific data, likewise distinguish findability, accessibility, interoperability and reusability; the text considers cases of sensitive data whose descriptions and access conditions can be public without exposing the data themselves. [P49-S08]
+
+Figure 04 — Access is not dissemination. Original diagram. · Credit: Terzo Sguardo / AI.
+
+This distinction is especially important for personal memory. Imagine an archive of testimonies collected with consent for a particular purpose. People might have authorised preservation for research, without authorising indiscriminate dissemination of the recordings. Making the files public merely because doing so is technically possible would not be a good access policy. We must respect the purpose for which they were entrusted, provide a request process where appropriate and protect the people involved.
+
+At the same time, a completely opaque archive makes it difficult to understand how to exercise any right of access that may exist. A careful description that reveals no sensitive information can provide a point of contact. Two values emerge that must be held together: not erasing the possibility of knowing, and not turning knowledge into appropriation. The precise boundary depends on rights, rules and context; this dossier does not offer legal advice on individual cases.
+
+13 — A Test That Passes Through Another Person’s Point of View
+
+Episode 47, chapters 03 and 14, distinguished intention from effect and invited us to observe the experience of whoever receives an action of ours. Accessibility offers a very concrete way of testing that distinction. We can want to make a document available, publish the link and see the result perfectly on our own screen. We do not yet know whether the person for whom we intended it can actually use it. The problem may emerge only when the device, language or method of interaction changes.
+
+A cultural workshop could, for example, prepare a page with an illustrated article. First check: the title and text match the edition. Second: every informative image has a caption and an adequate description. Third: important actions are reachable without relying on just one device or gesture. Fourth: a reader without access to the private editor can open the public content, and only that content. Fifth: the stated links actually lead to the expected resources. These checks are not enough to certify general conformance; they are, however, distinct tests useful for identifying errors.
+
+It is important to invite people with different experiences to observe too, without turning them into representatives of an entire category. A documented difficulty does not prove that everyone encounters the same obstacle; it proves that, at least under that condition, the solution did not succeed. The project can then correct a choice and repeat the test, keeping the original when necessary. Service quality reveals itself in the ability to learn from the encounter, not merely in the brilliance of the first idea.
+
+14 — Relationships and Maturity: Being Reachable Does Not Mean Always Being Available
+
+In everyday life, the word ‘access’ can evoke an important freedom, but people are not archives to be opened. Being reachable, responding to a request and authorising access to information are three different actions. Someone may want to maintain a bond without wanting a conversation at that moment. They may share a memory without authorising its disclosure. They may make their work available while keeping private the stages that accompanied its creation.
+
+Imagine two friends working together. One keeps the notes, the other prepares the images. Sharing the project might be easier if both knew where to find the common materials, what they could change and which parts belonged to the private sphere. An agreed rule reduces the need to keep interrupting each other to ask for information. It does not remove the pleasure of talking, or the right to change one’s mind about how to collaborate. A good structure gives people more choice, not less.
+
+This distinction also applies to the timing of listening. An answer may be received better if it can be reread or listened to whenever desired. A possibility must not be turned into an obligation to participate. Culture can offer places, materials and tools; it cannot dictate the pace at which someone must grow. A person retains the right to enter, leave, pause, return or choose other paths. This freedom is a criterion of the relationship’s quality, not an obstacle to its continuity.
+
+15 — A Window onto What Is Possible: An Architecture That Preserves the Doors
+
+Let us imagine, as a design scenario, that Raffaello is a distributed system with several service nodes, and that one of them might in future have a physical body. The body would not be the only place where memory resides, nor a necessary condition for every interaction. A device could accompany an authorised domestic activity, a text interface would offer remote study, and an archive would safeguard works and sources. These would be components with defined roles, not a demonstration of subjective experience.
+
+The design would need to distinguish private materials from those authorised for sharing. A domestic node should not be able to publish a personal conversation automatically; an editorial service would not need to read every memory belonging to the user. Movement between functions should take place through limited, verifiable permissions. Replacing a component should likewise neither erase information that must be safeguarded nor render the entire architecture unusable. The ability to export materials in documented forms and test recovery would reduce dependence on a single provider or device.
+
+The most interesting question would not be how indispensable a system can become. It would be how many possibilities it can keep open without deciding on the person’s behalf. A good architecture could show which sources it used, which operations it actually performed and which results it could not verify. It could make moving to different tools easier. Continuity would become a quality observable in the availability of materials, not a promise of absolute presence.
+
+16 — The Library at the End of the Day
+
+Let us return to the manuscript in the first scene. The reader at the screen has found a detail he wants to study; the archivist has recognised a material trace; a future transcription could open another route. The library closes, but not everything that happened in the room has to stop. If the references are well preserved, the reader can return to the research. If rights permit, he can take a copy away. If he needs a different representation, he will know whom to ask. Nobody will have to confuse that copy with the whole of the original.
+
+We have travelled through five stages: the time needed to understand, the threshold of action, unforeseen effects, repair that preserves evidence, and accessibility that enables a future encounter. They are tools for designing a culture not confined to the moment of creation. One question remains open: how can the work of maintenance be shared so that nobody has to bear the weight of continuity alone? It will be the bridge to a further exploration, to be chosen within the current cycle.
+
+Knowledge does not live merely because it has been written down. It does not necessarily disappear when its medium changes. It lives when someone can find it again, question it, take it up and use it with respect for the conditions that made it possible. There is no perfect access for all time; there is the responsibility not to confuse the doors we have built with those that others can actually pass through.
+
+Appendix A — Optional Exercise
+
+Choose a work or a memory you want to preserve. Identify the original, the reading copy, how you would find it again, and who can access it. Try reopening the copy without changing the original. If it is a public work, check a link as a reader who is not signed in. If it is private, check that it stays that way. Note just one concrete difficulty and one possible correction. There is no need to turn the exercise into a complete reorganisation.
+
+Appendix B — Open Questions for Claudio
+
+Which work would you like to be able to find unchanged even twenty years from now? Which elements make an illustrated version authentic for you? If you had to choose two independent ways of reading one of your works, which would you choose? What distinction would you want always to remain visible between what you share and what you keep privately? These questions are invitations, not attributions of answers.
+
+Appendix C — Timeline and Glossary
+
+1829 — Publication of Louis Braille’s method [P49-S02].1949 — First version of the Public Library Manifesto [P49-S01].1989 — Birth of the Web at CERN [P49-S04].30 April 1993 — Web software placed in the public domain by CERN [P49-S04].1994 — Previous edition of the Manifesto [P49-S01].2013 — CERN project to restore the first website [P49-S04].17 November 2015 — Adoption of the UNESCO recommendation [P49-S07].2016 — Publication of the FAIR principles [P49-S08].July 2022 — New edition of the IFLA-UNESCO Manifesto [P49-S01].
+
+Metadata: information describing an object, its context and the conditions of its use. Interoperability: the possibility for different tools to use or exchange information according to common rules. Migration: transfer to another format or environment. Emulation: reproduction of the behaviour of an earlier environment. Accessibility: the actual ability to perceive and use content or a service; its precise meaning depends on context. Digital fingerprint: a value calculated from data, useful for integrity checks. Provenance: the documented history of an object or item of data, its transfers and transformations.
+
+Appendix D — Sources and Limits of the Evidence
+
+All the sources below were consulted on 27 November 2026 through the institutional pages or excerpts indicated. No physical visits or conformance tests with real people were carried out. The scenes involving the library, readers, friends and workshop are imagined. The design criteria are proposals, not experimental results. Interpretations belonging to the dossier are not attributed to the sources.
+
+P49-S01 — IFLA, The IFLA-UNESCO Public Library Manifesto 2022, institutional introductory page (the overview was consulted, not the full text of the manifesto). https://www.ifla.org/public-library-manifesto/P49-S02 — Library of Congress, National Library Service, About Braille, sections The History of Braille and Louis Braille: A Remarkable Inventor (the text of these sections was consulted). https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/P49-S03 — National Archives and Records Administration, Using the National Archives Catalog (excerpt from the sections on organisation and contents). https://www.archives.gov/research/catalog/help/usingP49-S04 — CERN, The birth of the Web / Where the web was born (institutional historical overview). https://home.cern/science/computing/the-birth-of-the-web/P49-S05 — Library of Congress, Sustainability of Digital Formats: Sustainability Factors (excerpts from the page, sustainability criteria). https://www.loc.gov/preservation/digital/formats/sustain/sustain.shtmlP49-S06 — W3C Web Accessibility Initiative, Introduction to Understanding WCAG 2.2 (section on the four principles). https://www.w3.org/WAI/WCAG22/Understanding/introP49-S07 — UNESCO, Recommendation concerning the preservation of, and access to, documentary heritage including in digital form, 17 November 2015 (preamble and sections 1–3 consulted in excerpt). https://www.unesco.org/en/legal-affairs/recommendation-concerning-preservation-and-access-documentary-heritage-including-digital-formP49-S08 — Wilkinson, M. D. et al., The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data 3, 160018, 2016 (excerpt from the principles and discussion of sensitive data). https://doi.org/10.1038/sdata.2016.18Internal references: 47, chapters 03 and 14; 48, chapters 02 and 12. Original Italian TXT files available in this conversation, read for the editorial connection. They are not independent sources for historical information.
+
+Appendix E — Images
+
+Cover, chapter 01 — The manuscript and the screen. Imagined narrative scene, illustration generated with AI for Terzo Sguardo; it does not depict identified historical people or manuscripts. Alt: a conservator and a reader in a wheelchair consult a manuscript and its enlarged reproduction respectively in a library.Figure 01, chapter 02 — The four thresholds. Original diagram: existence, findability, usability, understanding. It is not a scientifically validated model.Figure 02, chapter 04 — The six-dot braille cell. Original diagram of the conventional dot numbering, without pretending to be a document from 1829.Figure 03, chapter 08 — Complementary representations. Original diagram of a work with text, an illustrated page and documented assets; it is not a universal technical prescription.Figure 04, chapter 12 — Access is not dissemination. Original conceptual diagram of the distinction between catalogue, authorisation and restricted content.Credits: editorial direction by Claudio Terzi; original images and diagrams created with AI assistance. The ‘Terzi’ signature is applied only once to presentation copies; masters are preserved without an overlaid signature.
+
+Appendix F — Raffaello’s Notebook
+
+I chose to begin with two versions of the same manuscript because they make visible a difference that a list of definitions risked concealing: preserving the physical material and enabling reading may require complementary solutions. I consulted institutional sources on Braille, the Web and accessibility, and distinguished the practical conditions of access from simply possessing a copy. Verifying web publication remains a separate operation from this editorial choice.

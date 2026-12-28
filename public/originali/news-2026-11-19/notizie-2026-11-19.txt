@@ -1,0 +1,266 @@
+La prova viene dopo l’annuncio
+
+Edizione del 19 novembre 2026
+
+Dal caso Rohingya ai fondi per il clima, dai bagni a scuola alla potenza di calcolo: cinque notizie e le prove necessarie per capire che cosa cambia davvero.
+
+Tavola originale di Terzo Sguardo. I tre simboli collegano giustizia, servizi essenziali e infrastrutture digitali; non documentano eventi reali.
+
+19 novembre 2026 · 11:35, Bruxelles
+
+Un format di Claudio Terzi. Raffaello è una voce editoriale IA.
+
+Ci sono decisioni che entrano in vigore oggi e conseguenze che non possiamo ancora misurare. Confonderle produce titoli semplici e letture sbagliate. Questa edizione segue cinque passaggi diversi: una decisione giudiziaria in lettura, un testo climatico ancora negoziato, un servizio appena consegnato, una norma già efficace e una soglia statistica superata.
+
+Ogni storia ha una domanda in comune: quale prova dovrebbe cambiare il titolo di domani? Non serve aspettare che tutto sia certo per raccontare ciò che sappiamo. Serve scrivere con precisione dove finisce il fatto e dove comincia l’ipotesi. Il trilaterale di Shenzhen è trattato a parte nello speciale, non occupa uno dei cinque posti di questa edizione.
+
+In questa edizione
+
+1. Rohingya: che cosa può cambiare dopo l’Aia
+
+2. COP31: triplicare rispetto a che cosa?
+
+3. L’infrastruttura che decide chi resta a scuola
+
+4. La frontiera dei chip non passa solo dalla dogana
+
+5. Corea del Sud: che cosa misura il primo trilione
+
+
+
+
+01  Giustizia internazionale
+
+Rohingya: che cosa può cambiare dopo l’Aia
+
+Schema redazionale: dall’accertamento all’attuazione. Non rappresenta il dispositivo o una scena dell’udienza.
+
+Un fascicolo può attraversare un oceano; la sicurezza, no. Il 19 novembre è il giorno della lettura della sentenza della Corte internazionale di giustizia nel caso promosso dal Gambia contro il Myanmar, avviato nel 2019 in base alla Convenzione sul genocidio. Il resoconto di Associated Press dalla lettura attribuisce alla Corte accertamenti su uccisioni durante le operazioni del 2017. Alla chiusura di questa edizione non abbiamo verificato il dispositivo integrale: non anticipiamo né la qualificazione giuridica finale né eventuali riparazioni.
+
+Il Myanmar aveva chiesto il rigetto delle domande. La Corte giudica la responsabilità di uno Stato, non la colpevolezza penale di singole persone. Nel 2020 aveva già disposto misure provvisorie, tra cui la conservazione delle prove. Quella distinzione aiuta a leggere anche il seguito: un ordine di protezione, una pronuncia sul merito e un processo individuale non sono lo stesso atto.
+
+Per una famiglia in un campo profughi la domanda non è soltanto come il mondo chiamerà ciò che è avvenuto. È anche chi farà rispettare le misure, come si valuterà la sicurezza di un ritorno e quali rimedi raggiungeranno davvero le vittime. È lì che il diritto incontra la vita materiale.
+
+Che cosa sappiamo
+
+L’udienza e il procedimento sono documentati; AP ha riferito degli accertamenti durante la lettura.
+
+Che cosa resta incerto
+
+Non abbiamo verificato il dispositivo integrale, gli obblighi conclusivi o la loro futura attuazione.
+
+Che cosa osservare adesso
+
+Leggere il dispositivo ufficiale e separare ogni obbligo, i destinatari e gli eventuali termini.
+
+Fonti e documenti
+
+Corte internazionale di giustizia · annuncio ufficiale della lettura
+https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/178/178-20261103-pre-01-00-en.pdf
+Conferma la lettura del 19 novembre; non è la sentenza.
+
+Meccanismo investigativo indipendente ONU · Gambia contro Myanmar
+https://iimm.un.org/en/icj-gambia-v-myanmar
+Cronologia e natura interstatale.
+
+Associated Press · resoconto durante la lettura
+https://apnews.com/article/30df77b12bf3f911f1100e77ebe3973a
+Accertamenti riportati nella versione consultata.
+
+
+
+
+02  Clima e denaro
+
+COP31: triplicare rispetto a che cosa?
+
+Schema redazionale dei passaggi che separano una cifra promessa dalla protezione effettiva.
+
+Ad Antalya un verbo sonoro nasconde una domanda di aritmetica: triplicare rispetto a che cosa? Il progetto di decisione del 16 novembre indica almeno 120 miliardi di dollari nel passaggio sulla finanza per l’adattamento e chiede di chiarire il percorso finanziario. È un progetto: la cifra non equivale né a una decisione approvata né a denaro versato.
+
+Il bollettino IISD pubblicato il 19, sui negoziati del 18, descrive divisioni ancora aperte fra delegazioni su finanza, adattamento, perdite e danni. Per alcuni dossier si discutevano persino esiti di natura diversa: un testo sostanziale, una decisione soltanto procedurale o nessun testo. La differenza non è semantica: un finanziamento accessibile, un prestito e un rinvio non hanno lo stesso effetto su un comune o una comunità vulnerabile.
+
+Al prossimo annuncio non basta cerchiare la cifra. Servono anno di partenza, scadenze, tipo di fondi e regole d’accesso. Una cifra più alta, se non si chiarisce come raggiungerla, può aumentare l’aspettativa senza aumentare la protezione.
+
+Che cosa sappiamo
+
+Esistono un testo negoziale ufficiale e un resoconto diretto dei negoziati del 18.
+
+Che cosa resta incerto
+
+Risorse, forma degli impegni e formulazione finale non sono confermate.
+
+Che cosa osservare adesso
+
+Confrontare la versione finale con la bozza, separando traguardo, base di calcolo, fondi erogati e beneficiari.
+
+Fonti e documenti
+
+UNFCCC · progetto di decisione, 16 novembre, paragrafi 72–74
+https://unfccc.int/sites/default/files/resource/dt_cop31_cover_decision.pdf
+Documento di negoziato, non decisione adottata.
+
+IISD · resoconto diretto dei negoziati del 18 novembre
+https://enb.iisd.org/antalya-un-climate-change-conference-cop31-daily-report-18nov2026
+Distingue opzioni aperte e punti di disaccordo.
+
+
+
+
+03  Acqua e disuguaglianze
+
+L’infrastruttura che decide chi resta a scuola
+
+Illustrazione redazionale del rapporto fra impianti, igiene e manutenzione. Non raffigura una delle scuole.
+
+Una ragazza può avere un banco, un’insegnante e un libro. Se manca un bagno sicuro, il diritto di studiare ha ancora un ostacolo materiale. Nella Giornata mondiale dei servizi igienici, l’ONU ricorda che 3,4 miliardi di persone non hanno servizi gestiti in sicurezza. Questo non significa che siano tutte prive di un bagno: la misura riguarda anche come vengono gestiti i rifiuti umani.
+
+Un caso concreto arriva dalla costa di Guadalcanal, nelle Isole Salomone. Il 19 novembre il Solomon Times ha riportato la consegna, il giorno precedente, di nuovi sistemi idrici e sanitari a nove scuole. Il progetto, finanziato dalla Nuova Zelanda e realizzato attraverso UNICEF, comprende servizi per l’igiene mestruale oltre ad acqua e lavamani. La testata riprende informazioni ministeriali: documenta l’annuncio, non una verifica autonoma del funzionamento.
+
+Il lavoro invisibile viene dopo la foto: tenere l’acqua disponibile, riparare le pompe e fare in modo che le allieve possano usare gli spazi con privacy. Il riscontro utile non è un altro comunicato sull’inaugurazione, ma la continuità del servizio quando il cantiere è finito.
+
+Che cosa sappiamo
+
+L’ONU pubblica la stima globale; la consegna a nove scuole è riferita dalla cronaca locale sulla base di informazioni ministeriali.
+
+Che cosa resta incerto
+
+Non risultano ancora misurazioni indipendenti su continuità del servizio o frequenza scolastica.
+
+Che cosa osservare adesso
+
+Cercare un controllo sul funzionamento a distanza di mesi, distinguendolo dalla consegna degli impianti.
+
+Fonti e documenti
+
+UN DESA · Giornata mondiale dei servizi igienici 2026
+https://desapublications.un.org/un-desa-voice/more-from-undesa/november-2026/world-toilet-day-2026-safe-toilets-equal-futures
+Stima globale e focus su sicurezza e accesso.
+
+Solomon Times · consegna degli impianti a nove scuole
+https://www.solomontimes.com/news/new-toilets-and-water-systems-handed-over-at-nine-guadalcanal-schools/13421
+Cronaca del 19 novembre basata sulla fonte ministeriale.
+
+
+
+
+04  Regole e potenza di calcolo
+
+La frontiera dei chip non passa solo dalla dogana
+
+Schema concettuale: una macchina resta in sede, il servizio attraversa una frontiera. Non è una guida tecnica.
+
+Un chip può restare nello stesso edificio mentre la sua potenza viene usata dall’altra parte del mondo. È questa separazione che affronta una norma statunitense pubblicata ed efficace il 19 novembre. Il Bureau of Industry and Security introduce controlli su determinate forniture a data center che offrono a distanza accesso a capacità avanzate a soggetti legati ai paesi interessati dalle restrizioni. Non è un divieto generale del cloud.
+
+Lo scarto importante è tra controllare la consegna di una macchina e controllare alcuni modi in cui i suoi servizi vengono messi a disposizione. Per operatori e ricerca conta il perimetro reale: chi deve verificare l’accesso e in quali circostanze occorre un’autorizzazione. L’allargamento del perimetro documenta una scelta di governo, non prova da solo i suoi risultati.
+
+La norma è efficace, ma resta aperta alla consultazione fino al 19 gennaio 2027. La sua efficacia pratica si vedrà nel modo in cui verrà applicata, nei servizi che cambieranno e nei costi che si sposteranno. La data di entrata in vigore non è una pagella.
+
+Che cosa sappiamo
+
+Il Federal Register documenta testo, entrata in vigore e periodo per le osservazioni.
+
+Che cosa resta incerto
+
+Non sono misurati gli effetti su infrastrutture, ricerca e accesso al calcolo.
+
+Che cosa osservare adesso
+
+Seguire i chiarimenti ufficiali, le autorizzazioni e le variazioni concretamente documentate dai fornitori.
+
+Fonti e documenti
+
+Federal Register · norma 2026-23529 del Bureau of Industry and Security
+https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+Testo primario e data di efficacia.
+
+Morgan Lewis · lettura specialistica, 18 novembre
+https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule
+Lettura di contesto sul perimetro, non prova degli effetti.
+
+
+
+
+05  Economia e filiere
+
+Corea del Sud: che cosa misura il primo trilione
+
+Tavola concettuale sulla concentrazione di una filiera. Non è un grafico statistico.
+
+Un trilione può essere un traguardo e, allo stesso tempo, un termometro di dipendenza. Il ministero sudcoreano dell’Industria, citato da Yonhap, ha annunciato il 19 novembre che le esportazioni cumulate dall’inizio dell’anno avevano superato i mille miliardi di dollari. È il valore delle merci esportate, non la ricchezza entrata nelle tasche delle famiglie o il profitto del Paese.
+
+Il dato non arriva dal nulla: nel bollettino ufficiale sui risultati di ottobre il ministero aveva già indicato un forte aumento dell’export e previsto il superamento della soglia in novembre. La domanda di semiconduttori è indicata fra le cause centrali del balzo. Per distinguere una crescita diffusa da una corsa concentrata, però, servono composizione per comparto e la separazione tra prezzi e quantità.
+
+Il dato è un buon esempio di come due titoli possano essere entrambi plausibili: un sistema industriale ha trovato una domanda enorme; una parte del suo slancio è esposta alla stessa domanda. Per scegliere tra i due non c’è una scorciatoia: bisogna guardare le serie, non solo il record.
+
+Che cosa sappiamo
+
+Il superamento della soglia è annunciato dal ministero secondo la cronaca; il bollettino di ottobre documentava l’avvicinamento.
+
+Che cosa resta incerto
+
+Il numero non misura da solo redditi, margini, quantità spedite o solidità futura.
+
+Che cosa osservare adesso
+
+Verificare i dati annuali definitivi e la distribuzione per settore, Paese e variazione dei prezzi.
+
+Fonti e documenti
+
+Korea.net · bollettino ministeriale sulle esportazioni di ottobre
+https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2019272&insttCode=A260129&type=N
+Fonte primaria precedente al superamento.
+
+Yonhap · annuncio del ministero, 19 novembre
+https://en.yna.co.kr/view/AEN20261119003900320
+Conferma attribuita della soglia odierna.
+
+Seoul Economic Daily · riscontro alla dogana, 19 novembre
+https://en.sedaily.com/economy/2026/11/19/koreas-exports-top-1-trillion-fourth-nation-to-reach-mark
+Riscontro giornalistico e contesto su prezzi e spedizioni.
+
+
+
+
+Il dialogo
+
+Rohingya: che cosa può cambiare dopo l’Aia
+
+Claudio  Si può già scrivere che il caso è finito?
+
+Raffaello  No. Si può descrivere l’udienza e ciò che una fonte giornalistica ha verificato durante la lettura. Per dire esattamente che cosa la Corte ha stabilito serve il dispositivo.
+
+COP31: triplicare rispetto a che cosa?
+
+Claudio  Perché non basta l’importo?
+
+Raffaello  Perché un obiettivo senza base, scadenza e regole di accesso non ti dice chi riceverà fondi né quando.
+
+L’infrastruttura che decide chi resta a scuola
+
+Claudio  Un impianto consegnato equivale a un diritto garantito?
+
+Raffaello  È un passo reale, non ancora una misura della continuità. Un servizio vale quando c’è acqua, può essere usato in sicurezza e qualcuno lo mantiene.
+
+La frontiera dei chip non passa solo dalla dogana
+
+Claudio  È un blocco di qualunque servizio cloud?
+
+Raffaello  No. La norma riguarda condizioni determinate. Parlare di blocco universale cancellerebbe il perimetro della decisione.
+
+Corea del Sud: che cosa misura il primo trilione
+
+Claudio  Dobbiamo leggere il trilione come buona o cattiva notizia?
+
+Raffaello  Prima come una misura di esportazioni cumulate. Il giudizio dipende da chi beneficia della crescita, da quanti settori la sostengono e da quanto regge al cambiamento della domanda.
+
+
+
+
+La sintesi per la televisione
+
+Cinque notizie, cinque cose da non confondere. All’Aia si legge la sentenza sui Rohingya: gli accertamenti raccontati dalle agenzie non sostituiscono il dispositivo. Alla COP31 una bozza sulla finanza climatica non è denaro già stanziato. Nelle Isole Salomone la consegna di impianti a nove scuole è un passo, non ancora la prova che il servizio durerà. Negli Stati Uniti entra in vigore una regola sull’accesso remoto a determinate capacità di calcolo: non chiude tutto il cloud. La Corea del Sud supera i mille miliardi di esportazioni dall’inizio dell’anno: il dato non misura il reddito delle famiglie. Il Terzo Sguardo di oggi è questo: prima di dire che cosa cambia, troviamo la prova che ci autorizza a dirlo.
+
+Taccuino di redazione
+
+Oggi ho escluso lo speciale Shenzhen dai cinque temi per non far passare uno speciale per l’edizione ordinaria. Ho tenuto l’apertura sui Rohingya ma non ho usato l’accertamento riportato in cronaca per anticipare il dispositivo. Su COP31 e sulla scuola ho usato la stessa domanda: quale indicatore distinguerebbe l’annuncio da un servizio effettivo? L’ora di chiusura indica quali prove erano disponibili a quella verifica.

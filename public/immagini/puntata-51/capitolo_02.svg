@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="470" height="112" preserveAspectRatio="xMinYMin meet" viewBox="0 0 470 112" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="470" height="112"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-112)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="470" height="112" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,94%,91%); fill-rule: evenodd;"/>
+			<text x="15" y="89" style="font-family: Bold; font-size: 13px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,178) scale(1,-1)">Fermare per proteggere</text>
+			<rect x="15.0" y="39" width="98.75" height="31" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,42%,43%); fill-rule: evenodd;"/>
+			<text x="43.435" y="50" style="font-family: Bold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,100) scale(1,-1)">Anomalia</text>
+			<path d="M 115.75,54 L 125.75,54 Z" style="stroke: rgb(72%,51%,26%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="125.75 54, 121.75 57, 121.75 51" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,51%,26%); fill-rule: evenodd;"/>
+			<rect x="128.75" y="39" width="98.75" height="31" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,42%,43%); fill-rule: evenodd;"/>
+			<text x="161.3225" y="50" style="font-family: Bold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,100) scale(1,-1)">Arresto</text>
+			<path d="M 229.5,54 L 239.5,54 Z" style="stroke: rgb(72%,51%,26%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="239.5 54, 235.5 57, 235.5 51" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,51%,26%); fill-rule: evenodd;"/>
+			<rect x="242.5" y="39" width="98.75" height="31" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,42%,43%); fill-rule: evenodd;"/>
+			<text x="270.92" y="50" style="font-family: Bold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,100) scale(1,-1)">Controllo</text>
+			<path d="M 343.25,54 L 353.25,54 Z" style="stroke: rgb(72%,51%,26%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="353.25 54, 349.25 57, 349.25 51" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,51%,26%); fill-rule: evenodd;"/>
+			<rect x="356.25" y="39" width="98.75" height="31" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="389.03" y="50" style="font-family: Bold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,100) scale(1,-1)">Ripresa</text>
+			<text x="15" y="16" style="font-family: Sans; font-size: 8px;fill: rgb(36%,41%,42%); stroke:none;" transform="translate(0,32) scale(1,-1)">FIGURA 02  ·  Schema concettuale originale, redazione assistita da IA</text>
+		</g>
+	</g>
+</svg>

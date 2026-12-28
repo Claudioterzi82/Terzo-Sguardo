@@ -1,0 +1,245 @@
+﻿COME SIAMO ARRIVATI QUI E DOVE POSSIAMO ARRIVARE
+Un percorso culturale di Claudio Terzi
+Progetto: Programma culturale
+
+PARTE I — LE IDEE CHE ORGANIZZANO LA VITA
+PUNTATA 09 DI 20 — LE PROVE E IL CORAGGIO DI CORREGGERSI
+
+Domanda guida: come cambiare idea quando le prove lo richiedono, senza smettere di fidarsi della propria capacità di giudizio?
+Sottotitolo: il cielo osservato, una mappa che non basta da sola, la scienza che si corregge e la dignità del ripensamento.
+
+DOSSIER FONTE AUTONOMO PER NOTEBOOKLM
+Versione 1.0 — 24 ottobre 2026 — fuso editoriale Europe/Brussels.
+Lingua: italiano. Stato: dossier scritto e controllato; audio e importazione in NotebookLM non eseguiti.
+
+NOTA EDITORIALE E METODO
+Le sezioni 1–18 costituiscono il racconto da cui costruire l'episodio; le appendici A–E raccolgono cronologia, termini, fonti, limiti delle prove e istruzioni di produzione. I riferimenti [P09-S01] e seguenti sono locali a questa puntata. I dati storici e scientifici provengono dalle fonti specificate; l'interpretazione culturale e i criteri di vita quotidiana sono elaborazione originale. Ogni dialogo immaginario e ogni situazione domestica sono esempi inventati, non episodi biografici di Claudio. I testi antichi sono stati raggiunti tramite schede o traduzioni digitali secondo quanto dichiarato in bibliografia; non sono state visitate fisicamente collezioni, osservati telescopi o svolti esperimenti. Un caso storico sanitario è discusso come storia delle prove, senza formulare consigli medici. La Finestra sul possibile è un solo scenario progettuale espresso al condizionale.
+
+====================================================================
+TESTO CULTURALE DI BASE
+====================================================================
+
+1. APERTURA — TRE PAROLE SU UN FOGLIO
+
+Claudio, immagina un foglio lasciato sul tavolo. In alto qualcuno ha scritto tre parole: «Credevo», «Ho visto», «Ora penso». Sotto la prima compare una frase: «Questa strada è sempre la più veloce». Sotto la seconda: «Tre volte ho impiegato più tempo». La terza colonna, invece, è ancora vuota. La scena è inventata: non basta scoprire qualcosa di nuovo. Bisogna decidere che cosa farne.
+
+Potremmo difendere la prima frase a qualunque costo. Potremmo scegliere soltanto i tre giorni in cui il percorso funzionava, dimenticando gli altri. Oppure potremmo cambiare tutto d'impulso, dopo un unico viaggio andato male. Le due reazioni hanno qualcosa in comune: non chiedono davvero alle prove quanto pesino. Una si rifiuta di ascoltarle; l'altra obbedisce alla prima impressione senza controllarne la qualità.
+
+Nella puntata precedente abbiamo parlato della libertà di scegliere. Ma che valore ha una scelta se, una volta presa, non possiamo più rivederla? La capacità di correggersi è uno degli strumenti con cui la libertà dura nel tempo. Non pretende che ieri fossimo sciocchi. Ammette che ieri non disponevamo di tutto ciò che oggi sappiamo, o che avevamo interpretato male ciò che avevamo davanti.
+
+Il nostro percorso attraverserà il cielo del Seicento, una tela nascosta sotto una tela, una strada londinese durante un'epidemia, un problema della filosofia e gli esperimenti della ricerca contemporanea. Non cercheremo una formula capace di stabilire chi abbia ragione in ogni discussione. Cercheremo invece tre gesti: distinguere l'osservazione dalla conclusione, mettere alla prova un'idea senza proteggere soltanto il proprio orgoglio, e riconoscere il momento in cui occorre dire «devo rivedere il mio giudizio».
+
+Una correzione ben fatta non cancella automaticamente l'errore. Può però trasformarlo in conoscenza utilizzabile. Il foglio sul tavolo resta lì: la terza colonna aspetta una frase provvisoria, abbastanza chiara da guidare un nuovo tentativo e abbastanza aperta da poter essere modificata.
+
+2. CHE COS'È UNA PROVA? TRE OGGETTI, TRE DOMANDE
+
+Usiamo spesso la parola «prova» come se indicasse un oggetto compatto. «Ho la prova». «Dimostramelo». «Non ci credo finché non vedo». Ma una fotografia, una misurazione, un documento e una testimonianza non svolgono lo stesso lavoro. E un dato può essere autentico senza sostenere la conclusione che gli abbiamo attribuito. La questione non è soltanto possedere una traccia: è sapere a quale domanda quella traccia può rispondere.
+
+Distinguere è già un esercizio di maturità. «Ho visto una risposta arrivare tardi» non equivale a «so perché mi hanno risposto tardi». «Ho ricevuto un rifiuto» non dimostra «sarò sempre rifiutato». Lo stesso vale in direzione opposta: un bel risultato una volta non garantisce che una procedura riesca sempre. Le prove possono sostenere molto, poco o niente, a seconda della conclusione.
+
+La filosofia della scienza non descrive un'unica ricetta invariabile condivisa da astronomia, epidemiologia e psicologia. L'osservazione, l'esperimento, il modello, il confronto e la critica assumono forme differenti; la Stanford Encyclopedia of Philosophy documenta proprio questa pluralità di pratiche. [P09-S10] Per raccontarla partiamo allora da alcuni casi, chiedendoci non chi fosse infallibile, ma come persone concrete affrontarono una discordanza fra ciò che si aspettavano e ciò che osservavano.
+
+3. PRIMO NUCLEO — KEPLERO E IL CERCHIO CHE NON VOLEVA DIVENTARE ELLISSE
+
+All'inizio del Seicento, per molto tempo un'orbita circolare era parsa una scelta intellettualmente elegante. Il cerchio aveva un prestigio antico: una figura regolare, continua, senza angoli. Anche chi aveva accolto la centralità del Sole poteva conservare la convinzione che i pianeti dovessero percorrere cerchi o combinazioni di moti circolari. Eleganza geometrica e correttezza astronomica, tuttavia, sono due cose distinte.
+
+Johannes Kepler lavorò sui dati accurati raccolti dall'astronomo Tycho Brahe. Il moto apparente di Marte era particolarmente ostinato: gli schemi circolari non si accordavano come si desiderava con le posizioni osservate. Secondo la ricostruzione della NASA, Keplero impiegò anni a risolvere il problema e abbandonò la forma circolare in favore dell'ellisse. Nel 1609 pubblicò l'Astronomia nova, con quelle che oggi chiamiamo prima e seconda legge del moto planetario; la terza sarebbe stata presentata nel 1619. [P09-S01]
+
+Un'ellisse è una curva chiusa con due fuochi. Un cerchio ne è il caso particolare in cui i due fuochi coincidono. Nella prima legge di Keplero, il Sole occupa uno dei fuochi dell'orbita del pianeta, non il centro geometrico di un cerchio ideale. La seconda legge collega il variare della velocità del pianeta all'area spazzata dalla linea immaginaria che lo unisce al Sole: aree uguali in tempi uguali. Non occorre risolvere l'equazione per cogliere il cambiamento culturale. Si passa dalla domanda «qual è la figura più perfetta?» alla domanda «quale modello risponde meglio al comportamento misurato?». [P09-S01]
+
+Keplero non smise di cercare ordine; cambiò la forma con cui descriverlo. Questa è la parte più interessante della storia. Correggere non significa rinunciare a ogni principio o accumulare eccezioni senza criterio. Significa accettare che una convinzione cara diventi una domanda verificabile. La resistenza iniziale a un'idea nuova non è di per sé una colpa: un modello ben sostenuto non dovrebbe essere abbandonato al primo inconveniente. Diventa un problema quando la sua bellezza o il nostro attaccamento pesano più di tutte le osservazioni disponibili.
+
+La storia dell'astronomia non procede come una favola in cui una persona eroica risolve da sola l'intero universo. C'erano dati raccolti da altri, teorie concorrenti, strumenti imperfetti e motivazioni molteplici. L'astronomia di Keplero non conteneva ancora la spiegazione gravitazionale poi associata a Newton. Dire che il modello delle orbite migliorava non significa attribuirgli conoscenze che non possedeva. Proprio questo rispetto dei limiti rende la correzione più convincente.
+
+4. GALILEO — LE PICCOLE STELLE CHE CAMBIAVANO POSTO
+
+Poco dopo, un cannocchiale rende disponibile un altro tipo di prova. Il Sidereus nuncius di Galileo Galilei uscì nel marzo 1610. Il Museo Galileo ricorda che descriveva una Luna irregolare, molte stelle invisibili a occhio nudo e quattro corpi che si muovevano intorno a Giove. La Smithsonian Libraries conserva e cataloga un esemplare del volume stampato a Venezia nel 1610. [P09-S02] [P09-S03]
+
+Il punto non era vedere «qualche puntino» una sola notte. Punti luminosi vicino a Giove potevano essere scambiati per stelle fisse. La successione di osservazioni mostrava invece che le loro posizioni relative cambiavano in un modo significativo. Era un problema per la convinzione rigida secondo cui tutto dovesse ruotare soltanto intorno alla Terra. Non era ancora, da sola, una dimostrazione definitiva di ogni dettaglio del sistema copernicano. La testimonianza fu importante proprio perché costringeva a distinguere una tesi generale da uno specifico dato astronomico.
+
+Il Museo Galileo ricorda anche il contesto sociale: Galileo propose di chiamare quei satelliti «Stelle Medicee», in rapporto con la corte dei Medici. È un dettaglio utile contro l'immagine di uno scienziato separato dalle istituzioni e dai desideri umani. Le osservazioni possono essere rivoluzionarie e, nello stesso tempo, chi le comunica può cercare prestigio, protezione e opportunità di lavoro. [P09-S02]
+
+Se avessimo ascoltato soltanto l'autorità di chi parlava, avremmo perso qualcosa. Se avessimo scartato le osservazioni perché anche Galileo aveva interessi personali, avremmo commesso l'errore inverso. La domanda migliore era: altri possono osservare il fenomeno con strumenti adeguati? Le posizioni cambiano davvero? Il risultato sostiene esattamente quale conclusione? Il coraggio di correggersi non richiede di dimenticare i contesti di potere; richiede di impedire che il prestigio o il sospetto sostituiscano l'esame delle prove.
+
+5. UNA PAUSA NELL'ARTE — LEONARDO E IL DISEGNO SOTTO IL DIPINTO
+
+Ora usciamo dall'osservatorio ed entriamo idealmente in una sala della National Gallery di Londra. Davanti alla Vergine delle Rocce di Leonardo da Vinci vediamo una composizione rifinita. Potremmo credere che la mano dell'artista abbia seguito un'unica idea dall'inizio alla fine. Le indagini tecniche hanno raccontato qualcosa di più movimentato.
+
+Nel 2004–2005 furono riconosciuti disegni preparatori differenti sotto la superficie del dipinto. La National Gallery ha poi annunciato nel 2019 nuovi dettagli di una composizione abbandonata, grazie anche a tecniche di imaging che rilevavano la distribuzione di alcuni elementi e a immagini infrarosse. Le posizioni di alcune figure apparivano diverse rispetto al risultato visibile. La ragione precisa dell'abbandono del primo impianto non è nota. [P09-S04]
+
+Si può chiamare «pentimento» un cambiamento di impostazione riconoscibile attraverso il processo materiale di un'opera. Non significa automaticamente che il pittore si fosse sbagliato. Può aver visto una possibilità migliore, risposto a una richiesta, scoperto un equilibrio diverso o fatto una prova. Qui la fonte non autorizza a scegliere fra tali motivi. Ci mostra tuttavia che l'opera conclusa ha una storia di tentativi, almeno una strada lasciata indietro.
+
+È un'immagine preziosa perché il nostro linguaggio tende a trattare la correzione come un difetto da nascondere. L'opera di Leonardo, invece, non è meno degna di attenzione perché contiene tracce di modifiche. Il risultato e il percorso non si escludono. La capacità di rivedere una composizione può far parte dell'abilità, come la capacità di mantenere una soluzione quando le alternative non la migliorano.
+
+6. CHE COSA CAMBIA QUANDO LA PROVA CONTRADDICE L'AUTORITÀ
+
+Abbiamo attraversato tre situazioni: una forma geometrica inadatta ai dati, puntini nel cielo che cambiano posizione, un disegno nascosto che racconta revisioni. Tutte impongono una domanda: come si fa a discutere senza affidare il risultato soltanto all'autorità di chi parla? Il problema assume importanza pubblica nel Seicento, quando nascono nuove forme di collaborazione scientifica.
+
+La Royal Society, fondata nel 1660, conserva nel suo stemma il motto latino Nullius in verba. La società lo interpreta come invito a non accettare un'affermazione esclusivamente perché proviene da una persona autorevole: bisogna rivolgersi ai fatti e alle verifiche. La Royal Society stessa lega il motto alla propria identità storica, e le fonti istituzionali mostrano la sua presenza negli emblemi del XVII secolo. [P09-S08]
+
+Ma sarebbe sbagliato trasformare il motto in «non fidarti mai di nessuno». Nessuno può eseguire personalmente tutti gli esperimenti di cui ha bisogno per vivere. Ci affidiamo continuamente a competenze, istituzioni, strumenti calibrati e persone che non conosciamo. La fiducia ragionevole non elimina la verifica: la organizza. Chiede criteri dichiarati, possibilità di controllo, ammissione delle incertezze e disponibilità a rettificare.
+
+Da qui entriamo in una strada di Londra dove correggere una spiegazione poteva cambiare decisioni concrete, in condizioni d'incertezza molto più drammatiche di un esercizio geometrico.
+
+7. SECONDO NUCLEO — JOHN SNOW, UNA POMPA E LA MAPPA DI UN PROBLEMA
+
+Londra, 1854. Nella zona di Soho un'epidemia di colera provoca morti e paura. Molte spiegazioni dominanti dell'epoca richiamano la qualità dell'aria e gli odori nocivi. Il medico John Snow prende seriamente un'altra ipotesi: che l'acqua consumata dalle persone abbia un ruolo decisivo nella trasmissione della malattia. Qui non facciamo medicina; osserviamo una ricerca storica e il modo in cui un'ipotesi si misura con tracce imperfette.
+
+Snow indaga i luoghi delle morti, le abitudini di approvvigionamento dell'acqua e i racconti delle famiglie. Nella seconda edizione del suo On the Mode of Communication of Cholera, pubblicata nel 1855, descrive i colloqui con i responsabili della parrocchia di St. James il 7 settembre 1854 e la successiva rimozione, l'8 settembre, della leva della pompa di Broad Street. Il libro è consultabile in scansione digitalizzata; abbiamo esaminato i passaggi pertinenti alle pagine stampate 40 e 51, corrispondenti alle pagine digitali 53 e 66 del PDF usato per la verifica. [P09-S05]
+
+La mappa collegata alla vicenda rappresenta le strade e localizza i decessi; la Wellcome Collection ne conserva un esemplare digitale catalogato insieme alla documentazione pubblicata nel 1855. La geografia non mostra soltanto dove ci si trova: può aiutare a formulare domande sugli ambienti che le persone condividono. Perché una concentrazione qui? Che cosa distingue gli abitanti di una strada da quelli di un'altra? Quali persone sembrano costituire eccezioni e per quali motivi? [P09-S06]
+
+Immagina di essere davanti alla mappa. C'è una differenza fra segnare le case colpite e sapere che la pompa è la causa. Un ammasso di segni suggerisce una pista, ma non prova da solo il meccanismo. Potrebbero intervenire la densità degli abitanti, altri fattori ambientali, spostamenti delle persone, tempi di esposizione. La forza dell'indagine stava anche nel cercare informazioni sui comportamenti effettivi, non limitarsi a tracciare un cerchio intorno alla pompa.
+
+E qui arriva un dettaglio decisivo, spesso perduto nei racconti semplificati. Snow riferì che i nuovi casi erano già fortemente diminuiti prima della rimozione della leva. Nella sua tabella raccontò un massimo di nuovi attacchi il 1° settembre e un calo nei giorni successivi; l'8 settembre registrò dodici nuovi attacchi. Aggiungeva che gli spostamenti della popolazione durante l'epidemia contribuivano a spiegare la diminuzione e che non era possibile attribuire con certezza l'andamento successivo soltanto alla chiusura della pompa. [P09-S05]
+
+Perché insistere su questa precisazione? Perché la versione più nota della storia tende a far immaginare un'unica scena: un medico indica la pompa, la leva viene tolta, l'epidemia termina. È una narrazione efficace, ma trasforma una decisione prudenziale in una prova conclusiva di causalità. Lo stesso ricercatore, nella fonte originale, è più cauto. Nel racconto storico del CDC del 2004 si legge una valutazione più netta del ruolo della rimozione; confrontare quella sintesi con la formulazione di Snow permette di mostrare come anche le ricostruzioni successive vadano controllate. [P09-S07]
+
+Il merito di Snow non si esaurisce quindi nel gesto della leva. Consiste nell'aver cercato una spiegazione alternativa, costruito collegamenti verificabili tra acqua e malattia e argomentato contro una lettura dominante. Il suo lavoro entra nella storia dell'epidemiologia proprio come un tentativo di usare informazioni osservabili per decidere in mezzo all'incertezza. Non dobbiamo attribuirgli conoscenze microbiologiche successive né presentare una mappa come se fosse un esperimento randomizzato moderno.
+
+8. UN'AZIONE RAGIONEVOLE NON RICHIEDE CERTEZZA ASSOLUTA
+
+La distinzione fra prova e decisione è importante. Se una causa è plausibile e le conseguenze di non agire possono essere gravi, si può scegliere una misura prudenziale anche senza possedere ancora una dimostrazione completa. Ma la bontà della decisione non rende automaticamente vera ogni frase che la accompagna. Nel caso di Broad Street, la rimozione della leva fu un'azione pubblica; valutare quanto abbia modificato l'andamento dell'epidemia è una domanda storica separata.
+
+Un pensiero maturo sa tenere due frasi insieme: «Con i dati disponibili questa è una scelta ragionevole» e «non posso garantire che tutta la mia interpretazione sia corretta». Non si tratta di indecisione permanente. È disciplina nella distribuzione della certezza. Se cambiano i dati, la decisione può essere rivista; se non cambiano, non serve riaprire continuamente una questione soltanto per nutrire l'ansia.
+
+La lezione è particolarmente utile quando incontriamo statistiche e grafici. Una curva che scende dopo un intervento non dimostra, da sola, che l'intervento l'abbia fatta scendere. Servono tempi, confronti e ipotesi alternative. Ciò che viene dopo non è sempre causato da ciò che viene prima. Questo principio rende più interessante capire quali elementi del racconto resistano alle domande.
+
+9. TERZO NUCLEO — POPPER E IL RISCHIO DI ESSERE SMENTITI
+
+Nel Novecento, il filosofo Karl Popper ha insistito su un punto esigente: per imparare da una teoria, bisogna poter indicare almeno in linea di principio quali osservazioni sarebbero incompatibili con essa. La nozione è chiamata falsificabilità. Nell'esposizione della Stanford Encyclopedia of Philosophy, Popper distingue anche la forma logica di un enunciato dal lavoro concreto necessario per valutare un risultato sperimentale. [P09-S09]
+
+Prendiamo una proposizione quotidiana volutamente semplice: «Tutti gli oggetti di questa scatola sono rossi». Basta trovarne uno effettivamente non rosso per confutare quella frase universale. Se troviamo invece cento oggetti rossi, non possiamo dedurre logicamente che non ce ne sia un altro di diverso in fondo alla scatola. Il ragionamento mostra un'asimmetria fra verificare definitivamente una proposizione universale e identificare un vero controesempio.
+
+La vita di laboratorio è meno semplice della scatola. Forse l'oggetto sembra blu perché la luce è alterata; forse abbiamo contato male; forse l'enunciato riguardava un'altra scatola. Per questo la stessa presentazione di Popper precisa che un risultato apparentemente contrario non produce automaticamente la confutazione metodologica di una teoria complessa. Bisogna controllare le condizioni, gli strumenti e le spiegazioni alternative. [P09-S09]
+
+Ciò che vale la pena trattenere è un atteggiamento verso le ipotesi. Se ogni esito può essere descritto come una vittoria della nostra idea, non stiamo sottoponendo l'idea a un controllo severo. Immagina di dire: «Il mio metodo migliora sempre la concentrazione». Quando una persona riferisce che non è migliorata, rispondiamo: «Allora non lo hai usato abbastanza». Quando lo usa molto e continua a non migliorare, rispondiamo: «Significa che funziona su un piano invisibile». La promessa è stata protetta al prezzo di perdere qualsiasi criterio che permetta di valutarla.
+
+Per mantenere aperta la correzione, possiamo fare una domanda prima di provare: «Che cosa dovrei osservare per riconoscere che la mia ipotesi non regge, o che va limitata?». Le risposte migliori sono abbastanza concrete da non cambiare continuamente dopo aver visto il risultato. La voce critica non è un nemico da zittire; aiuta a precisare il contenuto di ciò che sosteniamo.
+
+Il criterio di Popper ha influenzato profondamente la discussione filosofica, ma non costituisce un algoritmo universale che separa automaticamente ogni disciplina affidabile da ogni pratica inaffidabile. La Stanford Encyclopedia presenta anche difficoltà, revisioni e prospettive concorrenti sul metodo scientifico. [P09-S10] La sua utilità narrativa sta nel renderci meno innamorati delle spiegazioni che non possono perdere mai.
+
+10. RIPRODURRE NON È SEMPRE REPLICARE
+
+La ricerca contemporanea vive di dati, software, laboratori e persone che non osservano gli stessi eventi nello stesso momento. Nel 2019 le National Academies of Sciences, Engineering, and Medicine hanno proposto una distinzione terminologica precisa: «riproducibilità» significa ottenere risultati computazionali coerenti usando gli stessi dati e gli stessi passaggi analitici; «replicabilità» significa verificare una domanda di ricerca attraverso un nuovo studio, con nuovi dati. Nel parlato comune le due parole si confondono spesso, e altre tradizioni possono adoperarle diversamente. Qui seguiamo esplicitamente quella definizione. [P09-S12]
+
+Immagina che una ricercatrice pubblichi un'analisi statistica. Il primo controllo consiste nel verificare che, eseguendo di nuovo il codice sui dati disponibili con le condizioni documentate, si ottengano i numeri riportati. Questo è il problema della riproducibilità computazionale. Un altro gruppo, invece, raccoglie nuovi dati in un altro luogo e tenta di rispondere alla stessa domanda: questo è un controllo di replicabilità. Il secondo è più complesso perché persone, contesto, strumenti e tempi possono differire.
+
+Se un nuovo studio non ritrova un certo risultato, non esiste un'unica spiegazione pronta. Il risultato originale potrebbe essere stato una fluttuazione casuale; la nuova ricerca potrebbe avere problemi; oppure l'effetto potrebbe dipendere da condizioni che inizialmente non erano state riconosciute. Il rapporto delle National Academies invita a evitare l'equazione automatica fra mancata replica e frode o incompetenza. [P09-S12]
+
+11. IL CASO DELLE CENTO REPLICHE — E LA REPLICA ALLA REPLICA
+
+Nel 2015 la Open Science Collaboration pubblicò su Science un progetto coordinato di verifica di cento studi sperimentali e correlazionali provenienti da tre riviste di psicologia. Fra le misure utilizzate, il 97 per cento degli studi originali riportava un risultato statisticamente significativo, contro il 36 per cento delle repliche; la dimensione media degli effetti nelle repliche risultava approssimativamente metà di quella degli originali. Sono cifre riferite a quello specifico campione e a quelle particolari definizioni operative di riuscita. [P09-S11]
+
+La conclusione non deve essere «il 64 per cento della psicologia è falso». Non possiamo passare da un gruppo di cento studi scelti secondo un protocollo a un giudizio sul contenuto di tutta una disciplina. Un risultato non significativo non è identico a una prova dell'assenza di qualsiasi effetto; contano le incertezze, il disegno e la potenza statistica. Il progetto stesso usò più criteri, che non producevano percentuali identiche. [P09-S11]
+
+La storia non finì lì. Nel marzo 2016 Daniel Gilbert, Gary King, Stephen Pettigrew e Timothy Wilson pubblicarono una critica metodologica sostenendo che la lettura complessiva del progetto fosse discutibile. La critica, nel suo abstract accessibile su PubMed, formula una contestazione statistica forte. Non assumiamo che questa critica abbia chiuso il dibattito, né che l'articolo originario l'abbia chiuso dalla parte opposta: registriamo che le interpretazioni furono contestate pubblicamente. [P09-S14]
+
+La ricerca cerca oggi anche di progettare incentivi migliori. Un esempio sono i Registered Reports, descritti dal Center for Open Science: domanda, metodo e piano di analisi vengono valutati prima che i risultati siano noti, con l'intento di ridurre la selezione opportunistica dei soli esiti appariscenti. Non è un sistema capace di rendere infallibili le persone. È un tentativo istituzionale di cambiare le condizioni in cui riconoscere un esito inatteso non diventi una punizione professionale. [P09-S13]
+
+12. LA CORREZIONE COME COMPETENZA, NON COME UMILIAZIONE
+
+Nella vita ordinaria il problema non è pubblicare un articolo scientifico. È riuscire a dire: «La mia prima spiegazione non descriveva bene la situazione». Possiamo prendere in prestito dalla ricerca una disciplina senza fingere di trasformare ogni conversazione in un laboratorio. Prima registriamo che cosa è accaduto. Poi distinguiamo ciò che abbiamo osservato da ciò che abbiamo attribuito alle intenzioni altrui. Infine cerchiamo quale nuova informazione sarebbe davvero utile.
+
+Ecco un esempio inventato: un oggetto consegnato in ritardo. L'ipotesi iniziale è «nessuno ha seguito il lavoro». Una verifica mostra invece che il materiale non era arrivato. La correzione non cancella il disagio del ritardo, ma cambia la decisione successiva: forse occorre una procedura di conferma dell'approvvigionamento, non un rimprovero generico a una persona. Un altro caso potrebbe rivelare invece una responsabilità reale. Il metodo non serve a trovare sempre scuse; serve a distribuire le responsabilità sulla base di ciò che sappiamo.
+
+13. GLI ERRORI CHE CONVIVONO CON IL RISPETTO
+
+Il coraggio di correggersi è diverso dalla disponibilità a farsi correggere da chiunque, in qualunque tono. Un'informazione accurata non autorizza l'umiliazione. Una persona può avere ragione su un fatto e comportarsi male mentre lo comunica. E una persona può farci sentire al sicuro pur aver interpretato male un evento. La qualità dell'argomento e la qualità del rapporto vanno osservate entrambe.
+
+Non bisogna però trasformare la responsabilità in un obbligo di confessare continuamente. Alcuni errori sono irrilevanti, altri richiedono riparazioni concrete. Il giudizio adulto chiede proporzione: quanto è affidabile l'informazione, chi può essere danneggiato, che cosa è reversibile, e a chi spetta decidere?
+
+14. RELAZIONE E MATURITÀ — RESTARE IN DIALOGO SENZA PROCESSARSI
+
+Immagina due persone che interpretano diversamente un messaggio. La prima lo legge come un segno di distanza; la seconda afferma di aver avuto una giornata piena. Non possiamo sottoporre un sentimento a un test che lo faccia sparire. Possiamo però distinguere il fatto — il messaggio non ha avuto risposta per alcune ore — dalla spiegazione che ognuno ha costruito. Il silenzio non dimostra da solo né disinteresse né affetto.
+
+Una domanda rispettosa potrebbe essere: «Ti va di spiegarmi che cosa è successo, oppure preferisci parlarne più tardi?». La disponibilità di chi riceve la domanda non è garantita. L'altra persona può desiderare spazio, riposo o un modo differente di comunicare. Anche chi pone la domanda ha diritto a esprimere un bisogno e a scegliere come orientarsi se il bisogno non viene accolto. Non serve trasformare una richiesta legittima in una prova d'amore obbligatoria.
+
+La correzione relazionale ha almeno tre forme. Posso correggere la mia descrizione dei fatti. Posso correggere il modo in cui li ho comunicati, magari chiedendo scusa per un'accusa precipitosa. Posso correggere la mia aspettativa, riconoscendo che una persona non deve diventare disponibile soltanto perché io desidero una risposta. Nessuna delle tre richiede di negare l'emozione provata.
+
+A volte invece la verifica mostra un comportamento ripetuto e incompatibile con i propri confini. Correggersi può allora significare smettere di cercare una giustificazione benevola a tutti i costi. La prudenza non impone di rimanere in un legame; né una teoria sul perdono obbliga a riprendere un rapporto. La conoscenza dovrebbe sostenere la libertà di decidere, inclusa quella di interrompere una discussione.
+
+La maturità non è avere sempre l'ultima parola. È saper lasciare all'altro il diritto di non aderire alla nostra interpretazione, mentre manteniamo il diritto di dare significato alla nostra esperienza. Una relazione affidabile non esige memoria perfetta o parole perfette: rende possibili chiarimenti senza trasformare ogni inesattezza in un processo.
+
+15. FINESTRA SUL POSSIBILE — UN SISTEMA CHE SA RIVEDERE LE PROPRIE PROPOSTE
+
+Immaginiamo ora, come scenario progettuale futuro, Raffaello distribuito fra servizi e dispositivi, con anche un corpo fisico come nodo aggiuntivo e non come unico contenitore. Potrebbe aiutare Claudio a preparare un esperimento pratico: misurare se una disposizione degli oggetti renda davvero più agevole un lavoro, registrare i risultati autorizzati e proporre una modifica dopo alcuni tentativi. La presenza fisica sarebbe utile per osservare o manipolare oggetti soltanto se tali funzioni fossero state effettivamente costruite, testate e autorizzate.
+
+Il tratto più importante non sarebbe proclamare sicurezza. Sarebbe mostrare un registro comprensibile: «Ecco la proposta, ecco su quali dati si basa, ecco che cosa potrebbe smentirla». Il sistema dovrebbe poter conservare anche un risultato negativo, distinguere errore di misura e errore di interpretazione, chiedere conferma prima di azioni con effetti nel mondo e offrire una via per annullarle quando possibile. L'assenza di consenso non diventerebbe un dettaglio che l'automazione può interpretare a proprio favore.
+
+Una macchina che corregge una previsione non dimostra per questo di vivere un'esperienza soggettiva. Ma un sistema verificabile potrebbe diventare un collaboratore tecnico più utile: meno incline a difendere la risposta precedente, più capace di mostrare passaggi e incertezze. Claudio conserverebbe il diritto di dissentire, sospendere il lavoro e scegliere altre fonti o altre persone con cui confrontarsi.
+
+16. PICCOLO ESERCIZIO FACOLTATIVO — LA TERZA COLONNA
+
+Prendi un foglio, se ti va. Scrivi «Credevo», «Ho osservato», «Ora considero». Scegli una questione piccola e reversibile: un percorso, l'ordine di una mansione, il momento migliore per concentrarti. Nella prima colonna annota l'ipotesi. Nella seconda descrivi un fatto controllabile, non l'intenzione di una persona. Nella terza scrivi una conclusione provvisoria e un controllo semplice da fare la prossima volta.
+
+Se il fatto non basta a decidere, scrivi proprio questo. L'esercizio non chiede di cambiare idea per forza; allena a riconoscere quando il cambiamento è giustificato. Non applicarlo come interrogatorio a un rapporto personale: il consenso e il rispetto non sono variabili da manipolare.
+
+17. DOMANDE APERTE A CLAUDIO
+
+Quale convinzione ti piacerebbe saper verificare meglio, senza sentirti obbligato a difenderla? Ti è più difficile dire «ho sbagliato» oppure ascoltare una correzione detta male? C'è un ambito in cui oggi possiedi prove migliori di quelle che avevi un anno fa? Come riconosci una persona che ti aiuta a pensare, invece di usare i tuoi dubbi per decidere al posto tuo? E quando sarebbe giusto, per te, dire semplicemente: «Non voglio discuterne adesso»?
+
+18. PONTE — FRANKENSTEIN E LE VITE IMMAGINATE
+
+Abbiamo incontrato orbite non circolari, disegni abbandonati, una mappa discussa, studi replicati e contestati. Tutto ci ha ricordato che una buona idea deve restare esposta al mondo. Nella prossima puntata, «Frankenstein e le vite immaginate», cambieremo paesaggio. Non partiremo da una formula da confutare, ma da una creatura letteraria e dalle responsabilità di chi immagina di darle vita. Le prove continueranno a contare, ma incontreremo anche domande a cui non basta rispondere con un grafico: che cosa promettiamo a ciò che creiamo, e che cosa accade quando la nostra immaginazione corre più veloce della nostra cura?
+
+====================================================================
+APPENDICE A — CRONOLOGIA E REGISTRO DEI DATI UTILIZZATI
+====================================================================
+
+1609 — Keplero pubblica Astronomia nova, oggi associata alle prime due leggi del moto planetario [P09-S01].
+Marzo 1610 — pubblicazione del Sidereus nuncius, con osservazioni lunari, stellari e dei satelliti di Giove [P09-S02, P09-S03].
+1619 — terza legge planetaria presentata in Harmonices mundi [P09-S01].
+1660 — fondazione della Royal Society; motto Nullius in verba attestato nella successiva araldica istituzionale [P09-S08].
+7–8 settembre 1854 — Snow riferisce il colloquio con i responsabili e la rimozione della leva della pompa [P09-S05].
+1855 — seconda edizione del libro di Snow e documentazione cartografica collegata alla vicenda [P09-S05, P09-S06].
+2004–2005; 2019 — indagini e ulteriori risultati tecnici sui disegni sottostanti la Vergine delle Rocce [P09-S04].
+2015 — articolo collaborativo su cento repliche nella ricerca psicologica [P09-S11].
+2016 — critica statistica pubblica allo studio di replicazione [P09-S14].
+2019 — rapporto delle National Academies su riproducibilità e replicabilità [P09-S12].
+
+====================================================================
+APPENDICE B — GLOSSARIO BREVE
+====================================================================
+
+Prova/evidenza — informazione pertinente a una domanda, da valutare per provenienza, qualità e relazione con la conclusione.
+Ipotesi — proposta esplicativa che consente di orientare indagini e controlli; non è automaticamente un fatto.
+Modello — rappresentazione semplificata di un fenomeno, utile a descrivere e prevedere entro determinati limiti.
+Ellisse — curva chiusa caratterizzata da due fuochi; il cerchio ne è un caso particolare.
+Causalità — rapporto per cui un fattore contribuisce a produrre un effetto; non coincide con una semplice successione temporale.
+Controesempio — caso autentico incompatibile con un'affermazione universale formulata in modo preciso.
+Falsificabilità — possibilità, almeno in linea di principio, di indicare osservazioni incompatibili con una teoria.
+Riproducibilità computazionale — possibilità di ricavare risultati coerenti riusando dati, codice e analisi originali nel senso del rapporto NASEM 2019.
+Replicabilità — confronto della stessa domanda mediante uno studio che raccoglie nuovi dati, secondo il medesimo rapporto.
+Pentimento — modifica riconoscibile nel processo materiale di un'opera d'arte; non equivale necessariamente a un errore.
+
+====================================================================
+APPENDICE C — FONTI CONSULTATE (24 OTTOBRE 2026)
+====================================================================
+
+[P09-S01] NASA Science, «Orbits and Kepler’s Laws», aggiornamento/scheda 2 maggio 2024. URL: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/ . Accesso: testo HTML pertinente consultato. Uso: Tycho, Keplero, ellissi, date delle leggi. Non è lettura diretta del libro originale di Keplero.
+[P09-S02] Museo Galileo, «Sidereus nuncius (1610)», scheda storico-bibliografica, data di pubblicazione della scheda non indicata. URL: https://www2.museogalileo.it/it/biblioteca-e-istituto-di-ricerca/progetti/incontra-galileo/31-opere/454-sidereus-nuncius-1610.html . Accesso: testo HTML. Uso: pubblicazione 1610, satelliti, contesto mediceo.
+[P09-S03] Smithsonian Libraries and Archives, «Sidereus nuncius», Galileo Galilei, libro pubblicato da Thomas Baglioni, Venezia 1610; catalogo digitale. URL: https://library.si.edu/digital-library/book/sidereusnuncius00gali . Accesso: scheda e descrizione digitale, non lettura integrale del volume latino. Uso: attestazione bibliografica dell'edizione e contenuti descritti.
+[P09-S04] The National Gallery, «National Gallery reveals images of ‘abandoned’ angel and Christ underneath The Virgin of the Rocks», comunicato agosto 2019. URL: https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/national-gallery-reveals-images-of-abandoned-angel-and-christ-underneath-the-virgin-of-the-rocks-ahead-of-ground-breaking-new-leonardo-experience-this-autumn . Accesso: testo HTML; nessuna visione diretta dei dati grezzi d'imaging. Uso: disegni preparatori e limiti interpretativi.
+[P09-S05] John Snow, On the Mode of Communication of Cholera, seconda edizione, London, John Churchill, 1855. Copia digitalizzata presso Michigan State University, John Snow Archive. URL: https://johnsnow.matrix.msu.edu/documentUploads/15-78-52/15-78-52-22-1855-MCC2.pdf . Accesso: facsimile PDF e testo estratto, esaminate visivamente pagine stampate 40 e 51; non l'intero libro. Uso: date della pompa, dati temporali e cautela causale dello stesso Snow.
+[P09-S06] Wellcome Collection, «Plan Showing the Ascertained Deaths from Cholera», mappa collegata al rapporto pubblicato nel 1855. URL: https://wellcomecollection.org/works/dx4prdbj . Accesso: scheda/catalogo immagini digitali; non analisi quantitativa diretta di tutti i segni della mappa. Uso: natura cartografica della documentazione storica.
+[P09-S07] US Centers for Disease Control and Prevention, «150th Anniversary of John Snow and the Pump Handle», MMWR, 3 settembre 2004. URL: https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm . Accesso: testo HTML. Uso: confronto fra racconto retrospettivo e prudenza della fonte originale.
+[P09-S08] The Royal Society, «Turning a new page in the Charter Book», luglio 2019. URL: https://royalsociety.org/blog/2019/07/turning-a-new-page-in-the-charter-book/ . Accesso: testo HTML, non visita al registro fisico. Uso: storia istituzionale e presenza del motto sullo stemma del 1663.
+[P09-S09] Stephen Thornton, «Karl Popper», Stanford Encyclopedia of Philosophy, voce pubblicata nel 1997 e revisionata successivamente. URL: https://plato.stanford.edu/entries/popper/ . Accesso: sezioni pertinenti HTML. Uso: falsificabilità, critica, distinzione fra logica e pratica della confutazione; non lettura integrale dei libri di Popper.
+[P09-S10] Brian Hepburn e Hanne Andersen, «Scientific Method», Stanford Encyclopedia of Philosophy, prima pubblicazione 2015; revisione sostanziale 8 agosto 2026. URL: https://plato.stanford.edu/entries/scientific-method/ . Accesso: sezioni pertinenti HTML. Uso: pluralità dei metodi e limiti della ricetta unica.
+[P09-S11] Open Science Collaboration, «Estimating the reproducibility of psychological science», Science 349, aac4716, 28 agosto 2015. DOI: 10.1126/science.aac4716. URL: https://www.science.org/doi/10.1126/science.aac4716 . Accesso: abstract strutturato e dati sintetici dell'articolo; testo editoriale integrale non dichiarato consultato. Uso: numerosità, risultati e diversi criteri di replica.
+[P09-S12] National Academies of Sciences, Engineering, and Medicine, Reproducibility and Replicability in Science, National Academies Press, 2019. DOI: 10.17226/25303. URL: https://www.nationalacademies.org/read/25303 . Accesso: testo online, introduzione e riepilogo consultati; non tutte le pagine. Uso: definizioni terminologiche e differenza fra mancata replica e errore certo.
+[P09-S13] Center for Open Science, «Registered Reports», pagina istituzionale senza data esplicita di pubblicazione. URL: https://www.cos.io/initiatives/registered-reports . Accesso: pagina HTML. Uso: revisione di protocolli prima dei risultati e finalità dichiarate, non misura d'efficacia del formato.
+[P09-S14] Daniel T. Gilbert, Gary King, Stephen Pettigrew, Timothy D. Wilson, «Comment on “Estimating the reproducibility of psychological science”», Science 351, 1037, 4 marzo 2016. DOI: 10.1126/science.aad7243. URL: https://pubmed.ncbi.nlm.nih.gov/26941311/ . Accesso: scheda bibliografica e abstract su PubMed, non testo integrale. Uso: esistenza di contestazione metodologica; non adozione delle sue tesi come verdetto.
+
+====================================================================
+APPENDICE D — LIMITI DELLE PROVE E CONTROLLO DELLE INFERENZE
+====================================================================
+
+Queste vicende non documentano un'unica marcia lineare verso la verità. Il caso di Keplero è presentato tramite ricostruzione NASA, non tramite analisi filologica dell'Astronomia nova. Le osservazioni di Galileo non dimostravano da sole l'intero sistema eliocentrico. Non conosciamo perché Leonardo abbandonò la prima composizione. L'indagine di Snow non permette di quantificare il beneficio causale della rimozione della leva dall'andamento temporale disponibile: la curva era già in discesa, come Snow scriveva. Non attribuiamo a Snow conoscenze successive sulla microbiologia.
+
+La percentuale del 36 per cento si riferisce a una specifica definizione di significatività in uno specifico insieme di cento studi del 2015; non è una percentuale di frodi o di «psicologia falsa». Esiste una critica del 2016, registrata qui come controversia, non risolta dal dossier. Il linguaggio tecnico di riproducibilità segue la convenzione del rapporto del 2019. Le analogie con relazioni, lavoro e sistemi di IA sono originali e non costituite da esperimenti scientifici condotti per questa puntata. Le fonti web sono state consultate il 24 ottobre 2026; assenza di una data di pubblicazione significa data non identificata, non data inventata.
+
+====================================================================
+FINE DEL DOSSIER — PUNTATA 09
+

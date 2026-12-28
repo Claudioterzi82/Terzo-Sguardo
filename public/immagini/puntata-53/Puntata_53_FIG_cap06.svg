@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495.27559055118115" height="165" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 165" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495.27559055118115" height="165"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-165)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="495.27559055118115" height="165" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,94%,90%); fill-rule: evenodd;"/>
+			<rect x="0" y="161" width="495.27559055118115" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,49%,22%); fill-rule: evenodd;"/>
+			<text x="18" y="141" style="font-family: SansB; font-size: 13px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,282) scale(1,-1)">La carta e le sue revisioni</text>
+			<text x="18" y="125" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,250) scale(1,-1)">Cronologia documentata • intervalli non in scala</text>
+			<path d="M 52,78 L 443,78 Z" style="stroke: rgb(71%,49%,22%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="52" cy="78" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="35.76" y="95" style="font-family: SansB; font-size: 14px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,190) scale(1,-1)">1215</text>
+			<text x="23.8925" y="55" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)">Concessione</text>
+			<text x="21.591249999999995" y="42" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,84) scale(1,-1)">e annullamento</text>
+			<circle cx="149" cy="78" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="132.76" y="95" style="font-family: SansB; font-size: 14px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,190) scale(1,-1)">1216</text>
+			<text x="134.2775" y="55" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)">Nuova</text>
+			<text x="129.42725" y="42" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,84) scale(1,-1)">emissione</text>
+			<circle cx="247" cy="78" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="230.76" y="95" style="font-family: SansB; font-size: 14px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,190) scale(1,-1)">1217</text>
+			<text x="232.2775" y="55" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)">Nuova</text>
+			<text x="227.42725" y="42" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,84) scale(1,-1)">emissione</text>
+			<circle cx="345" cy="78" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="328.76" y="95" style="font-family: SansB; font-size: 14px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,190) scale(1,-1)">1225</text>
+			<text x="330.2775" y="55" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)">Nuova</text>
+			<text x="325.42725" y="42" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,84) scale(1,-1)">emissione</text>
+			<circle cx="443" cy="78" r="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,23%); fill-rule: evenodd;"/>
+			<text x="426.76" y="95" style="font-family: SansB; font-size: 14px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,190) scale(1,-1)">1297</text>
+			<text x="428.7075" y="55" style="font-family: SansB; font-size: 10px;fill: rgb(9%,20%,23%); stroke:none;" transform="translate(0,110) scale(1,-1)">Forma</text>
+			<text x="424.2755" y="42" style="font-family: Sans; font-size: 9px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,84) scale(1,-1)">statutaria</text>
+			<text x="18" y="12" style="font-family: Sans; font-size: 8px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,24) scale(1,-1)">Fonte: P53-S02, S06.</text>
+			<text x="455.44062961368115" y="10" style="font-family: SerifI; font-size: 10px;fill: rgb(34%,39%,41%); stroke:none;" transform="translate(0,20) scale(1,-1)">Terzi</text>
+		</g>
+	</g>
+</svg>

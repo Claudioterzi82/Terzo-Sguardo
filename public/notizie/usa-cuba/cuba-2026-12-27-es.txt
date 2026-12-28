@@ -1,0 +1,37 @@
+Cuba y Estados Unidos. ¿Quién le puso fecha a la guerra?
+
+Primera edición · Datos al 27 de diciembre de 2026, a las 09.00 UTC
+
+https://terzosguardo.com/es/notizie/usa-cuba/
+
+Para los acontecimientos políticos, el plazo comienza con la publicación y termina a las 23.59 UTC del día indicado. Para la red eléctrica rige el día según la hora local de Cuba. Los sucesos pueden coincidir y sus probabilidades no se suman.
+
+28 de diciembre de 2026 · ≈56%
+
+¿Alcanzará la máxima afectación nacional por déficit de generación al menos 1.500 MW?
+
+Usaremos el dato real de la UNE del día 28, que normalmente se publica en el parte del 29. Nuestra estimación puntual es de 1.626 MW frente a los 1.139 MW de referencia. Para calcular la puntuación usaremos la fracción exacta 5/9.
+
+7 de enero de 2027 · 15%
+
+¿Habrán atacado físicamente las Fuerzas Armadas de Estados Unidos algún objetivo en territorio cubano?
+
+Cuentan los bombardeos, los lanzamientos de armas que hagan impacto y las acciones armadas terrestres contra objetivos en Cuba. Quedan excluidos los ejercicios militares, las sanciones, las operaciones exclusivamente informáticas, los incidentes involuntarios y las acciones en aguas internacionales. Exigimos una confirmación oficial corroborada por una fuente periodística independiente o dos reconstrucciones independientes basadas en pruebas distintas.
+
+31 de enero de 2027 · 35%
+
+¿Coincidirán ambos gobiernos en confirmar públicamente la celebración de una nueva reunión bilateral?
+
+La reunión deberá haberse celebrado dentro del plazo, en persona o por videoconferencia, con representantes de cada parte de rango al menos de viceministro o equivalente. Se requieren dos comunicaciones oficiales dentro del plazo, con la fecha de la reunión y al menos un tema en común. No basta una llamada telefónica de la que informe una sola de las partes.
+
+Nuestra estimación para el 28 de diciembre es de 1.626 MW. En los últimos siete días, cuatro máximos alcanzaron al menos 1.500 MW. Sumamos un caso a favor y otro en contra para evitar certezas con una muestra tan pequeña. Obtenemos (4 + 1) / (7 + 2) = 5/9, cerca del 56%. Si usáramos los 25 días, con la misma corrección llegaríamos a 23/27, alrededor del 85%. Esa diferencia muestra cuánto influye el período del pasado que aún consideramos pertinente.
+
+Para el conflicto cambiamos de método. No disponemos de 25 crisis cubanas comparables. Asignamos un peso a cada una de tres explicaciones alternativas sobre cuál es hoy la intención predominante de Washington. Para cada una estimamos después la probabilidad de que se produzca un ataque de aquí al 7 de enero. Los pesos y las probabilidades condicionales son juicios de la redacción, explícitos y discutibles. El cálculo se puede repetir. Su acierto está por demostrar.
+
+Nuestro cálculo es 0,55 × 5% + 0,25 × 1% + 0,20 × 60% = 15%. Si trasladamos diez puntos de peso de la hipótesis de presión a la de preparación del ataque, subimos al 20,5%. Si los trasladamos en sentido contrario, bajamos al 9,5%. Es una prueba de sensibilidad y carece del valor estadístico de un intervalo de confianza.
+
+Para la reunión asignamos a las mismas tres hipótesis probabilidades condicionales del 30%, el 70% y el 5%. El promedio ponderado es del 35%. Exigir la doble confirmación nos expone a un error concreto. Puede haber verdadera actividad diplomática en secreto y que la respuesta a nuestra pregunta siga siendo «no».
+
+La puntuación de Brier es el cuadrado de la diferencia entre la probabilidad expresada como fracción y el resultado, que vale 1 si el hecho ocurre y 0 si no ocurre. Con un 15%, un ataque nos cuesta 0,7225 puntos y su ausencia, 0,0225. Gana la puntuación más baja. También compararemos el promedio con el de quien siempre asigna un 50% y el de quien siempre dice «no». [40]
+
+Para la red eléctrica esperaremos hasta el 4 de enero y para el ataque, hasta el 14 de enero, por si llegan confirmaciones tardías de hechos ocurridos dentro del plazo. Si no hay noticias creíbles de un ataque, el resultado será «no». Si hay pruebas sólidas pero irreconciliables o falta un parte, dejaremos el caso sin resolver, fuera del promedio y a la vista en el registro. Para la reunión cuenta lo que sea público al 31 de enero.

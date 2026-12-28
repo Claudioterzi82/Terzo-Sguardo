@@ -1,0 +1,6 @@
+html[lang="he"] body{font-family:Arial,"Noto Sans Hebrew",sans-serif}html[lang="he"] .article-body{direction:rtl;text-align:right;line-height:1.9}html[lang="he"] h1,html[lang="he"] h2{letter-spacing:0;line-height:1.35}html[lang="he"] .angelo-detail,html[lang="he"] audio,html[lang="he"] iframe{direction:ltr}
+/* Full language names remain readable, including on narrow screens. */
+.angelo-languages{gap:.4rem;flex-wrap:wrap}
+@media(max-width:560px){.language-switch.article-language-switch.angelo-languages a{font:600 .78rem/1.3 system-ui,sans-serif;min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere}.language-switch.article-language-switch.angelo-languages a::after{content:none}}
+html[lang="bn"] .article-body,html[lang="hi"] .article-body,html[lang="ko"] .article-body,html[lang="ja"] .article-body{line-height:1.9;overflow-wrap:break-word}
+html[lang="bn"] .reading-header h1,html[lang="hi"] .reading-header h1,html[lang="ko"] .reading-header h1,html[lang="ja"] .reading-header h1{line-height:1.35}

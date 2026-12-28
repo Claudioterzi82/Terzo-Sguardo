@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Terzo Sguardo · Pódcast (Español)</title>
+    <link>https://terzosguardo.com/es/podcast/</link>
+    <description>Conversaciones editoriales y artículos completos con imágenes y fuentes.</description>
+    <language>es-ES</language>
+    <atom:link href="https://terzosguardo.com/es/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Claudio Terzi</itunes:author>
+    <itunes:summary>Conversaciones editoriales y artículos completos con imágenes y fuentes.</itunes:summary>
+    <itunes:image href="https://terzosguardo.com/assets/podcast-cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Cuba tras el ataque. ¿Y si el diálogo empezara por el agua?</title>
+      <link>https://terzosguardo.com/es/notizie/cuba-28-dicembre-2026/</link>
+      <guid isPermaLink="false">terzosguardo:es-cuba-20261228</guid>
+      <description>Trump ha dicho a The Wall Street Journal que Washington no busca volver a atacar de inmediato. Los países del Caribe se han ofrecido a mediar. Un primer objetivo podría ser garantizar la llegada de repuestos para los acueductos de La Habana. Diálogo con voces de IA · Sound</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:49 GMT</pubDate>
+      <itunes:author>Claudio Terzi</itunes:author>
+      <enclosure url="https://terzosguardo.com/ascolto/cuba28/es.mp3" length="959263" type="audio/mpeg" />
+      <itunes:duration>74</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-11-17 — TERZO SGUARDO — Las consecuencias antes que los eslóganes · Conversación de NotebookLM, no lectura íntegra</title>
+      <link>https://terzosguardo.com/es/leggi/news-2026-11-17/</link>
+      <guid isPermaLink="false">terzosguardo:es-news-2026-11-17</guid>
+      <description>Cinco noticias, sus fuentes y una lectura crítica: las consecuencias concretas antes que los eslóganes. Conversación de NotebookLM, no lectura íntegra</description>
+      <enclosure url="https://terzosguardo.com/media/news-2026-11-17/es-c60ff4ab6e0c.m4a" length="10666584" type="audio/mp4" />
+      <itunes:duration>874</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+Cuba e Stati Uniti. Chi ha messo la guerra sul calendario?
+
+Prima edizione · Dati al 27 dicembre 2026, ore 09.00 UTC
+
+https://terzosguardo.com/notizie/usa-cuba/
+
+Per gli eventi politici la finestra parte dalla pubblicazione e termina alle 23.59 UTC del giorno indicato. Per la rete elettrica vale la giornata locale cubana. Gli eventi possono coesistere e le loro probabilità non si sommano.
+
+28 dicembre 2026 · ≈56%
+
+Il massimo nazionale di potenza interrotta per deficit raggiungerà almeno 1.500 MW?
+
+Useremo il consuntivo UNE del 28, di norma nel bollettino del 29. Stima puntuale 1.626 MW contro il riferimento di 1.139 MW. Per il punteggio useremo la frazione esatta 5/9.
+
+7 gennaio 2027 · 15%
+
+Le forze armate statunitensi avranno colpito fisicamente un obiettivo in territorio cubano?
+
+Contano bombardamenti, lanci di armi con impatto o azioni armate a terra contro obiettivi a Cuba. Escludiamo esercitazioni, sanzioni, operazioni solo informatiche, incidenti involontari e azioni in acque internazionali. Chiediamo conferma ufficiale corroborata da una fonte giornalistica indipendente oppure due ricostruzioni indipendenti con prove distinte.
+
+31 gennaio 2027 · 35%
+
+I due governi avranno confermato pubblicamente lo stesso nuovo incontro bilaterale?
+
+Deve essersi svolto nella finestra, in presenza o per video, a livello almeno di viceministro o equivalente per ciascuna parte. Servono due comunicazioni ufficiali entro il termine, con data dell’incontro e almeno un tema comune. Una telefonata riferita da una parte sola non basta.
+
+La nostra stima per il 28 dicembre è 1.626 MW. Negli ultimi sette giorni quattro massimi hanno raggiunto almeno 1.500 MW. Aggiungiamo un caso favorevole e uno contrario per evitare certezze su un campione così piccolo. Otteniamo (4 + 1) / (7 + 2) = 5/9, circa il 56%. Se usassimo tutti e 25 i giorni, con la stessa correzione arriveremmo a 23/27, circa l’85%. Questa distanza misura quanto conti scegliere il passato che riteniamo ancora pertinente.
+
+Sul conflitto il metodo cambia. Non abbiamo 25 crisi cubane comparabili. Assegniamo pesi a tre spiegazioni alternative di quale sia, oggi, l’intenzione prevalente di Washington. Per ciascuna stimiamo poi la probabilità di un attacco entro il 7 gennaio. I pesi e le probabilità condizionate sono giudizi editoriali, espliciti e discutibili. Il calcolo può essere ripetuto. La sua accuratezza resta da dimostrare.
+
+Il nostro calcolo è 0,55 × 5% + 0,25 × 1% + 0,20 × 60% = 15%. Se trasferiamo dieci punti di peso dalla pressione alla preparazione dell’attacco, saliamo al 20,5%. Spostandoli in senso opposto scendiamo al 9,5%. È una prova di sensibilità, priva del valore di un intervallo statistico di confidenza.
+
+Per l’incontro attribuiamo alle stesse tre ipotesi probabilità condizionate del 30%, 70% e 5%. La media ponderata è 35%. Il requisito della doppia conferma ci espone a un errore preciso. Può esserci vera diplomazia in segreto e il risultato della nostra domanda restare «no».
+
+Il punteggio di Brier è il quadrato della differenza fra la probabilità scritta come frazione e il risultato, 1 se accade, 0 se non accade. Con il 15% un attacco costa 0,7225 punti, la sua assenza 0,0225. Vince il punteggio più basso. Confronteremo la media anche con chi assegna sempre il 50% e con chi dice sempre «no». [40]
+
+Per la rete aspetteremo fino al 4 gennaio e per l’attacco fino al 14 gennaio per controllare eventuali conferme tardive di fatti avvenuti entro la scadenza. In assenza di notizie credibili dell’attacco l’esito sarà «no». Con prove serie ma inconciliabili o un bollettino mancante lasceremo il caso irrisolto, fuori dalla media e visibile nel registro. Per l’incontro conta ciò che è pubblico al 31 gennaio.

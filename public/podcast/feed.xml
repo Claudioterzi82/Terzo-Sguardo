@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Terzo Sguardo · Podcast</title>
+    <link>https://terzosguardo.com/podcast/</link>
+    <description>Audio editoriali di Claudio Terzi collegati a notizie e cultura. Sono opere audio distinte; testi integrali, immagini e fonti restano negli articoli.</description>
+    <language>it-IT</language>
+    <atom:link href="https://terzosguardo.com/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Claudio Terzi</itunes:author>
+    <itunes:summary>Audio editoriali di Claudio Terzi collegati a notizie e cultura. Sono opere audio distinte; testi integrali, immagini e fonti restano negli articoli.</itunes:summary>
+    <itunes:image href="https://terzosguardo.com/assets/podcast-cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Cuba dopo il raid. E se il dialogo ripartisse dall’acqua?</title>
+      <link>https://terzosguardo.com/notizie/cuba-28-dicembre-2026/</link>
+      <guid isPermaLink="false">terzosguardo:it-cuba-20261228</guid>
+      <description>Trump dice al Wall Street Journal che Washington non cerca un secondo attacco nell’immediato. I Paesi dei Caraibi si sono offerti di mediare. Un primo obiettivo potrebbe essere garantire l’arrivo dei ricambi per gli acquedotti dell’Avana. Dialogo con voci IA · Sound</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:49 GMT</pubDate>
+      <itunes:author>Claudio Terzi</itunes:author>
+      <enclosure url="https://terzosguardo.com/ascolto/cuba28/it.mp3" length="1075641" type="audio/mpeg" />
+      <itunes:duration>77</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Perché cambiare idea non è incoerenza</title>
+      <link>https://terzosguardo.com/leggi/puntata-44/</link>
+      <guid isPermaLink="false">terzosguardo:it-puntata-44</guid>
+      <description>Dalla prima convinzione alla revisione responsabile Discussione NotebookLM, non lettura integrale</description>
+      <enclosure url="https://terzosguardo.com/ascolto/puntata-44/it-b3d3359dcf41.m4a" length="17602152" type="audio/mp4" />
+      <itunes:duration>1444</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>L’Angelo caduto · Discussione NotebookLM, non lettura integrale</title>
+      <link>https://terzosguardo.com/leggi/angelo-caduto/</link>
+      <guid isPermaLink="false">terzosguardo:it-angelo-caduto</guid>
+      <description>La luce che resta nella ferita. Dentro lo sguardo di Cabanel: la lacrima, il corpo, le ali. Discussione NotebookLM, non lettura integrale</description>
+      <enclosure url="https://terzosguardo.com/media/angelo-caduto/it-e4d53266e5f4.m4a" length="13928664" type="audio/mp4" />
+      <itunes:duration>1142</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-11-17 — IL TERZO SGUARDO — Le conseguenze prima degli slogan · Discussione NotebookLM, non lettura integrale</title>
+      <link>https://terzosguardo.com/leggi/news-2026-11-17/</link>
+      <guid isPermaLink="false">terzosguardo:it-news-2026-11-17</guid>
+      <description>Cinque fatti separano annuncio, decisione ed effetto: return hub in Ruanda, spazio aereo giapponese, diagnostica AMR, IA e lavoro, salute mentale in Libano. Discussione NotebookLM, non lettura integrale</description>
+      <enclosure url="https://terzosguardo.com/media/news-2026-11-17/it-9d19b1a80f02.m4a" length="18640488" type="audio/mp4" />
+      <itunes:duration>1528</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Nessun sì è autentico senza un no</title>
+      <link>https://terzosguardo.com/leggi/puntata-38/</link>
+      <guid isPermaLink="false">terzosguardo:it-puntata-38</guid>
+      <description>Da Antigone a Bartleby: libertà, consenso e relazioni in cui un no rende autentico un sì. Audio editoriali di Claudio Terzi collegati a notizie e cultura. Sono opere audio distinte; testi integrali, immagini e fonti restano negli articoli.</description>
+      <enclosure url="https://terzosguardo.com/podcast/media/it-puntata-38.mp3" length="9633051" type="audio/mpeg" />
+      <itunes:duration>803</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dalle regole scritte agli effetti reali</title>
+      <link>https://terzosguardo.com/leggi/news-2026-11-16/</link>
+      <guid isPermaLink="false">terzosguardo:it-news-2026-11-16</guid>
+      <description>Cinque fatti mostrano il passaggio dalle regole agli effetti: ITU, Gagauzia, equità fra generazioni, accesso all’insulina e soccorso alle Canarie. Audio editoriali di Claudio Terzi collegati a notizie e cultura. Sono opere audio distinte; testi integrali, immagini e fonti restano negli articoli.</description>
+      <enclosure url="https://terzosguardo.com/podcast/media/it-news-2026-11-16.mp3" length="12800346" type="audio/mpeg" />
+      <itunes:duration>1067</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

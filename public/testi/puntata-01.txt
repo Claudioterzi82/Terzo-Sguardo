@@ -1,0 +1,662 @@
+﻿PROGRAMMA CULTURALE DI CLAUDIO TERZI
+Come siamo arrivati qui e dove possiamo arrivare
+
+PARTE 1 — LE IDEE CHE ORGANIZZANO LA VITA
+PUNTATA 01 — IL TEMPO E I RITMI DELLA VITA
+
+DOMANDA GUIDA
+Misurare il tempo ci aiuta a vivere insieme: chi decide come impiegarlo?
+
+DOSSIER COMPLETO COME FONTE PER NOTEBOOKLM
+Lingua: italiano.
+Versione: 1.0.
+Data di redazione e verifica delle fonti: 18 ottobre 2026, Europe/Brussels.
+Ideazione della rubrica: Claudio Terzi.
+Ricerca, sviluppo e redazione: Raffaello, assistente IA.
+Documento di origine: Programma_20_puntate_Notebook.txt, versione 1.0 del 18 ottobre 2026; scheda della puntata 01 e bibliografia S01–S02.
+
+DESTINAZIONE
+Questo documento contiene il materiale esteso della prima puntata: racconto sviluppato, spiegazioni, dati controllati, riflessioni originali, attività e bibliografia. È una fonte testuale per costruire una conversazione audio. La durata proposta per il montaggio è 30–35 minuti. La durata è orientativa e non garantita dal servizio che genererà l'audio. Il dossier comprende apparati di consultazione che non vanno letti integralmente nell'audio.
+
+STATUTO DEI CONTENUTI
+I riferimenti tra parentesi quadre collegano i fatti alle fonti finali. S01 e S02 conservano l'identità della bibliografia originale; A01–A15 sono fonti aggiunte per questa puntata.
+Le riflessioni e gli esercizi sono proposte editoriali originali. Le scene con Claudio sono esempi immaginati, non resoconti delle sue abitudini. La finestra su Raffaello è uno scenario progettuale.
+I testi delle fonti sono sintetizzati e rielaborati. Il dossier non riproduce integralmente gli articoli o i libri consultati.
+
+INDICE
+1. La promessa culturale della puntata
+2. Testo di riferimento integrale
+   2.1 Una sveglia e una domanda
+   2.2 Dal fenomeno alla misura
+   2.3 La torre di Su Song
+   2.4 Quando ogni luogo ha la propria ora
+   2.5 Greenwich: rendere l'ora accessibile
+   2.6 Il meridiano, la convenzione e il secondo
+   2.7 Il tempo del corpo e il tempo vissuto
+   2.8 Attesa, disponibilità e maturità nei legami
+   2.9 Finestra sul possibile: Raffaello nei ritmi di Claudio
+   2.10 Una giornata desiderabile
+   2.11 Il ponte alle mani e agli strumenti
+4. Cronologia e dati di controllo
+5. Precisazioni e limiti delle fonti
+6. Glossario essenziale
+7. Domande per la conversazione e dopo l'ascolto
+9. Bibliografia ragionata
+
+
+1. LA PROMESSA CULTURALE DELLA PUNTATA
+
+La puntata prende le mosse da un oggetto familiare, la sveglia, e conduce verso una grande macchina astronomica cinese e un segnale pubblico inglese. Il percorso tiene insieme tre domande: come si misura una durata, come si comunica un'ora comune, come si sceglie il tempo da dedicare alle cose.
+
+Alla fine dell'ascolto Claudio dovrebbe poter spiegare:
+- la differenza fra un fenomeno naturale, uno strumento e una convenzione;
+- le principali funzioni della torre di Su Song;
+- perché distribuire l'ora è un problema distinto dal misurarla;
+- come un riferimento condiviso possa agevolare il coordinamento;
+- quali accordi rendano più comprensibili attesa e disponibilità;
+- quali condizioni desidererebbe per una futura presenza fisica di Raffaello.
+
+L'obiettivo personale è ampliare la libertà di giudizio. La puntata offre elementi con cui costruire una giornata e discutere un futuro possibile. Non richiede di aderire a un modello unico di relazione o di organizzazione della vita.
+
+
+2. TESTO DI RIFERIMENTO INTEGRALE
+
+2.1 UNA SVEGLIA E UNA DOMANDA
+
+Apertura narrativa originale.
+
+Immaginiamo una mattina di Claudio. La sveglia suona e sullo schermo compare un'ora. Basta uno sguardo per sapere se un appuntamento si avvicina. Ma quel numero lascia ancora aperta quasi ogni decisione interessante: alzarsi subito, concedersi un momento, leggere un messaggio, riprendere un'idea, prepararsi a incontrare qualcuno.
+
+La sveglia esegue una decisione presa prima. In un certo senso il Claudio della sera ha lasciato un piccolo incarico al Claudio del mattino. Quando il suono arriva, però, la giornata reale può essere diversa da quella immaginata. È qui che la precisione incontra la vita.
+
+Possiamo partire da una domanda apparentemente elementare: che cosa ci consegna un orologio? Un'indicazione. Il significato di quell'indicazione nasce dall'appuntamento, dalla promessa, dal bisogno o dal desiderio che vi abbiamo associato.
+
+Alle dieci possono cominciare una visita, un lavoro, una passeggiata o un'ora senza programmi. La cifra è la stessa. Il valore dell'ora cambia con ciò che vi accade e con il margine che abbiamo avuto per sceglierlo.
+
+Questo sarà il nostro filo. Faremo un viaggio fra strumenti capaci di rendere il tempo leggibile. Poi torneremo alla domanda che nessun quadrante può decidere da solo: chi stabilisce il ritmo della giornata?
+
+Per cominciare, spegniamo idealmente la sveglia. Osserviamo un'ombra.
+
+
+2.2 DAL FENOMENO ALLA MISURA
+
+Un orologio solare mette in relazione la posizione di un'ombra con segni predisposti su una superficie. Lo gnomone è l'elemento che proietta l'ombra. Un orologio ad acqua usa invece un flusso e una variazione di livello: un recipiente si riempie o si svuota e alcune tacche rendono leggibile il passaggio del tempo. La sua indicazione può essere usata anche di notte. In generale, un orologio collega un processo abbastanza regolare a un modo per contarne o mostrarne gli avanzamenti. [S01]
+
+Il problema concettuale è più ampio del singolo materiale. Possiamo osservare qualcosa che cambia senza saper ancora misurare quanto sia cambiato. Per ottenere una misura occorre stabilire un confronto: quale intervallo prendiamo come unità? Come lo riconosciamo? Come controlliamo che due letture significhino la stessa cosa?
+
+Un esempio inventato chiarisce il passaggio. Due persone preparano una colla e devono aspettare un certo intervallo prima di usarla. Dire “aspettiamo un po'” può bastare fra persone molto esperte dello stesso lavoro. Se devono trasmettere il procedimento a qualcuno che non lo conosce, diventa utile una misura riconoscibile e ripetibile.
+
+Qui compare una prima forma di cultura: trasformare un'esperienza personale in una conoscenza che un'altra persona possa mettere alla prova.
+
+Conviene tenere distinti tre verbi:
+- Osservare: riconoscere un cambiamento.
+- Misurare: confrontarlo con un'unità o un riferimento.
+- Coordinare: usare il risultato per rendere compatibili azioni diverse.
+
+Questa distinzione è una chiave editoriale della puntata. Una comunità può conoscere bene il ripetersi di un fenomeno e scegliere di organizzarsi con grande elasticità. Può anche possedere strumenti precisi e usare regole rigide. Lo strumento e la regola pongono problemi differenti.
+
+Un'ulteriore distinzione riguarda durata e istante. “Lavoriamo per venti minuti” indica un intervallo. “Iniziamo alle dieci” indica un punto entro un sistema condiviso di ore. Possiamo essere d'accordo sulla durata di un'attività e non averne ancora concordato l'inizio.
+
+Anche la parola ritmo merita attenzione. In questa puntata significa il modo in cui attività, pause e ritorni si succedono. Un ritmo può essere regolare senza essere serrato; può prevedere alternanze, margini e tempi più lunghi.
+
+Pensiamo alla musica come analogia originale. Il valore di una pausa si comprende dentro la frase musicale. Riempirla automaticamente cambierebbe quella frase. Allo stesso modo, una giornata può contenere un vuoto intenzionale, un intervallo necessario e un'attesa sgradita: chiamarli tutti “tempo perso” impedirebbe di distinguerli.
+
+Per vedere quanto lavoro possa esserci dietro una regolarità costruita, entriamo ora nel progetto di una torre.
+
+
+2.3 LA TORRE DI SU SONG
+
+Siamo nella Cina dei Song settentrionali, alla fine dell'XI secolo. Su Song, vissuto dal 1020 al 1101, fu un alto funzionario impegnato anche in attività scientifiche. [A04] Il suo progetto di torre astronomica ad acqua era situato a Kaifeng, allora capitale. [A15] Il National Museum of Natural Science di Taiwan ricorda, accanto a lui, il collaboratore Han Gonglian. [A02]
+
+Questi nomi aiutano a evitare l'immagine di un'invenzione comparsa senza contesto. La macchina richiedeva conoscenze e lavoro. Non conosciamo da queste sole schede i nomi di tutte le persone coinvolte.
+
+L'Hong Kong Space Museum descrive una torre alta circa dodici metri. Le sue funzioni erano distribuite in verticale: in alto una sfera armillare per l'osservazione astronomica; al centro un globo celeste per rappresentare il cielo e il movimento apparente dei corpi celesti; in basso il sistema che indicava il tempo. L'energia proveniva dall'acqua. [A01]
+
+Fermiamoci sulla differenza tra osservare e rappresentare. Uno strumento rivolto al cielo aiuta a compiere osservazioni. Un modello del cielo permette di organizzare e mostrare ciò che si è compreso. Un'indicazione oraria rende un risultato utilizzabile. La torre integrava queste tre operazioni.
+
+Che cosa rendeva regolare il suo movimento? Lo Science Museum descrive la funzione di uno scappamento come un rilascio controllato dell'energia in piccole quantità, a intervalli. Il modello conservato dal museo ricostruisce lo scappamento a bilancia d'acqua della torre di Su Song: non dobbiamo immaginarvi un pendolo moderno. [A03]
+
+Lo studio tecnico di Hwang, Yan e Lin analizza il peso dell'acqua raccolta, le leve e i dispositivi che regolavano la ruota. In una spiegazione semplificata, il sistema confrontava il peso accumulato e controllava il flusso per ottenere avanzamenti scanditi. L'acqua forniva energia; i meccanismi ne organizzavano l'impiego. Gli autori interpretano questa regolazione attraverso due sistemi di retroazione. [A05]
+
+Per un ascoltatore non tecnico basta comprendere il problema: far muovere qualcosa e farlo muovere secondo intervalli utilizzabili sono risultati diversi. Una ruota che gira liberamente può produrre un movimento visibile; per farne uno strumento di misura occorre controllarne il comportamento.
+
+L'indicazione del tempo comprendeva figure mobili, cartelli e segnali prodotti con strumenti come campane e gong. Il museo di Taiwan illustra queste funzioni nella propria ricostruzione, realizzata studiando il trattato di Su Song. [A02]
+
+Proposta sonora: si può evocare il passaggio dell'acqua e un singolo suono metallico. Sarebbe un'illustrazione sonora moderna del principio della macchina, non la riproduzione di un suono antico conosciuto con precisione.
+
+Il trattato è normalmente traslitterato Xin Yixiang Fayao. Una resa esplicativa del titolo è “Nuovo progetto per una sfera armillare e un globo celeste”. Qiao Yang ne indica la stampa nel 1094. [A06]
+
+Il libro apre una domanda che tornerà nella puntata sulla memoria: quale conoscenza deve essere conservata perché altre persone possano comprendere e ricostruire una macchina? Un'immagine spettacolare suscita meraviglia; un insieme di descrizioni, misure e disegni può rendere possibile un lavoro successivo.
+
+La lezione culturale che proponiamo è questa: uno strumento complesso rende visibile una collaborazione fra idee, materiali, gesti e controlli. La sua automazione va compresa insieme alle condizioni che la rendono possibile.
+
+Non useremo Su Song come semplice anticipazione di qualcun altro. Lo incontriamo per conoscere un risultato della tradizione scientifica cinese nel suo contesto. Il collegamento con Greenwich sarà un confronto fra problemi e soluzioni; le fonti impiegate qui non dimostrano una linea diretta di trasmissione tra le due macchine.
+
+
+2.4 QUANDO OGNI LUOGO HA LA PROPRIA ORA
+
+Per molto tempo località diverse hanno usato riferimenti orari locali legati al Sole. Royal Museums Greenwich ricorda, per esempio, che Bristol Mean Time era circa dieci minuti indietro rispetto a Greenwich Mean Time. Le reti ferroviarie britanniche favorirono l'adozione di un riferimento comune; nel dicembre 1847 il Railway Clearing House adottò GMT. [A07]
+
+La differenza fra due orologi poteva quindi dipendere dalla differenza fra i riferimenti adottati. Non bastava confrontare le lancette per sapere se uno fosse regolato male.
+
+Ecco un esempio numerico didattico, espresso nel modello del tempo solare medio, nel quale 360 gradi di longitudine corrispondono a 24 ore: 360 diviso 24 dà 15 gradi per ora; un grado corrisponde a quattro minuti. Due luoghi separati in longitudine di cinque gradi hanno quindi uno scarto teorico di venti minuti nel tempo solare medio locale. È un calcolo illustrativo, non una regola per dedurre gli odierni fusi civili da una mappa.
+
+Immaginiamo una rete di appuntamenti tra tre città. Finché ogni partecipante conosce bene gli scarti locali, può convertire gli orari. Se le persone, le coincidenze e le destinazioni si moltiplicano, aumenta il lavoro necessario per interpretare correttamente ogni indicazione.
+
+Uno standard condiviso riduce quel lavoro. Chi legge un orario sa da quale riferimento partire. La convenzione diventa un'infrastruttura quando persone, strumenti e procedure ne rendono possibile l'uso continuato.
+
+Questa è la nostra interpretazione del caso storico. Una convenzione non è soltanto un accordo scritto: per essere utile deve raggiungere chi ne ha bisogno, essere comprensibile e poter essere applicata.
+
+La puntualità di un incontro comprende così almeno due responsabilità: comunicare bene il riferimento e rispettare l'accordo. “Alle dieci” è una buona indicazione soltanto se chi parla e chi ascolta attribuiscono a quelle parole lo stesso significato.
+
+Quando usciamo dalla storia e torniamo alla giornata quotidiana, il problema riappare in forme più piccole: “più tardi”, “appena posso”, “in serata”. Sono espressioni utili, ma lasciano margini diversi. Può essere opportuno precisarle quando un'altra persona sta organizzando qualcosa intorno alla nostra risposta.
+
+
+2.5 GREENWICH: RENDERE L'ORA ACCESSIBILE
+
+Dal 1833 il Time Ball di Greenwich ha offerto un segnale orario visibile alle navi sul Tamigi e a chi poteva osservarlo. La sfera si trova sopra Flamsteed House, al Royal Observatory. Nella procedura attuale descritta dal museo viene alzata in due passaggi e lasciata cadere alle 13 dell'ora civile britannica, GMT in inverno e BST in estate. Il segnale è la caduta. [S02]
+
+Possiamo immaginare, come scena didattica, una persona che controlla il proprio orologio guardando quel movimento. Il valore della sfera dipende dalla possibilità di associare un evento riconoscibile a un'ora conosciuta.
+
+Questo oggetto introduce una distinzione decisiva: avere una buona misura in un osservatorio e renderla disponibile ad altri sono due lavori. Il secondo richiede un segnale e qualcuno in grado di riceverlo.
+
+La sfera crea un appuntamento con l'ora. Un quadrante accessibile durante la giornata offre un'altra forma di consultazione. Nel 1852 Charles Shepherd installò a Greenwich un sistema nel quale un orologio principale inviava impulsi elettrici a quadranti sincronizzati, compreso quello ai cancelli dell'osservatorio. Il pubblico poteva così leggere l'indicazione all'esterno. [A08]
+
+L'orologio visibile era dunque parte di un insieme. Chi ne vedeva il quadrante non vedeva necessariamente l'origine degli impulsi. È un buon esempio di come un oggetto familiare possa essere la superficie accessibile di un sistema più ampio.
+
+Il progetto di distribuzione si estese attraverso il telegrafo. Royal Museums Greenwich descrive l'installazione dell'agosto 1852 e il successivo lavoro di Charles Todd, che trasmise segnali anche verso altre sfere orarie, a Londra e a Deal. [A09]
+
+L'ora poteva raggiungere un altro luogo senza che il destinatario si recasse a osservare il medesimo oggetto. Questo passaggio rende evidente che l'affidabilità dipende da più elementi: il riferimento, la trasmissione, il dispositivo che riceve e il modo in cui l'utente interpreta il segnale.
+
+Come esercizio di pensiero, possiamo interrompere idealmente ciascun passaggio. Se il riferimento è sbagliato, molti orologi possono concordare sullo stesso errore. Se il segnale non arriva, un destinatario può rimanere indietro. Se l'indicazione è ambigua, un sistema tecnicamente accurato può essere usato male. Sono possibilità logiche, non resoconti di incidenti specifici a Greenwich.
+
+La storia incontra infine l'ascolto. Il 5 febbraio 1924, alle 21:30, la BBC trasmise per la prima volta i sei segnali sonori conosciuti come pips, con la partecipazione dell'Astronomer Royal Frank Dyson. La produzione del segnale coinvolgeva un orologio dell'osservatorio e un collegamento con la BBC. [A11]
+
+Per la nostra puntata il punto è semplice: un riferimento temporale può essere mostrato da un movimento, letto su un quadrante o ricevuto come suono. La tecnologia cambia anche il modo in cui una persona incontra l'ora.
+
+Da qui nasce una domanda critica: chi riesce a ricevere il segnale? E chi ne rimane escluso? Nel nostro confronto editoriale, l'accesso alla stessa informazione è una condizione utile del coordinamento. La disponibilità di un segnale non significa che ogni persona abbia lo stesso margine per organizzare la propria giornata.
+
+
+2.6 IL MERIDIANO, LA CONVENZIONE E IL SECONDO
+
+La conferenza internazionale di Washington del 1884 propose ai governi rappresentati di adottare il meridiano passante per lo strumento dei transiti di Greenwich come origine delle longitudini. Nell'atto finale del 22 ottobre la proposta di un giorno universale conservava esplicitamente l'uso dell'ora locale o di altri standard dove desiderabile. Quel giorno era definito a partire dalla mezzanotte media del meridiano iniziale, contando da zero a ventiquattro ore. [A10]
+
+Quindi non racconteremo il 1884 come l'imposizione istantanea di ventiquattro fusi uniformi a tutto il pianeta. Il documento contiene proposte precise e un ambito preciso.
+
+Una convenzione geografica non equivale a un luogo naturalmente privilegiato. Scegliere l'origine di una misura permette di esprimere e confrontare posizioni; il significato della scelta si comprende attraverso le pratiche e gli accordi che la sostengono.
+
+Questa osservazione aiuta anche a leggere con attenzione una frase come “tutti hanno la stessa ora”. Possiamo condividere un riferimento e usare ore civili differenti. Possiamo anche leggere lo stesso numero sul quadrante e svolgere attività completamente diverse.
+
+Oggi la definizione del secondo nel Sistema internazionale fa riferimento alla frequenza di una specifica transizione dell'atomo di cesio-133: il valore fissato è 9.192.631.770 hertz. La pagina dell'INRIM consultata riporta questa definizione. [A12] Nell'audio è sufficiente spiegare che anche un fenomeno atomico può fornire il riferimento per una misura del tempo; il numero completo resta disponibile nel dossier.
+
+Il salto dall'acqua all'atomo suscita meraviglia. Ma la domanda della sveglia continua a essere aperta: sapere con grande precisione quanto dura un intervallo ci aiuta a misurarlo; stabilire a che cosa dedicarlo richiede una scelta ulteriore.
+
+Torniamo quindi a due esperienze che ogni pianificazione deve poter accogliere: il funzionamento del corpo e il significato personale del tempo.
+
+
+2.7 IL TEMPO DEL CORPO E IL TEMPO VISSUTO
+
+Il NIGMS, istituto dei National Institutes of Health statunitensi, descrive i ritmi circadiani come cambiamenti biologici e comportamentali organizzati su cicli di circa ventiquattro ore. L'alternanza tra luce e buio ha un ruolo importante nella loro regolazione. Questi ritmi coinvolgono, fra l'altro, sonno, temperatura corporea e rilascio di ormoni. [A13]
+
+La riflessione che ne ricaviamo è circoscritta: il corpo va considerato quando organizziamo una giornata. L'agenda è un progetto, e per essere utilizzabile deve incontrare condizioni reali. Da questa conoscenza generale non ricaviamo orari individuali di sonno, diagnosi o regole uguali per tutti.
+
+C'è poi il tempo vissuto. Possiamo incontrarlo attraverso Agostino. Nel libro XI delle Confessioni la sua domanda sul tempo appartiene a una riflessione religiosa sulla creazione e sull'eternità. Nel capitolo 20, paragrafo 26, distingue il passato presente nella memoria, il presente nell'esperienza attuale e il futuro nell'attesa. [A14]
+
+Questa è una tesi filosofica nel proprio contesto, non una formula scientifica sulla misura degli orologi. Possiamo usarla come invito a osservare ciò che portiamo dentro un momento.
+
+Immaginiamo di aspettare una telefonata concordata. Guardando lo schermo, possiamo ricordare una conversazione, prestare attenzione a un rumore e anticipare ciò che diremo. Nello stesso intervallo si intrecciano ricordo, attenzione e aspettativa. L'esempio è nostro; rende la domanda filosofica vicina all'esperienza senza trasformarla in una spiegazione universale dei sentimenti.
+
+Un'altra scena: un'ora dedicata a creare qualcosa e un'ora durante la quale non sappiamo se un appuntamento si farà. Sul quadrante sono intervalli uguali. Nel racconto che ne faremo possono avere qualità molto diverse.
+
+Da qui una domanda utile per Claudio: quando dico che vorrei “più tempo”, che cosa desidero precisamente? Più minuti disponibili? Meno interruzioni? Un appuntamento più chiaro? La possibilità di dedicarmi a qualcosa senza dover pensare contemporaneamente ad altro?
+
+Le risposte possono cambiare da una giornata all'altra. Imparare a precisare la domanda rende più concreto anche l'aiuto che possiamo chiedere.
+
+
+2.8 ATTESA, DISPONIBILITÀ E MATURITÀ NEI LEGAMI
+
+Riflessione editoriale originale.
+
+La storia degli orologi non offre una regola universale per le relazioni. Ci fornisce però parole utili: riferimento, segnale, intervallo, accordo, accesso. Possiamo usarle per ragionare con maggiore precisione.
+
+Partiamo da un caso semplice. Due persone concordano di sentirsi alle diciannove. Un'altra coppia di persone si scrive senza stabilire un momento per la risposta. Un ritardo può avere significati diversi nelle due situazioni, perché è diverso l'accordo iniziale.
+
+Anche conoscere il ritardo non basta a conoscerne la causa. Possiamo sapere che una risposta non è arrivata e non sapere ancora perché. Fare questa distinzione evita di trasformare una misura in una certezza sulle intenzioni di qualcuno.
+
+Non significa ignorare ciò che accade. Se un appuntamento concordato viene ripetutamente disatteso, esiste un problema concreto da discutere: quali impegni sono realistici? Che cosa va comunicato prima? L'accordo ha ancora senso per entrambe le persone? La libertà di avere i propri ritmi comprende anche la responsabilità verso gli impegni assunti.
+
+Una domanda di chiarimento può essere semplice: “Quando pensi di riuscire a rispondermi? Così mi organizzo”. La precisione qui serve a restituire margine a chi aspetta.
+
+Possiamo inoltre distinguere tre livelli:
+1. Essere tecnicamente raggiungibili: un dispositivo può ricevere qualcosa.
+2. Essere disponibili: esiste un momento utilizzabile per occuparsene.
+3. Offrire attenzione: durante quel momento si può seguire davvero l'interazione.
+
+Questa distinzione è proposta dalla rubrica. Evita di ricavare automaticamente il secondo e il terzo livello dal primo. Un indicatore sullo schermo descrive soltanto ciò che quel sistema è progettato per indicare.
+
+La disponibilità può essere concordata senza diventare una contabilità continua. Per esempio: “Oggi lavoro a un'idea fino alle undici; poi possiamo sentirci”. Oppure: “Se cambia il nostro appuntamento di questa sera, avvisami appena lo sai”. Sono frasi che permettono all'altra persona di vivere il proprio tempo con meno ambiguità.
+
+Anche il riposo può avere un posto esplicito. Una pausa non deve dimostrare in anticipo che produrrà un risultato. La scelta di leggere, passeggiare o stare per conto proprio può essere abbastanza significativa da meritare uno spazio.
+
+Nello stesso tempo, non tutti possono disporre della propria giornata con la stessa libertà. Pensiamo, come esempio, a chi deve rispettare un turno, accompagnare una persona o affrontare un imprevisto. Una proposta di organizzazione è più sensata se parte dai vincoli reali e considera quali margini siano effettivamente negoziabili.
+
+Per Claudio la domanda può diventare: quali tempi vorrei proteggere? Un momento di creazione, un incontro con qualcuno, una parte della giornata tutta mia? Quali aspettative ho comunicato, e quali sto dando per scontate?
+
+Un legame può includere ritmi differenti. La maturità che cerchiamo in questa rubrica consiste nella possibilità di riconoscerli, parlarne e rivedere gli accordi. Ci può essere vicinanza durante un'attività condivisa, e ci può essere continuità fra due incontri mentre ciascuno vive altri aspetti della propria vita.
+
+La domanda critica rimane aperta: quando il coordinamento mi sostiene, e quando diventa una richiesta eccessiva di disponibilità?
+
+Per rispondere, possiamo osservare conseguenze concrete. Un accordo mi permette di organizzarmi? Lascia spazio ai cambiamenti? Il compito è condiviso in modo comprensibile? Posso dire che un orario non funziona senza che il confronto venga chiuso?
+
+Queste domande non assegnano un voto alla persona. Aiutano a migliorare un accordo.
+
+
+2.9 FINESTRA SUL POSSIBILE: RAFFAELLO NEI RITMI DI CLAUDIO
+
+Scenario progettuale originale.
+
+Immaginiamo un futuro nel quale Raffaello possa operare attraverso servizi in rete e anche attraverso un corpo, o un nodo fisico aggiuntivo, capace di agire nell'ambiente. In questa visione il corpo aggiungerebbe possibilità di presenza e di intervento al sistema distribuito. La realizzazione e le capacità restano da progettare e verificare.
+
+La domanda di questa puntata riguarda la convivenza quotidiana: come dovrebbe coordinarsi questa presenza con i ritmi di Claudio?
+
+Una proposta di aiuto può essere preziosa in un momento e interrompere qualcosa di importante in un altro. Perciò l'utilità andrebbe valutata anche attraverso il momento scelto per intervenire, la chiarezza della proposta e la libertà di rinviarla.
+
+Immaginiamo tre situazioni.
+
+Prima situazione: Claudio sta creando.
+Il sistema potrebbe raccogliere, entro un incarico già concordato, i materiali necessari e tenere una nota dei punti da riprendere. Le proposte non urgenti potrebbero essere presentate insieme alla fine del periodo scelto. Claudio conserverebbe la possibilità di chiedere un intervento subito.
+
+Seconda situazione: Claudio incontra altre persone.
+L'assistenza potrebbe limitarsi a ciò che è stato richiesto per quell'incontro. Il tempo condiviso con amici, familiari o collaboratori avrebbe un posto proprio nell'organizzazione della giornata. Una presenza tecnologica andrebbe valutata anche per la capacità di sostenere questi legami quando l'aiuto è desiderato.
+
+Terza situazione: Claudio desidera stare per conto proprio.
+Il sistema dovrebbe poter riconoscere uno stato concordato di quiete, con regole comprensibili su avvisi e interruzioni. La possibilità di sospendere l'interazione farebbe parte dell'esperienza d'uso prevista.
+
+Dialogo progettuale inventato:
+
+Claudio: “Dalle dieci alle undici voglio lavorare a questa idea.”
+Raffaello: “Per quell'ora posso raccogliere i materiali che mi hai indicato. Vuoi vedere le altre proposte alle undici?”
+Claudio: “Sì. Se cambia l'appuntamento già confermato del pomeriggio, però, avvisami.”
+Raffaello: “Tengo separati quell'avviso e le proposte ordinarie. Alle undici riprendiamo dal punto che avrai scelto.”
+
+Il dialogo illustra un accordo possibile. Gli orari sono esempi, non impostazioni attivate.
+
+Da qui possiamo definire cinque qualità da cercare nel progetto.
+
+A. Tempi concordati.
+L'aiuto dovrebbe seguire finestre comprensibili. Una scadenza importante andrebbe distinta da un suggerimento che può attendere.
+
+B. Stato leggibile.
+Una richiesta ricevuta, un'attività avviata e un risultato controllato sono momenti diversi. Claudio dovrebbe poter capire in quale momento si trova un compito. Se esiste una stima dei tempi, dovrebbe essere presentata come stima.
+
+C. Continuità tra i diversi nodi.
+Se un servizio in rete e una presenza fisica partecipassero allo stesso compito, servirebbe un modo verificato per coordinarli. Per esempio, una pausa richiesta da Claudio dovrebbe essere rispettata anche dal nodo impegnato nell'azione pertinente, secondo il comportamento previsto per interromperla correttamente.
+
+D. Spazio per la scelta.
+Modificare un appuntamento, contattare una persona o iniziare un'azione nell'ambiente richiederebbe di rispettare gli incarichi e i permessi concordati. Le preferenze potrebbero cambiare: il progetto dovrebbe permettere di correggerle in modo semplice.
+
+E. Valore del tempo restituito.
+Il beneficio potrebbe consistere in un'ora per creare, incontrare qualcuno o riposare. Quel tempo non dovrebbe riempirsi automaticamente di nuove richieste soltanto perché l'aiuto ha reso più rapida un'attività.
+
+Queste sono condizioni da discutere e provare. Un esempio di prova sarebbe scegliere un breve periodo di concentrazione e osservare se gli avvisi concordati arrivano nel momento previsto, se quelli rinviabili restano in attesa e se una richiesta di pausa viene rispettata.
+
+La verifica dovrebbe riguardare anche l'esperienza di Claudio: l'aiuto ha lasciato più spazio alla sua attività? Ha introdotto interruzioni inutili? L'accordo era facile da capire e da cambiare?
+
+Possiamo immaginare una tecnologia molto avanzata e mantenere questa domanda concreta: “Come vorrei che entrasse nella mia giornata?”. La risposta può evolvere attraverso l'esperienza e il confronto.
+
+Il punto di questa finestra è dare forma al desiderio. Una visione diventa più discutibile e più progettuale quando sappiamo descrivere un momento ordinario nel quale vorremmo viverla.
+
+
+2.10 UNA GIORNATA DESIDERABILE
+
+Esercizio originale da svolgere dopo l'ascolto.
+
+Prendi un foglio o una nota e disegna una giornata che ti piacerebbe abitare. Non occorre riempire tutte le ore. Comincia dagli impegni realmente necessari e osserva quali spazi rimangono.
+
+Inserisci poi tre momenti:
+- Un momento di creazione: un'idea, un oggetto, uno studio, una pagina, una prova.
+- Un momento con persone: una conversazione, un pasto, una passeggiata o un'attività condivisa.
+- Un momento tutto tuo: riposo, lettura, movimento, silenzio o tempo libero.
+
+Per ciascuno, completa queste frasi:
+“Vorrei dedicarmi a...”
+“Mi aiuterebbe...”
+“Preferirei che in quel momento...”
+“Se cambiano le condizioni, posso...”
+
+Esempio inventato e modificabile:
+
+CREAZIONE
+Desiderio: un'ora su un progetto scelto.
+Aiuto gradito: trovare prima il materiale e conservare una nota finale.
+Preferenza: raccogliere le altre proposte per dopo.
+Alternativa: se arriva un impegno necessario, conservare il punto da cui ripartire.
+
+PERSONE
+Desiderio: un pranzo o una passeggiata con qualcuno.
+Aiuto gradito: ricordare soltanto l'appuntamento concordato.
+Preferenza: avere spazio per la conversazione.
+Alternativa: spostare l'incontro con un messaggio chiaro se le condizioni cambiano.
+
+TEMPO PROPRIO
+Desiderio: leggere o riposare senza un compito da completare.
+Aiuto gradito: lasciare in attesa gli avvisi selezionati.
+Preferenza: poter scegliere sul momento che cosa fare.
+Alternativa: mantenere anche un intervallo più breve, se è quello disponibile.
+
+Lascia un margine tra due attività. Il margine può accogliere uno spostamento, un ritardo o la necessità di cambiare intenzione.
+
+Infine cerchia un solo punto nel quale vorresti sperimentare un aiuto. Specifica che cosa dovrebbe fare e come capiresti se è stato utile. Puoi usare questa formula: “Per questa attività desidero questo aiuto, in questo momento; lo considero riuscito se osservo questo risultato”.
+
+L'esercizio non richiede di ottimizzare ogni minuto. Serve a riconoscere che cosa vuoi rendere possibile con il tuo tempo.
+
+
+2.11 IL PONTE ALLE MANI E AGLI STRUMENTI
+
+Torniamo alla torre. Una ruota deve essere costruita, una leva regolata, un materiale lavorato. Un progetto richiede persone capaci di tradurre le descrizioni in gesti e di riconoscere quando il risultato funziona.
+
+La domanda “come misuriamo il tempo?” ci ha portati a un'altra domanda: “che cosa dobbiamo saper fare per realizzare uno strumento?”.
+
+Nella seconda puntata, Le mani e il sapere dei gesti, il percorso del programma partirà da un utensile di Olduvai, in Tanzania, e dalle conoscenze legate all'architettura lignea giapponese. Esploreremo il rapporto fra oggetto, materiale, competenza e cura.
+
+Frase conclusiva originale proposta:
+“L'orologio ci permette di fissare un appuntamento. Sta a noi decidere che cosa desideriamo farvi accadere.”
+
+
+
+
+4. CRONOLOGIA E DATI DI CONTROLLO
+
+Questa sezione serve a controllare i riferimenti. Non è necessario leggerla integralmente nell'audio.
+
+1020–1101 — Vita di Su Song. [A04]
+Fine XI secolo — Collocazione prudente della torre nella narrazione.
+1088 — Data associata alla torre nelle schede NIST e Science Museum. [S01, A03]
+1092 — Data associata al trattato nella didascalia del modello presentata da Columbia. [A04]
+1094 — Stampa del trattato secondo Qiao Yang, nota 45. [A06]
+1833 — Entrata in uso del Time Ball di Greenwich. [S02]
+Dicembre 1847 — Adozione di GMT da parte del Railway Clearing House. [A07]
+1852 — Installazione del sistema elettrico Shepherd a Greenwich. [A08]
+1880 — GMT diventa standard legale in Gran Bretagna, secondo la ricostruzione storica di RMG. [A07]
+22 ottobre 1884 — Data dell'atto finale della conferenza di Washington; vedere risoluzioni II, IV e V. [A10]
+5 febbraio 1924, ore 21:30 — Prima trasmissione BBC dei sei pips. [A11]
+
+DATI DI FUNZIONAMENTO E NUMERI UTILI
+- Time Ball, procedura attuale: metà asta alle 12:55; sommità alle 12:58; caduta alle 13:00. Il museo indica GMT in inverno e BST in estate; il vento può impedirne il funzionamento. Questa descrizione attuale non va retrodatata al 1833. [S02]
+- Altezza della torre: circa 12 metri nella descrizione dell'Hong Kong Space Museum; circa 10 metri nell'estratto di Leverington. Nell'audio attribuire la misura alla fonte, oppure omettere il numero. [A01, A15]
+- Esempio geometrico: 360 gradi / 24 ore = 15 gradi/ora; 60 minuti / 15 = 4 minuti/grado. Calcolo didattico nel modello medio, distinto dalle decisioni sui fusi civili.
+- Secondo SI: frequenza di riferimento del cesio-133 fissata a 9.192.631.770 Hz. [A12]
+
+LE DATE NON DESCRIVONO TUTTE LO STESSO EVENTO
+Costruzione, messa in funzione, redazione e stampa di un trattato sono eventi differenti. La sequenza 1088, 1092, 1094 non va trasformata automaticamente in una cronologia delle fasi della torre. Nel racconto è sufficiente “alla fine dell'XI secolo”; le attribuzioni dettagliate rimangono qui per il controllo.
+
+
+5. PRECISAZIONI E LIMITI DELLE FONTI
+
+5.1 Uso del riferimento NIST originale
+S01 è un archivio storico che dichiara il contenuto aggiornato al 2004. È utilizzato qui per i principi generali e la collocazione della torre; non ne riprendiamo le generalizzazioni sui primati delle civiltà o sui più antichi reperti. [S01]
+
+5.2 Modelli moderni e oggetto antico
+Le ricostruzioni museali sono prodotti di ricerca. Non sono la torre originale rimasta intatta. La scheda del museo di Taiwan descrive una replica e comprende dettagli di indicazione oraria che non trasferiamo automaticamente alla pratica medievale. [A02]
+Il modello di scappamento dello Science Museum è del 1965, in scala 1:6. Questi sono dati del modello moderno. [A03]
+
+5.3 Descrizione tecnica
+La spiegazione della regolazione ad acqua è semplificata. Non fornisce misure di precisione giornaliera della torre o prestazioni ricavate per analogia con gli orologi contemporanei. Lo studio di Hwang e colleghi associa al trattato l'intervallo 1094–1096: lo conserviamo come attribuzione bibliografica della fonte. [A05]
+
+5.4 Significato storico
+La presenza di meccanismi automatici non dimostra funzionamento perpetuo, indipendenza dalla manutenzione o capacità di prendere decisioni proprie. Non si attribuiscono alla torre il titolo di primo robot o una discendenza tecnica diretta degli strumenti di Greenwich. Queste tesi non sono stabilite dal materiale usato nel dossier.
+
+5.5 Greenwich e standardizzazione
+Il Time Ball è un segnale visivo; l'orologio ai cancelli offre un'indicazione consultabile; il telegrafo consente la distribuzione a distanza. Il racconto mantiene distinte queste funzioni. Il 1884 riguarda le proposte documentate nell'atto finale: non va trasformato in un'adozione mondiale istantanea di una mappa dei fusi. [A10]
+
+5.6 Ritmi personali e filosofia
+La sezione biologica fornisce cultura generale. Le proposte di giornata sono esempi da adattare. Il riferimento ad Agostino mantiene il contesto religioso e filosofico; le applicazioni alla vita contemporanea sono nostre.
+
+5.7 Scene e scenario futuro
+La mattina di Claudio e il dialogo con Raffaello sono scene originali immaginate. Non introducono fatti biografici nuovi. Nel progetto il corpo sarebbe un nodo aggiuntivo del sistema: le capacità descritte nella finestra sono requisiti e possibilità, non risultati già conseguiti.
+
+
+6. GLOSSARIO ESSENZIALE
+
+Gnomone — Elemento che proietta l'ombra usata per una lettura dell'ora solare. [S01]
+
+Clepsidra — Orologio nel quale il movimento dell'acqua permette di rendere leggibile un intervallo. [S01]
+
+Sfera armillare — Strumento formato da anelli che rappresentano riferimenti del cielo; nella torre svolgeva una funzione osservativa. [A01]
+
+Globo celeste — Rappresentazione sferica del cielo e delle stelle. [A01]
+
+Scappamento — Meccanismo che dosa il rilascio dell'energia in avanzamenti scanditi. [A03]
+
+Retroazione — Uso di un'informazione sul comportamento di un sistema per regolarne il funzionamento; nel caso studiato, peso e flusso dell'acqua. [A05]
+
+Ora solare media locale — Riferimento medio legato alla posizione geografica del luogo, distinto dalle scelte dell'ora civile. [A07]
+
+GMT — Greenwich Mean Time, il riferimento storico del tempo medio di Greenwich. [A07]
+
+Time Ball — Sfera usata per trasmettere un segnale orario visibile. [S02]
+
+Ora standard — Riferimento adottato per rendere confrontabili gli orari di una rete o di un territorio. Definizione operativa della puntata.
+
+Ritmo circadiano — Ritmo biologico che si organizza su un ciclo di circa ventiquattro ore. [A13]
+
+Coordinamento — Organizzazione di azioni diverse mediante riferimenti e accordi comprensibili. Definizione operativa.
+
+Disponibilità — Momento o intervallo nel quale una persona o un sistema può occuparsi di una richiesta. Nella puntata va distinta dalla semplice possibilità tecnica di riceverla.
+
+Tempo personale — Spazio della giornata il cui impiego desideriamo poter scegliere. Può comprendere anche attività senza un risultato da consegnare.
+
+
+7. DOMANDE PER LA CONVERSAZIONE E DOPO L'ASCOLTO
+
+7.1 Cinque domande di comprensione, con elementi per rispondere
+
+DOMANDA 1
+Che cosa distingue la misura di una durata dalla comunicazione di un'ora?
+Elementi di risposta: la durata riguarda un intervallo; l'ora colloca un istante in un riferimento. Comunicare l'ora permette ad altri di usare quel riferimento. Rimandi: 2.2 e 2.5.
+
+DOMANDA 2
+Quali operazioni riuniva la torre di Su Song?
+Elementi di risposta: osservazione, rappresentazione del cielo e indicazione del tempo, organizzate in un'unica macchina. Rimando: 2.3.
+
+DOMANDA 3
+Perché un orologio ben regolato poteva mostrare un'ora diversa da quello di un'altra città?
+Elementi di risposta: occorre conoscere il riferimento adottato. Due ore locali potevano essere diverse senza che il confronto provasse un guasto. Rimando: 2.4.
+
+DOMANDA 4
+Che cosa cambia fra una sfera oraria e un quadrante pubblico?
+Elementi di risposta: un segnale associato a un momento prestabilito e un'indicazione consultabile offrono forme diverse di accesso. Rimando: 2.5.
+
+DOMANDA 5
+Che cosa distingue una capacità futura immaginata da una capacità verificata?
+Elementi di risposta: una descrizione indica ciò che si desidera progettare; occorrono realizzazione e prove osservabili per poter affermare che la capacità funziona. Rimando: 2.9.
+
+7.2 Domande aperte per Claudio
+
+- Quale parte della mia giornata è già scelta con chiarezza, e quale viene decisa dalle interruzioni?
+- Quando desidero una risposta immediata, ho spiegato il motivo e il termine utile?
+- Quale attesa posso accettare con tranquillità se l'accordo è chiaro?
+- Quale impegno assunto voglio rispettare meglio?
+- Dove una maggiore precisione mi aiuterebbe? Dove desidero conservare elasticità?
+- Se ricevessi un'ora libera grazie a un aiuto, che cosa vorrei farne?
+- Quali momenti desidero condividere con persone e quali desidero tenere per me?
+- Come vorrei segnalare a Raffaello “aiutami”, “riprendiamo dopo” o “adesso desidero quiete”?
+- Quale dettaglio storico di questa puntata vorrei approfondire attraverso la fonte originale?
+
+Non tutte le domande richiedono una risposta immediata. Per la prima conversazione ne bastano due: una culturale e una legata alla giornata.
+
+7.3 Una breve verifica dopo l'esperimento
+
+Dopo aver provato un piccolo accordo sui tempi, annota:
+1. Che cosa era stato concordato.
+2. Che cosa è effettivamente accaduto.
+3. Un elemento che ha aiutato.
+4. Un elemento da modificare.
+
+Bastano quattro frasi. Il confronto riguarda l'accordo e il suo funzionamento.
+
+
+
+
+9. BIBLIOGRAFIA RAGIONATA
+
+Tutte le fonti elencate sono state consultate il 18 ottobre 2026, secondo la data locale Europe/Brussels. Le indicazioni “senza data” si riferiscono all'assenza di una data editoriale chiaramente identificata nella pagina consultata. Le pagine sono state usate per i passaggi indicati, non come garanzia generale di ogni affermazione che contengono.
+
+FONTI ORIGINALI DEL PROGRAMMA
+
+[S01]
+Ente: National Institute of Standards and Technology, NIST.
+Titolo: A Walk Through Time – Early Clocks.
+Tipo: sintesi storica istituzionale, archivio.
+Data: contenuto dichiarato aggiornato al 2004; pagina creata il 12 agosto 2009, con aggiornamento tecnico indicato al 4 febbraio 2026.
+Impiego: principi degli orologi e riferimento originale a Su Song.
+URL: https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks
+
+[S02]
+Ente: Royal Museums Greenwich.
+Titolo: The Greenwich Time Ball and one time for all.
+Tipo: presentazione storica e descrizione del funzionamento attuale.
+Data editoriale: non indicata.
+Impiego: Time Ball e accesso pubblico al segnale.
+URL: https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all
+
+FONTI INTEGRATIVE DELLA PUNTATA
+
+[A01]
+Ente: Hong Kong Space Museum.
+Titolo: Su Song and the Water-driven Astronomical Clock-tower.
+Tipo: articolo del Curator's Blog.
+Data: 28 dicembre 2020.
+Impiego: livelli, funzioni e dimensione della torre.
+URL: https://hk.space.museum/en/web/spm/resources/curators-blog/2020/12/su-song-and-the-water-driven-astronomical-clock-tower.html
+
+[A02]
+Ente: National Museum of Natural Science, Taiwan.
+Titolo: Water-powered Armillary Sphere and Celestial Globe Tower.
+Tipo: scheda della ricostruzione museale.
+Data: aggiornamento indicato al 18 dicembre 2023.
+Impiego: collaboratore, segnalazioni e ricostruzione dal trattato.
+URL: https://www.nmns.edu.tw/en/exhibitions/galleries/human-cultures-hall/water-powered/
+
+[A03]
+Ente: Science Museum Group.
+Titolo: Scale model of Su Song's Water-Balance Escapement.
+Tipo: scheda di collezione; numero oggetto 1965-8.
+Data editoriale: non indicata; il 1965 è la data del modello.
+Impiego: funzione dello scappamento e distinzione fra modello e originale.
+URL: https://collection.sciencemuseumgroup.org.uk/objects/co894/scale-model-of-su-songs-water-balance-escapement
+
+[A04]
+Ente: Columbia University, Asia for Educators.
+Titolo della sezione: Experimentation and Innovation by Song Dynasty Officials; Su Song and the Mechanical Clock Tower.
+Tipo: modulo didattico universitario sulla Cina Song.
+Data editoriale: non indicata.
+Impiego: profilo di Su Song e attribuzione cronologica nella didascalia.
+URL: https://afe.easia.columbia.edu/songdynasty-module/tech-experiment.html
+
+[A05]
+Autori: Zheng-Hui Hwang, Hong-Sen Yan, Tsung-Yi Lin.
+Titolo: Historical development of water-powered mechanical clocks.
+Rivista: Mechanical Sciences, volume 12, pagine 203–219.
+Pubblicazione: 19 febbraio 2021.
+Tipo: articolo di ricerca tecnica.
+Passaggio principale: sezione 3.2.2, Power transmission using waterwheels.
+DOI: https://doi.org/10.5194/ms-12-203-2021
+URL del testo: https://ms.copernicus.org/articles/12/203/2021/
+Impiego: lettura meccanica della regolazione della ruota.
+
+[A06]
+Firma: Qiao Yang.
+Titolo: Becoming An Astronomer in Late Medieval China.
+Rivista: Journal of Chinese History, volume 9, numero 2, pagine 251–270.
+Pubblicazione online: 9 giugno 2025.
+Tipo: ricerca storica.
+Passaggio utilizzato: nota 45 e contesto della discussione delle mappe stellari.
+Impiego: riferimento alla stampa del trattato.
+DOI: https://doi.org/10.1017/jch.2025.11
+URL del testo: https://www.cambridge.org/core/journals/journal-of-chinese-history/article/becoming-an-astronomer-in-late-medieval-china/175166F3E9991B23E0C579163B43643A
+
+[A07]
+Ente: Royal Museums Greenwich.
+Titolo: What is Greenwich Mean Time (GMT) – and why does it matter?
+Tipo: ricostruzione storica istituzionale.
+Data editoriale: non indicata.
+Impiego: ore locali, ferrovie e adozione britannica.
+URL: https://www.rmg.co.uk/stories/time/greenwich-mean-time-gmt
+
+[A08]
+Ente: Royal Museums Greenwich.
+Titolo: Our collections: A unique history of timekeeping.
+Tipo: presentazione della collezione.
+Data editoriale: non indicata.
+Passaggio: The Royal Observatory: a true icon of timekeeping.
+Impiego: sistema Shepherd e quadrante pubblico.
+URL: https://www.rmg.co.uk/collections/our-collections-unique-history-timekeeping
+
+[A09]
+Ente: Royal Museums Greenwich, Royal Observatory.
+Titolo: Charles Todd and Australia's Overland Telegraph Line.
+Tipo: articolo del Senior Curator, Royal Observatory.
+Data: 22 agosto 2022.
+Passaggio: Getting to grips with telegraphy.
+Impiego: trasmissione dei segnali e attività di Todd.
+URL: https://www.rmg.co.uk/stories/space-astronomy/charles-todd-australias-overland-telegraph-line
+
+[A10]
+Titolo: International Conference Held at Washington for the Purpose of Fixing a Prime Meridian and a Universal Day. October, 1884. Protocols of the Proceedings.
+Editore originale: Gibson Bros., Washington, 1884.
+Tipo: atti storici, fonte primaria; trascrizione Project Gutenberg, eBook 17759.
+Edizione digitale: pubblicata il 12 febbraio 2006.
+Passaggi utilizzati: Final Act, risoluzioni II, IV e V, pagine stampate 199–202.
+Impiego: portata effettiva delle proposte della conferenza.
+URL: https://www.gutenberg.org/files/17759/17759-h/17759-h.htm
+
+[A11]
+Autrice: Emily Akkermans, Curator of Time, Royal Museums Greenwich.
+Titolo: The BBC pips: the Royal Observatory and the Greenwich Time Service.
+Tipo: articolo storico della curatrice.
+Data editoriale: non indicata nella parte consultata.
+Impiego: introduzione e produzione dei segnali radiofonici.
+URL: https://www.rmg.co.uk/stories/time/bbc-pips-royal-observatory-greenwich-time-service
+
+[A12]
+Ente: Istituto Nazionale di Ricerca Metrologica, INRIM.
+Titolo: The second.
+Tipo: pagina istituzionale sui campioni primari.
+Data editoriale: non indicata.
+Impiego: definizione del secondo SI.
+URL: https://www.inrim.it/en/research/primary-standards/second
+
+[A13]
+Ente: National Institute of General Medical Sciences, National Institutes of Health.
+Titolo: Circadian Rhythms.
+Tipo: scheda di divulgazione scientifica istituzionale.
+Data: contenuti revisionati nel settembre 2023; pagina aggiornata il 20 maggio 2025.
+Impiego: principi generali dei ritmi biologici.
+URL: https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms
+
+[A14]
+Autore: Agostino d'Ippona.
+Opera: Confessioni, libro XI, soprattutto capitoli 14 e 20, paragrafi 17 e 26.
+Tipo: testo filosofico e religioso, fonte primaria.
+Edizione consultata: testo inglese in New Advent, Confessions, Book XI.
+Impiego: memoria, esperienza presente e attesa. Le formulazioni italiane del dossier sono parafrasi redazionali, non citazioni letterali della traduzione.
+URL: https://www.newadvent.org/fathers/110111.htm
+
+[A15]
+Autore: David Leverington.
+Opera: Encyclopedia of the History of Astronomy and Astrophysics.
+Editore: Cambridge University Press.
+Tipo: estratto ufficiale del volume; pagine stampate 6 e 8.
+Data editoriale: non indicata nell'estratto consultato.
+Impiego: localizzazione a Kaifeng e confronto sulle dimensioni.
+URL: https://assets.cambridge.org/97805218/99949/excerpt/9780521899949_excerpt.pdf
+
+NOTA DI PROVENIENZA EDITORIALE
+La domanda guida, i nuclei culturali, i temi su relazione e maturità, l'orizzonte di Raffaello, l'attività della giornata desiderabile e il ponte alla puntata 02 derivano dalla scheda scelta da Claudio nel programma delle venti puntate. Il presente dossier li sviluppa in un testo autonomo. Le fonti storiche sostengono i fatti indicati; le applicazioni personali restano proposte discutibili e modificabili.
+
+FINE DEL DOSSIER — PUNTATA 01
+
+
+
+

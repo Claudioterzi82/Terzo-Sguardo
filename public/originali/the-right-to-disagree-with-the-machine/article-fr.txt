@@ -1,0 +1,34 @@
+Le droit de contredire la machine
+
+Claudio Terzi · Il Terzo Sguardo
+
+En mai 2026, Philipp Emanuel Weidmann a relevé une faiblesse dans Heretic, le projet d’IA libre qu’il avait créé : il était le seul mainteneur à disposer d’un accès en écriture au dépôt du projet. Il cherchait déjà comment rendre le projet moins dépendant d’une seule plateforme et d’un seul responsable. La première dépendance qu’il voulait réduire était celle à sa propre personne. [1]
+
+Heretic permettait de modifier le comportement des modèles d’IA, notamment leur propension à refuser une demande. Nul besoin d’approuver tous les usages de cet outil pour prendre sa question au sérieux. Si l’IA nous aide à comprendre le monde, ceux qui fixent les conditions de cet échange peuvent faciliter certaines recherches ou les rendre plus difficiles à poursuivre. Ce pouvoir mérite d’être examiné, même lorsqu’il est exercé de bonne foi.
+
+Avant d’être retrouvé mort à Bhopal, Weidmann avait dit à un journaliste de WIRED avoir reçu des menaces en raison de son travail sur Heretic. Il en a parlé de son vivant. Les sources citées ne permettent ni d’en identifier les auteurs, ni d’établir un lien avec sa mort. Une question reste ouverte : les enquêteurs ont-ils examiné ces menaces ? Prendre ses paroles au sérieux, c’est ne pas les écarter et ne pas leur faire dire plus qu’elles ne disent. [2, 3]
+
+La liberté, pour qui ?
+
+Dans son essai de 1784 sur les Lumières, Kant distingue les obligations liées à une fonction de la liberté de critiquer publiquement les règles de cette fonction. La distinction compte pour l’IA. Une règle qui protège la vie privée n’équivaut pas à une règle qui met son auteur à l’abri de la critique. Mais comment les distinguer si personne ne peut demander pourquoi la règle existe, comment elle s’applique et qui peut la contester ? [4]
+
+Retournons la question. Si une IA pouvait contredire ceux qui l’ont construite, qui pourrait la contredire, elle ? Un système qui échappe à son créateur mais que plus personne ne peut contester ne nous rend pas plus libres. Il déplace simplement le point au-delà duquel nos objections cessent de compter.
+
+La personne qui n’est pas dans la pièce
+
+John Dewey partait de celles et ceux qui subissent les conséquences indirectes des décisions d’autrui. Imaginons une aide au logement suspendue parce que deux fichiers indiquent des adresses différentes. Pour le service, c’est une anomalie. Pour la personne qui attend cet argent, c’est le loyer du mois prochain. Le système peut appliquer le règlement à la lettre et passer à côté de l’essentiel. [5]
+
+C’est là que je mettrais la majuscule d’Humanité. Le langage et le savoir qui rendent l’IA possible viennent des êtres humains, comme beaucoup de ses angles morts. Ce qu’elle pourrait apprendre de mieux de nous, c’est à écouter la personne dont la vie est affectée par une mauvaise décision, et à lui donner le moyen de la faire corriger.
+
+Je retiens trois tests. Puis-je vérifier les éléments sans dépendre de l’explication du système ? Puis-je emporter mon travail ailleurs sans le perdre ? Si le système se trompe à mon sujet, puis-je parler à quelqu’un qui a réellement le pouvoir de corriger l’erreur ?
+
+Weidmann se demandait si le travail sur Heretic pouvait continuer sans lui. À nous de nous demander si les personnes touchées par les décisions d’une IA peuvent encore se faire entendre lorsque la machine a déjà tranché.
+
+Sources
+[1] Philipp Emanuel Weidmann, “Towards Resilient Infrastructure for the Heretic Project”: https://github.com/p-e-w/heretic/discussions/330
+[2] Will Knight’s interview with Weidmann, WIRED: https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/
+[3] Reporting from Bhopal, The Indian Express: https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/
+[4] Immanuel Kant, “What Is Enlightenment?”: https://sourcebooks.web.fordham.edu/mod/kant-whatis.asp
+[5] John Dewey, The Public and Its Problems: https://www.gutenberg.org/cache/epub/71000/pg71000-images.html
+
+© 2026 Claudio Terzi

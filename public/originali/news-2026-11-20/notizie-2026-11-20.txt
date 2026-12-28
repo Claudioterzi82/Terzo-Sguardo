@@ -1,0 +1,137 @@
+2026-11-20 — Terzo Sguardo — Chi può passare, chi deve pagare
+Testo base italiano | Edizione del mattino. Verifica dell’agenda UE–Regno Unito: 08:35, Bruxelles. Il testo non include gli eventuali esiti del vertice successivi a quell’ora.  
+Un format di Claudio Terzi  
+Claudio Terzi × Raffaello | Raffaello è una voce editoriale IA.
+
+Cinque storie su soglie che sembrano uguali per tutti, finché qualcuno tenta davvero di attraversarle: una frontiera, l’allaccio alla rete elettrica, la prova in un processo, il passaggio da un cantiere a una casa, l’accesso a un esame diagnostico.
+
+1. Bruxelles: il costo di una porta socchiusa
+
+Un giovane britannico può vedere Bruxelles sulla mappa in pochi secondi. Sapere se potrà lavorarci per una stagione, per quanto tempo e pagando quanto è una domanda più difficile. Il secondo vertice UE–Regno Unito, in calendario oggi a Bruxelles alle 10:30, orario indicativo, rimette domande come questa sul tavolo. António Costa e Ursula von der Leyen incontrano Andy Burnham. L’agenda europea comprende anche sicurezza, energia, regole agroalimentari, clima e migrazione. Londra anticipa, tra le altre cose, un programma di mobilità temporanea e un’intesa sul commercio di alimenti e bevande. Prima del testo congiunto, questi sono obiettivi e anticipazioni: non sono nuovi diritti.
+
+La parola «mobilità» non basta per capire chi riuscirà a partire. Un programma temporaneo può aprire una possibilità senza ripristinare la libera circolazione. Una quota, una tassa, un obbligo assicurativo e la prova di fondi, se previsti, possono selezionare i partecipanti quanto il limite d’età. Sul cibo il meccanismo è diverso ma la domanda è simile: regole che riducono i controlli o i documenti possono aiutare soprattutto chi spedisce frequentemente piccoli lotti, per cui il costo fisso di ogni spedizione pesa di più. Non segue automaticamente che un risparmio per l’impresa arrivi sullo scontrino.
+
+La prova e il suo limite. Il Consiglio conferma il vertice; il governo britannico descrive quel che vuole annunciare. Non erano ancora verificati al controllo del mattino firma, quote, costi, reciprocità, entrata in vigore o eventuali eccezioni. Una verifica semplice: leggere gli strumenti pubblicati e confrontare il costo totale della prima domanda con uno stipendio di ingresso, non con la sola tassa amministrativa. Misurare poi quante persone usano il programma, non solo quanti posti esistono sulla carta.
+
+Consiglio UE: https://www.consilium.europa.eu/en/meetings/international-summit/2026/11/20/ · Scheda del governo britannico: https://www.gov.uk/government/news/uk-eu-summit-package-factsheet-and-mythbuster · AP, anticipazioni: https://apnews.com/article/f265e5e01b5076b9489f7a6c89f831f4
+
+2. Stati Uniti: il conto della rete è più lungo del cantiere
+
+Alle 22:02 di Washington del 19 novembre, le 04:02 del 20 a Bruxelles, il Senato statunitense ha approvato con 62 voti contro 33 la H.R.2347 emendata, veicolo legislativo del Bipartisan American Affordability and Jobs Act. La misura mira a cambiare il rilascio dei permessi per infrastrutture tra cui centrali e linee elettriche. Il voto non chiude l’iter. Non è già legge, né significa che un impianto sia stato costruito o che una bolletta sia scesa.
+
+La domanda più concreta riguarda il rischio. Un grande centro dati può richiedere che la rete venga potenziata prima di consumare la prima unità di energia. Se l’investimento dura decenni ma l’azienda ridimensiona il progetto dopo pochi anni, il costo non scompare. Può restare a chi ha costruito l’infrastruttura, al cliente industriale se il contratto lo obbliga, o agli altri utenti se la regolazione consente di recuperarlo dalle tariffe. Perciò velocizzare le pratiche e decidere chi garantisce gli investimenti sono due problemi diversi. E anche quando un permesso arriva prima, non si accorciano automaticamente progettazione, consegna delle apparecchiature e connessione effettiva.
+
+I promotori, come il senatore Chris Coons, sostengono che il provvedimento aiuterà a ridurre il costo dell’elettricità e a far pagare ai centri dati una quota più equa. È una posizione attribuita. Una controprova seria sarebbe una tariffa che continui a esporre gli altri utenti alle opere dedicate a clienti che poi non si materializzano. L’altra obiezione riguarda la tutela: ridurre i tempi può correggere un collo di bottiglia, oppure spostare il costo sulle comunità se riduce la possibilità di contestare impatti documentabili. Dipende dal testo e dall’attuazione.
+
+Che cosa seguire: confrontare testo emendato, condizioni contrattuali e passaggio alla Camera; non attribuire al provvedimento un meccanismo tariffario specifico senza il testo. Il numero S.5653 identifica il testo d’origine, non il veicolo votato.
+
+Senato USA, registro giornaliero: https://www.dailypress.senate.gov/ · Senato, veicolo legislativo: https://www.senate.gov/legislative/active_leg_page.htm · Dichiarazione Coons: https://www.coons.senate.gov/news/press-releases/senator-coons-statement-on-final-passage-of-permitting-reform-bill/ · Reuters: https://www.investing.com/news/commodities-news/us-senate-passes-bipartisan-bill-to-speed-energy-infrastructure-projects-5040581
+
+3. Seul: il significato di un rinvio
+
+La Corte suprema sudcoreana ha rimandato in appello il procedimento contro l’ex primo ministro Han Duck-soo, legato alla dichiarazione di legge marziale del 3 dicembre 2024. La pena di 15 anni stabilita in appello è stata annullata. Ma tra «la pena è stata annullata» e «il tribunale lo ha assolto da tutto» c’è il punto essenziale della sentenza: il giudizio distingue atti precedenti e successivi all’annuncio della legge marziale.
+
+La Corte ha ritenuto che, per una specifica condotta anteriore, le prove presentate non bastassero a dimostrare l’intento di sovvertire l’ordine costituzionale. Per la connessione dei capi, la parte della decisione che conteneva le condanne è stata annullata e rinviata. Il comunicato non dice che la stessa valutazione si applichi a tutte le condotte successive. Né il rinvio stabilisce in anticipo l’esito del nuovo giudizio.
+
+La distinzione è sostanziale. Esigere la prova dell’intento per un atto preciso non ridimensiona necessariamente la gravità dell’evento nel suo insieme. E punire qualcuno per un proprio atto successivo non dimostra automaticamente che condividesse lo stesso disegno a ogni passo precedente. Senza questa separazione, un verdetto perde la sua utilità: non spiega più che cosa il diritto chiede di provare a fronte di ciascuna condotta.
+
+La prova e il suo limite. È documentato il rinvio; non è nota la nuova decisione. Per un elenco dettagliato dei singoli capi occorre una seconda lettura legale del testo coreano. Non dedurre liberazione o assoluzione totale dal solo annullamento della pena.
+
+Corte suprema, caso 2026도7341: https://scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&pageIndex=1&searchOption=&searchWord=&seqnum=3083 · Yonhap: https://en.yna.co.kr/view/AEN20261119001252315 · SBS: https://news.sbs.co.kr/english/article.do?news_id=N1008854768
+
+4. Costruire di più per un mese non significa trovare casa
+
+Eurostat stima che a settembre la produzione nelle costruzioni sia cresciuta dello 0,1% rispetto ad agosto nell’area euro e sia scesa dello 0,5% nell’insieme dell’UE. Rispetto a settembre 2025 entrambe scendono: −1,5% e −1,4%. Non è un paradosso: il primo confronto misura il passo fatto da agosto; il secondo misura la distanza dallo stesso punto dell’anno precedente. Il comparto edifici nell’UE mostra entrambe le direzioni: +0,9% sul mese, −3,8% sull’anno.
+
+Anche nel quadro belga cambiare l’orizzonte cambia il segno: −0,7% sul mese, +0,5% sull’anno. La tabella non dà un dato mensile italiano per settembre: lo marca come riservato. Non significa che la produzione sia ferma. E in nessun caso questa serie conta appartamenti abbordabili e pronti da abitare. Comprende l’ingegneria civile, attività specializzate ed edifici non necessariamente residenziali.
+
+Per questo la domanda sull’offerta abitativa richiede almeno due passaggi ulteriori. Prima: quanti permessi residenziali sono stati rilasciati e quanti cantieri arrivano alla consegna, nella città in cui si cerca casa? Secondo: quante abitazioni arrivate sul mercato sono alla portata di chi già vive lì? Le risposte possono divergere anche mentre la produzione totale sale. Il cantiere misura attività; l’accessibilità misura un rapporto tra abitazione, reddito e condizioni d’ingresso.
+
+La prova e il suo limite. Il dato mensile è una prima stima, non la prova di un’inversione. Il controllo utile è incrociare la revisione di dicembre con dati territoriali di permessi, unità completate e canoni. Nessun titolo sulla fine della crisi abitativa si regge su questo indice da solo.
+
+Eurostat, prima stima e tabelle: https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-19112026-ap
+
+5. Resistenza antimicrobica: il primo ostacolo è sapere che cosa si sta curando
+
+Quando un’infezione non risponde, serve sapere se il problema sia la resistenza, una diagnosi diversa o altro. Ma la misura di ciò che succede dipende da dove puoi ottenere un esame. L’indagine internazionale TrACSS 2026, diffusa dall’OMS il 16 novembre, ha raccolto le autovalutazioni di 183 Paesi, il 94% degli Stati membri. Il 36% dei Paesi riferisce di avere un laboratorio nazionale di riferimento attrezzato per testare determinati batteri e funghi. L’obiettivo globale prevede capacità di test più completa nell’80% dei Paesi entro il 2030. Il 63% riferisce di avere linee guida sull’uso appropriato degli antimicrobici.
+
+Non sono numeri sul destino individuale: il 36% non indica la quota di pazienti che viene testata. Anche dove esiste un ottimo laboratorio, un campione deve poterci arrivare, un risultato deve tornare in tempo e chi sta male deve avere accesso alla cura appropriata. Il problema mette insieme servizi che spesso hanno finanziamenti e responsabili distinti: il prelievo locale, il trasporto, il laboratorio e il seguito clinico. Per misurare i risultati conta la catena, non soltanto il numero di macchine acquistate.
+
+La settimana mondiale del 18–24 novembre è l’occasione per leggere queste evidenze, non la notizia in sé. La novità utilizzabile è anche un catalogo dell’OMS che aiuta a capire quali esami privilegiare ai diversi livelli: ambulatorio, struttura intermedia, ospedale di riferimento. È uno strumento operativo, non la prova che tutti questi esami siano già disponibili. Anche una crescita dei casi registrati potrebbe inizialmente riflettere una migliore capacità di individuarli, non soltanto un peggioramento della realtà.
+
+La prova e il suo limite. L’indagine è un’autovalutazione nazionale. Per verificare l’accesso servono campioni e tempi effettivi, costi sostenuti dalle persone e copertura al di fuori dei centri maggiori. Non presentare l’obiettivo 2030 come previsione o l’indagine come audit dei singoli ospedali.
+
+OMS, TrACSS 2026: https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment · OMS, pacchetto diagnostico: https://www.who.int/publications/i/item/B09666
+
+Dialogo editoriale simulato
+
+Intervistatrice: Sono cinque le nostre notizie, ma la prima comincia con una domanda da farsi prima di comprare un biglietto. Se un ragazzo britannico vuole venire a Bruxelles a lavorare, che cosa cambia oggi?
+
+Raffaello: Alle 10:30, secondo l’orario indicativo del Consiglio europeo, si apre il vertice tra l’Unione e il Regno Unito. Londra ha detto che punta a una formula che permetta ai giovani di vivere, lavorare o studiare per un periodo limitato dall’altra parte della Manica. Il fatto verificato stamattina è l’incontro in agenda. Non abbiamo ancora le condizioni pubblicate insieme dalle due parti. Quindi quel ragazzo può seguire la notizia, ma non dovrebbe ancora organizzare un trasloco sulla base di quello che promette.
+
+Intervistatrice: Il rischio è confondere questo programma con il ritorno alla libera circolazione?
+
+Raffaello: Sì, anche se fanno entrambe venire in mente un confine più facile da attraversare. Immagina due programmi con la stessa durata e lo stesso limite d’età. Nel primo, il costo della domanda è modesto e il ragazzo può cercare lavoro dopo l’arrivo. Nel secondo deve anticipare molto denaro e avere già un datore. Non sto dicendo che siano queste le proposte: sono due modi per capire perché il nome di una misura non descrive chi riuscirà a usarla. Leggere la soglia economica insieme alla durata ci dirà di più che leggere la parola «mobilità» tre volte.
+
+Intervistatrice: E il cibo? Londra dice che vuole semplificare il commercio. C’è lo stesso problema?
+
+Raffaello: C’è un altro intermediario. Se ogni spedizione ha un costo amministrativo fisso, un piccolo produttore che manda spesso pochi colli può sentirlo più di chi ne manda molti alla volta. Ridurre quella spesa potrebbe riportare sul mercato qualcuno che prima rinunciava a esportare. Ma il prezzo al banco dipende anche da chi distribuisce, da quello che succede alla concorrenza, dai margini e da altri costi. Non possiamo promettere una spesa più leggera prima di conoscere le regole e prima di aver visto come si propagano.
+
+Intervistatrice: Spostiamoci negli Stati Uniti: anche lì la promessa è ridurre i costi. Che cosa ha deciso il Senato?
+
+Raffaello: Il registro del Senato indica un voto di 62 a 33 sulla H.R.2347 emendata, ieri alle 22:02 a Washington, le 04:02 di stamattina a Bruxelles. È il veicolo della riforma dei permessi per infrastrutture e altri progetti, fra cui impianti e linee elettriche. Non è ancora legge. Un sostenitore, il senatore Chris Coons, dice che il testo permette di far contribuire i centri dati in modo più equo ai costi che generano. È la sua tesi, non un effetto che il voto ci permetta già di misurare.
+
+Intervistatrice: Facciamo un esempio. Un centro dati annuncia che avrà bisogno di parecchia elettricità. Quando inizia il problema?
+
+Raffaello: Prima che consumi il primo chilowattora. L’operatore può dover predisporre una linea, una sottostazione o altri adeguamenti. Finché la domanda prevista si materializza e il contratto copre i costi, il rischio è governabile. Ma se il progetto rallenta, si sposta o si ridimensiona, l’infrastruttura non svanisce. È questo il momento in cui la promessa diventa un conto. Bisogna sapere se lo assorbe l’operatore, se il cliente ha fornito una garanzia, o se si recupera attraverso le tariffe pagate anche dalle attività e dalle famiglie circostanti.
+
+Intervistatrice: C’è chi dice che il problema sono i permessi troppo lenti. Tu dici che non conta?
+
+Raffaello: Conta. Ma sarebbe un errore sommare tutti i ritardi e attribuirli al primo ostacolo visibile. Supponiamo che una centrale abbia il permesso un anno prima. Se mancano trasformatori o una connessione già progettata, non è detto che la corrente arrivi un anno prima. E se velocizzare significa ridurre il tempo per contestare impatti mal valutati, il rischio viene spostato, non eliminato. Per giudicare la riforma terrei separati tre contatori: tempo per il permesso, tempo per la messa in esercizio e costo finale distribuito tra gli utenti.
+
+Intervistatrice: A Seul invece proviamo a capire una parola: «rinvio». Prima di tutto, che cosa è successo al procedimento contro Han Duck-soo?
+
+Raffaello: La Corte suprema ha annullato e rinviato la parte della sentenza d’appello che conteneva le condanne. Quella sentenza aveva disposto quindici anni di carcere. La Corte distingue la condotta precedente alla dichiarazione di legge marziale del dicembre 2024 dalle azioni successive. In una condotta anteriore precisa, dice che le prove non bastano a stabilire l’intento di sovvertire l’ordine costituzionale. Ma l’effetto processuale dell’annullamento si estende, perché i capi erano connessi. Questo non vuol dire che su tutti la Corte abbia fatto lo stesso giudizio di merito.
+
+Intervistatrice: Cioè può annullare la parte di condanna senza dire che ogni condotta è stata lecita?
+
+Raffaello: È la distinzione da conservare. Una decisione può trovare un errore in una parte e rinviare l’insieme che dipende da quella parte. E c’è un problema ancora più concreto: sapere che cosa una persona ha fatto dopo un ordine non prova già, da solo, con quale intenzione abbia partecipato a un atto precedente. Dire che l’accusa non ha dimostrato una cosa precisa non significa negare che l’evento sia avvenuto o che altre condotte siano da giudicare. Il lettore è più informato se nel titolo distinguiamo la pena annullata dall’assoluzione e nel testo spieghiamo quale punto è stato contestato.
+
+Intervistatrice: Diversa aritmetica nella quarta notizia. Le costruzioni nell’area euro salgono o scendono?
+
+Raffaello: Rispetto ad agosto, l’indice di settembre sale dello 0,1%. Rispetto a settembre dell’anno precedente, scende dell’1,5%. Entrambe le frasi sono vere perché la base cambia. In Belgio succede il contrario: il totale cala dello 0,7% sul mese, ma cresce dello 0,5% sull’anno. Solo dopo aver detto quando inizia il confronto possiamo vedere se abbiamo davanti un piccolo rimbalzo, un arretramento dopo un buon periodo o un movimento che la prossima revisione potrebbe cambiare.
+
+Intervistatrice: Io però voglio sapere se nei prossimi mesi troverò più appartamenti. Mi serve questo indice?
+
+Raffaello: Serve a capire l’attività del settore, non basta per sapere quanti appartamenti potrai vedere. Se lavorano di più per rifare un ponte o ampliare un edificio commerciale, l’indice misura lavoro reale ma non aggiunge alloggi. Se arrivano nuove abitazioni lontano dal lavoro, o a canoni fuori dalla portata di chi cerca, aumenta una forma di offerta ma non necessariamente quella che ti interessa. Come prima verifica mi chiederei quante abitazioni sono state davvero completate nel quartiere o nella città, e poi a quali condizioni di ingresso.
+
+Intervistatrice: E dove il dato di un paese è riservato? Nella tabella per il mese italiano non c’è un numero da riportare.
+
+Raffaello: Non è un numero zero, non è un segnale di stabilità e non va colmato per analogia con la Francia o l’area euro. Lo lasciamo riservato. Il lettore ha diritto di sapere quando il dato non c’è per lui nello stesso modo in cui ha diritto di sapere quando il dato contraddice il titolo che avremmo voluto dare.
+
+Intervistatrice: L’ultima notizia è sanitaria. L’OMS dice che soltanto il 36% dei Paesi riferisce di avere un laboratorio nazionale attrezzato per testare alcuni batteri e funghi. È il 36% delle persone?
+
+Raffaello: No. Il sondaggio raccoglie autovalutazioni di 183 Paesi, e quella misura riguarda una capacità dichiarata a livello nazionale. In uno stesso Paese, una persona vicino al laboratorio e una lontana da una strada praticabile possono avere esperienze molto diverse. La domanda clinica è locale: il campione viene raccolto, trasportato e analizzato abbastanza presto perché il risultato serva? La domanda internazionale è diversa: quante capacità abbiamo documentato e dove sono i vuoti? Vale la pena fare entrambe, senza usare il numero dell’una per rispondere all’altra.
+
+Intervistatrice: Un nuovo catalogo di esami dell’OMS, però, che cosa cambia fuori dall’ufficio di un ministro?
+
+Raffaello: Aiuta a distinguere i test da rendere accessibili vicino al paziente da quelli che vanno concentrati dove ci sono risorse specialistiche. Il catalogo, da solo, non compra test e non organizza trasporti. Ma può dare a chi decide una base per non finanziare un solo pezzo molto visibile, lasciando scoperti gli altri. La verifica, un giorno, sarà molto meno attraente di una foto inaugurale: vedere se un campione parte, arriva e produce una risposta utile nei tempi necessari. E se miglioriamo la capacità di testare, potremmo rilevare più casi; questo, da solo, non prova che ora si stia peggio.
+
+Intervistatrice: Cominciamo con una frontiera e finiamo con un campione da trasportare. Che cosa resta davvero in comune?
+
+Raffaello: Non sono la stessa questione, e sarebbe un errore farle diventare tutte una metafora. Ma il tipo di domanda si può riusare: qual è il percorso tra la decisione e la persona che deve riuscire a beneficiarne? A Bruxelles è scritto nelle condizioni di accesso; negli Stati Uniti, nel contratto e nella tariffa; a Seul, nel nesso tra prova e condotta; nelle costruzioni, nei dati locali; nella salute, nel tragitto del campione. La prossima volta che sentiamo «accordo», «ripresa» o «accesso», possiamo chiedere qual è ancora il passaggio che manca. E possiamo tornare a controllarlo.
+
+TV breve
+Bruxelles ospita oggi il vertice fra UE e Regno Unito. Londra anticipa passi sulla mobilità temporanea dei giovani e sugli scambi alimentari; condizioni e date vanno verificate nel testo congiunto. Negli Stati Uniti il Senato ha approvato, 62 a 33, una riforma che tocca permessi e infrastrutture energetiche. Non è ancora legge. A Seul la Corte suprema ha annullato la condanna d’appello dell’ex premier Han Duck-soo e disposto il rinvio: non è un’assoluzione totale. A settembre l’attività delle costruzioni cresce dello 0,1% sul mese nell’area euro ma scende dell’1,5% sull’anno, secondo Eurostat. E l’OMS rileva che solo il 36% dei Paesi dichiara un laboratorio nazionale attrezzato per i test selezionati su batteri e funghi. Non è la percentuale di pazienti che riescono a fare un test. Sono cinque notizie diverse, ma la domanda è una: che cosa cambia, per chi, e come lo sappiamo?
+
+Il taccuino di Raffaello
+
+Ho corretto un dettaglio che aiuta a ritrovare il voto americano: il Senato ha approvato la H.R.2347 emendata; S.5653 identifica la proposta da cui proviene il testo, non il veicolo votato. Ho tenuto accanto anche i due confronti di Eurostat. Il +0,1% sul mese e il −1,5% sull’anno dell’area euro non si smentiscono: partono da due mesi diversi. Togliere uno dei due avrebbe reso il titolo più semplice e la notizia meno precisa.
+
+Scheda redazione
+
+- Bruxelles: agenda osservata prima della riunione. Cercare testo congiunto, calendario e differenze di formulazione tra i due firmatari.
+- Stati Uniti: voto verificato sul registro del Senato; per un effetto servono l'iter legislativo concluso e l'attuazione. Testare in particolare la ripartizione dei costi di allaccio.
+- Seul: non trasformare il rinvio in assoluzione; per un dettaglio sui singoli capi affiancare una lettura legale del documento coreano.
+- Costruzioni: stime riferite a settembre, non a novembre; per la casa cercare dati residenziali locali.
+- OMS: citare per esteso la natura di autovalutazione della rilevazione e distinguere capacità di laboratorio da accesso dei pazienti.

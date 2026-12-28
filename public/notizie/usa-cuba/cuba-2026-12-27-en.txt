@@ -1,0 +1,37 @@
+Cuba and the United States. Who put war on the calendar?
+
+First edition · Data as of 27 December 2026, 09:00 UTC
+
+https://terzosguardo.com/en/notizie/usa-cuba/
+
+For political events, the window opens at publication and closes at 23:59 UTC on the date shown. For the power grid we use the local calendar day in Cuba. The events can overlap, so we don’t add their probabilities together.
+
+28 December 2026 · ≈56%
+
+Will the nationwide daily maximum power cut due to a generation shortfall reach at least 1,500 MW?
+
+We’ll use the UNE’s actual figure for the 28th, usually published in the report on the 29th. Our point estimate is 1,626 MW against a baseline of 1,139 MW. For scoring, we’ll use the exact fraction 5/9.
+
+7 January 2027 · 15%
+
+Will US forces have physically struck a target on Cuban territory?
+
+We count bombing raids, launched weapons that strike Cuban territory, or armed ground operations against targets in Cuba. We exclude exercises, sanctions, cyber-only operations, unintended incidents and actions in international waters. We require official confirmation backed by an independent news source or two independent accounts drawing on distinct evidence.
+
+31 January 2027 · 35%
+
+Will both governments have publicly confirmed the same new bilateral meeting?
+
+The meeting must take place within the window, in person or by video, with both sides represented at the level of deputy minister or equivalent or higher. We require two official statements by the deadline, specifying the meeting date and at least one topic in common. A phone call reported by only one side does not count.
+
+Our estimate for 28 December is 1,626 MW. Over the last seven days, four daily highs reached at least 1,500 MW. We add one case for and one against to avoid undue certainty with such a small sample. That gives us (4 + 1) / (7 + 2) = 5/9, or about 56%. If we used all 25 days, the same adjustment would give us 23/27, or about 85%. The gap shows how much rides on which stretch of the past we still consider relevant.
+
+For the conflict, we change methods. We don’t have 25 comparable Cuban crises. We assign weights to three competing explanations of Washington’s main intention today. For each, we then estimate the probability of an attack by 7 January. The weights and conditional probabilities are editorial judgements. We spell them out so readers can challenge them. Anyone can repeat the calculation. Its accuracy remains to be seen.
+
+Our calculation is 0.55 × 5% + 0.25 × 1% + 0.20 × 60% = 15%. Shift ten percentage points of weight from pressure to preparations for an attack and the estimate rises to 20.5%. Shift them the other way and it falls to 9.5%. This sensitivity test carries none of the statistical meaning of a confidence interval.
+
+For the meeting, we assign the same three hypotheses conditional probabilities of 30%, 70% and 5%. The weighted average is 35%. Requiring both sides to confirm exposes us to a specific error. Real diplomacy could be taking place in secret and the answer to our question could still be “no.”
+
+The Brier score is the square of the difference between the probability expressed as a fraction and the outcome, 1 if the event happens, 0 if it doesn’t. At 15%, an attack costs us 0.7225 points and no attack costs us 0.0225. The lowest score wins. We’ll also compare our average with the scores of someone who always assigns 50% and someone who always says “no.” [40]
+
+We’ll wait until 4 January for the grid and until 14 January for the attack to check for late confirmation of events that occurred by the deadline. If there are no credible reports of an attack, the outcome will be “no.” If credible evidence cannot be reconciled or a report is missing, we’ll leave the case unresolved, visible in the record but excluded from the average. For the meeting, what counts is what’s public by 31 January.

@@ -1,0 +1,904 @@
+{
+  "title": "Shenzhen, tre potenze allo stesso tavolo",
+  "subtitle": "Trump, Xi e Putin: le parole, i documenti e quello che nessuno ha ancora dimostrato",
+  "date": "19 novembre 2026",
+  "editionLabel": "SPECIALE · TERZO SGUARDO",
+  "theme": "Shenzhen · Vertice APEC",
+  "deck": "Il vertice c’è stato. Le tre capitali hanno pubblicato la dichiarazione in quattro punti. Cinque ingressi per distinguere il fatto, le posizioni e le prove da aspettare. Esperimento editoriale a controlli periodici: un aggiornamento entra solo se cambia un fatto rilevante e ha una fonte verificabile. Non è una diretta minuto per minuto. Prima verifica: 10:25, ora di Bruxelles.",
+  "cards": [
+    {
+      "id": 1,
+      "kicker": "Il fatto",
+      "title": "Tre leader, un tavolo",
+      "summary": "Washington, Pechino e Mosca pubblicano la stessa dichiarazione in quattro punti, distinta dai documenti dell’APEC.",
+      "question": "Quale prova ci dice che non è stata soltanto una foto di rito?",
+      "caution": "Foto e apertura provano incontro e partecipazione, non ciò che è stato deciso.",
+      "sections": [
+        {
+          "heading": "Quello che sappiamo",
+          "text": "Il ministero cinese aveva annunciato l’incontro. Xinhua ne ha confermato lo svolgimento nel pomeriggio locale. ABC documenta l’apertura dei colloqui alla Kylin Villa. Sono evidenze diverse, coerenti sul fatto centrale."
+        },
+        {
+          "heading": "Il Terzo Sguardo",
+          "text": "La foto mostra chi ha avuto accesso al tavolo, non che cosa si sia deciso. Il documento ora pubblicato da tutte e tre le capitali sposta il confine di ciò che possiamo verificare: quattro punti sono scritti, ma il testo non prova che siano già stati attuati."
+        },
+        {
+          "heading": "Che cosa dice la dichiarazione",
+          "text": "La dichiarazione dei tre, pubblicata da Washington, Pechino e Mosca, contiene quattro punti: riforma dell’ONU, aumento di produzione e offerta di prodotti petroliferi raffinati, richiamo a consenso degli Stati e immunità dei funzionari rispetto alla giurisdizione della Corte penale internazionale, e dialogo su rischi nucleari e non proliferazione. Il testo non cita Ucraina né Iran e non fissa riduzioni degli arsenali, verifiche o scadenze."
+        },
+        {
+          "heading": "Tre capitali, due livelli di prova",
+          "text": "Il resoconto di Pechino conferma lo scambio di vedute su Ucraina, non proliferazione, Medio Oriente e penisola coreana. Attribuisce a Xi una proposta di canali per prevenire le crisi, a Putin un richiamo alla Carta ONU e alla sicurezza di energia e alimenti, e a Trump un invito a cooperare contro la proliferazione. Non sono annunci congiunti. AP riporta che l’inviato statunitense Witkoff conferma la discussione sull’Ucraina. Il portavoce russo Peskov l’aveva definita non centrale. Le tre affermazioni possono coesistere: parlano della presenza di un tema e del peso che gli viene attribuito, non di un’intesa."
+        },
+        {
+          "heading": "Due documenti di Shenzhen, due tavoli",
+          "text": "Lo Shenzhen Outlook dei leader APEC, pubblicato in inglese dal ministero cinese, riguarda le 21 economie del forum. Il testo accoglie un quadro per digitalizzare il commercio dal 2027 al 2030 e rilancia il lavoro sull’integrazione economica regionale. È un documento separato dalla dichiarazione di Trump, Xi e Putin: il calendario riguarda il commercio, non il disarmo. Il testo ribadisce che la cooperazione APEC è volontaria e non vincolante."
+        }
+      ],
+      "chronology": [
+        {
+          "date": "16 nov",
+          "text": "Annuncio ufficiale cinese.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "19 nov",
+          "text": "Xinhua conferma lo svolgimento; ABC documenta l’apertura.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "19 nov · resoconto cinese",
+          "text": "Pechino pubblica la sua ricostruzione e distingue ciò che è stato discusso dal testo adottato.",
+          "status": "DOCUMENTATO"
+        }
+      ],
+      "statements": [
+        {
+          "text": "L’incontro si è tenuto a margine dell’APEC di Shenzhen.",
+          "status": "VERIFICATO",
+          "sourceIds": [
+            "a",
+            "x",
+            "b"
+          ]
+        },
+        {
+          "text": "Le tre capitali pubblicano lo stesso testo in quattro punti; non è un trattato operativo.",
+          "status": "DOCUMENTATO",
+          "sourceIds": [
+            "pus",
+            "pcn",
+            "pru"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "a",
+          "label": "Ministero degli Esteri cinese · annuncio del trilaterale",
+          "url": "https://www.fmprc.gov.cn/eng/xw/wsrc/202611/t20261116_12059663.html",
+          "date": "16 novembre 2026",
+          "supports": "Data, città e partecipanti.",
+          "limits": "Annuncio, non esito."
+        },
+        {
+          "id": "x",
+          "label": "Xinhua · conferma dell’incontro",
+          "url": "https://english.news.cn/20261119/d26eb81bdb4142478feede97a93c8180/c.html",
+          "date": "19 novembre 2026",
+          "supports": "Il vertice si è tenuto nel pomeriggio di Shenzhen.",
+          "limits": "Agenzia statale cinese; lancio breve, non verbale."
+        },
+        {
+          "id": "b",
+          "label": "ABC News · cronaca dalla Kylin Villa",
+          "url": "https://abcnews.com/Politics/live-updates/trump-asia-trip-2026?id=138187702",
+          "date": "19 novembre 2026",
+          "supports": "Avvio dei colloqui, luogo e contesto delle immagini.",
+          "limits": "Cronaca e materiale del pool; non registra la parte a porte chiuse."
+        },
+        {
+          "id": "p",
+          "label": "Associated Press · resoconto da Shenzhen",
+          "url": "https://apnews.com/article/a04dc76ed8e786b087e2c1ea9598783a",
+          "date": "19 novembre 2026",
+          "supports": "Brevi dichiarazioni pubbliche d’apertura; temi del vertice.",
+          "limits": "Non è una trascrizione dei negoziati."
+        },
+        {
+          "id": "pcn",
+          "label": "Ministero degli Esteri cinese · dichiarazione in quattro punti",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12063191.shtml",
+          "date": "19 novembre 2026",
+          "supports": "Il testo ufficiale pubblicato da Pechino.",
+          "limits": "Non è un verbale e non documenta un calendario di attuazione."
+        },
+        {
+          "id": "pru",
+          "label": "Cremlino · dichiarazione in russo",
+          "url": "https://t.me/news_kremlin/8379",
+          "date": "19 novembre 2026",
+          "supports": "Mosca pubblica i medesimi quattro punti, presentandoli come dichiarazione dei tre.",
+          "limits": "È la versione russa; non è un verbale."
+        },
+        {
+          "id": "pus",
+          "label": "Casa Bianca · dichiarazione integrale in inglese",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+          "date": "19 novembre 2026",
+          "supports": "Washington pubblica la stessa dichiarazione in quattro punti diffusa da Pechino e Mosca.",
+          "limits": "Non è un verbale e non stabilisce riduzioni vincolanti degli arsenali."
+        },
+        {
+          "id": "mfa-readout-en",
+          "label": "Ministero degli Esteri cinese · resoconto del trilaterale (inglese)",
+          "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063266.html",
+          "date": "19 novembre 2026",
+          "supports": "Attribuzioni dei tre interventi e lista dei temi discussi, distinta dal testo comune.",
+          "limits": "È il resoconto del Paese ospitante, non un verbale né un testo approvato dagli altri due."
+        },
+        {
+          "id": "mfa-readout-zh",
+          "label": "Ministero degli Esteri cinese · resoconto del trilaterale (originale cinese)",
+          "url": "https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202611/t20261119_12063234.shtml",
+          "date": "19 novembre 2026",
+          "supports": "Corrispondenza della lista dei temi con la versione inglese.",
+          "limits": "La versione dello stesso ministero non è una seconda fonte indipendente."
+        },
+        {
+          "id": "witkoff-ap",
+          "label": "Associated Press · parole di Steve Witkoff a Berlino",
+          "url": "https://apnews.com/article/7b4a86809dcd466bba97d374045a1a78",
+          "date": "19 novembre 2026",
+          "supports": "Secondo l’inviato USA, Trump ha discusso dell’Ucraina anche al trilaterale.",
+          "limits": "Non conferma il resoconto cinese su Medio Oriente o penisola coreana né un accordo con Mosca."
+        },
+        {
+          "id": "apec-outlook-mfa",
+          "label": "Ministero degli Esteri cinese · testo integrale dello Shenzhen Outlook",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063280.html",
+          "date": "19 novembre 2026",
+          "supports": "Testo in inglese dei leader APEC; principi non vincolanti e quadro sul commercio digitale 2027–2030.",
+          "limits": "Documento delle economie APEC, non della riunione fra Trump, Xi e Putin."
+        }
+      ],
+      "interview": [
+        {
+          "question": "Il documento basta per parlare di un accordo storico?",
+          "answer": "È un testo politico concreto da leggere, non solo una foto. Ma una dichiarazione e un impegno operativo non sono la stessa cosa. Il testo va giudicato punto per punto: sul nucleare impegna a dialogare, senza stabilire riduzioni o controlli.",
+          "sourceIds": [
+            "pus",
+            "pcn",
+            "pru",
+            "p"
+          ]
+        }
+      ],
+      "image": {
+        "src": "tavolo.svg",
+        "alt": "Tre cerchi con i nomi Cina, Stati Uniti e Russia intorno a un tavolo stilizzato",
+        "caption": "Schema redazionale dei tre partecipanti. Non è una fotografia né una pianta della sala."
+      }
+    },
+    {
+      "id": 2,
+      "kicker": "Il rischio globale",
+      "title": "Nucleare: dopo il New START",
+      "summary": "Il testo diffuso dalle tre capitali prevede un dialogo sui rischi nucleari e sulla non proliferazione. Non fissa riduzioni.",
+      "question": "Quali elementi distinguerebbero un’intesa vera dal linguaggio di apertura?",
+      "caution": "Non confondere un dialogo sulla riduzione del rischio con un trattato firmato o un limite già operativo.",
+      "sections": [
+        {
+          "heading": "Perché conta",
+          "text": "Il New START è scaduto il 5 febbraio 2026. L’ONU ricorda che con quella scadenza sono venuti meno i limiti vincolanti che disciplinavano gli arsenali strategici statunitense e russo. La Cina non era parte di quel trattato bilaterale."
+        },
+        {
+          "heading": "Il passaggio da cercare",
+          "text": "Una data per colloqui tecnici può essere un risultato procedurale, ma non è un limite sulle armi. Un passo più sostanziale dovrebbe precisare quali capacità conta, chi controlla e come si verifica il rispetto. Se nessuna delle tre delegazioni lo conferma con elementi verificabili, resta un’ipotesi."
+        },
+        {
+          "heading": "Due proposte, nessun limite comune verificato",
+          "text": "Il richiamo di Xi al Trattato di non proliferazione e la richiesta di Trump di discutere una riduzione degli arsenali non sono la stessa cosa. Il primo invoca un quadro già esistente; la seconda apre la possibilità di negoziare misure ulteriori. Un canale di crisi potrebbe essere un risultato anche senza un trattato sugli arsenali, ma solo se ne emergessero istituzione, partecipanti e modalità d’uso."
+        },
+        {
+          "heading": "Il punto nucleare del testo finale",
+          "text": "La dichiarazione prevede il dialogo sui rischi nucleari e sulla non proliferazione. Non pubblica un calendario, un tetto agli arsenali o regole d’ispezione. Sono queste le differenze tra una dichiarazione politica e un trattato di controllo degli armamenti."
+        }
+      ],
+      "chronology": [
+        {
+          "date": "5 feb",
+          "text": "Scadenza del New START.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "19 nov",
+          "text": "Il tema compare nelle dichiarazioni pubbliche d’apertura attribuite a Trump.",
+          "status": "DICHIARAZIONE"
+        }
+      ],
+      "statements": [
+        {
+          "text": "«We are really making history», ha detto Trump all’apertura, secondo AP.",
+          "status": "CITAZIONE · AP",
+          "sourceIds": [
+            "p"
+          ]
+        },
+        {
+          "text": "La scadenza del New START è documentata dalle Nazioni Unite.",
+          "status": "VERIFICATO",
+          "sourceIds": [
+            "n"
+          ]
+        },
+        {
+          "text": "Xinhua attribuisce a Xi la proposta di mantenere aperti i canali di dialogo e istituire meccanismi di comunicazione e prevenzione delle crisi.",
+          "status": "POSIZIONE ATTRIBUITA · XI",
+          "sourceIds": [
+            "xt"
+          ]
+        },
+        {
+          "text": "«also to lessen the risk that those weapons will ever be used», ha detto Trump all’apertura, secondo Yonhap. Ossia: ridurre anche il rischio che quelle armi vengano mai usate (traduzione redazionale).",
+          "status": "CITAZIONE · APERTURA DEL TRILATERALE",
+          "sourceIds": [
+            "yp"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "p",
+          "label": "Associated Press · resoconto da Shenzhen",
+          "url": "https://apnews.com/article/a04dc76ed8e786b087e2c1ea9598783a",
+          "date": "19 novembre 2026",
+          "supports": "Brevi dichiarazioni pubbliche d’apertura; temi del vertice.",
+          "limits": "Non è una trascrizione dei negoziati."
+        },
+        {
+          "id": "n",
+          "label": "Nazioni Unite · scadenza del New START",
+          "url": "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29",
+          "date": "5 febbraio 2026",
+          "supports": "Scadenza e perdita dei limiti vincolanti sulle forze strategiche USA–Russia.",
+          "limits": "Contesto precedente, non esito di Shenzhen."
+        },
+        {
+          "id": "xt",
+          "label": "Xinhua · i quattro punti di Xi al trilaterale (cinese)",
+          "url": "https://www.news.cn/world/20261119/31958e421be74d00834fae7a86460168/c.html",
+          "date": "19 novembre 2026, 17:02 Shenzhen / 10:02 Bruxelles · ora di pubblicazione",
+          "supports": "Il resoconto colloca al tavolo dei tre il richiamo al Trattato di non proliferazione (TNP) e la proposta di meccanismi di comunicazione per le crisi.",
+          "limits": "Resoconto attribuito al presidente cinese, non verbale integrale né adesione degli altri due Paesi."
+        },
+        {
+          "id": "yp",
+          "label": "Yonhap · dichiarazioni d’apertura di Trump",
+          "url": "https://en.yna.co.kr/view/AEN20261119001354315?section=nk/nk",
+          "date": "19 novembre 2026",
+          "supports": "Il presidente USA propone di discutere la riduzione delle armi nucleari e del rischio che vengano usate.",
+          "limits": "Estratti delle dichiarazioni pubbliche, non il testo dei colloqui a porte chiuse."
+        },
+        {
+          "id": "pcn",
+          "label": "Ministero degli Esteri cinese · dichiarazione in quattro punti",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12063191.shtml",
+          "date": "19 novembre 2026",
+          "supports": "Il testo ufficiale pubblicato da Pechino.",
+          "limits": "Non è un verbale e non documenta un calendario di attuazione."
+        },
+        {
+          "id": "pus",
+          "label": "Casa Bianca · dichiarazione integrale in inglese",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+          "date": "19 novembre 2026",
+          "supports": "Washington pubblica la stessa dichiarazione in quattro punti diffusa da Pechino e Mosca.",
+          "limits": "Non è un verbale e non stabilisce riduzioni vincolanti degli arsenali."
+        }
+      ],
+      "interview": [
+        {
+          "question": "È un nuovo New START?",
+          "answer": "No. I testi pubblicati contengono un impegno al dialogo, non i limiti, le scadenze o i meccanismi di verifica che contraddistinguono un trattato di controllo degli arsenali.",
+          "sourceIds": [
+            "n",
+            "pcn"
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": 3,
+      "kicker": "Chi decide",
+      "title": "Ucraina: il posto che manca",
+      "summary": "Dopo l’invito di Putin, Mosca distingue una possibile visita europea dal formato negoziale Russia–Stati Uniti–Ucraina. Berlino e Kyiv chiedono la partecipazione dell’Europa: non c’è ancora un formato concordato per il prossimo round.",
+      "question": "Chi può accettare condizioni, attuarle e verificarle sul terreno?",
+      "caution": "La disponibilità di un leader a negoziare non dimostra una tregua o l’assenso ucraino.",
+      "sections": [
+        {
+          "heading": "Dove è emerso il tema",
+          "text": "La cronaca da Shenzhen attribuisce al Cremlino la conferma che la guerra è stata discussa nel colloquio Trump–Putin. Trump ne ha parlato anche davanti alla stampa prima del trilaterale, nel colloquio pubblico con Xi. Sono due contesti distinti. Dopo il trilaterale, il portavoce del Cremlino ha detto che l’Ucraina non era il tema centrale della riunione a tre. Il ministero cinese ha poi incluso l’Ucraina tra gli argomenti discussi dai tre; Steve Witkoff lo ha confermato dal lato USA, secondo AP."
+        },
+        {
+          "heading": "Il documento mancante",
+          "text": "Se emergesse una proposta, servirebbero il testo, i soggetti che la accettano e le modalità di verifica. Per parlare di tregua, cerchiamo una data d’entrata in vigore e conferme delle parti coinvolte, non un commento ottimista a margine."
+        },
+        {
+          "heading": "L’Ucraina non compare nel testo pubblicato",
+          "text": "È un fatto sul documento, non una prova su tutto ciò che si è detto a porte chiuse. La dichiarazione non annuncia una tregua né una posizione accettata da Kyiv."
+        },
+        {
+          "heading": "La proposta russa dopo il vertice",
+          "text": "A Shenzhen, rispondendo a Interfax, Putin ha detto che Mosca ha invitato rappresentanti europei per conoscere la loro posizione prima di decidere come proseguire il dialogo sull’Ucraina. AFP ne dà lo stesso resoconto. La dichiarazione prova che Putin ha annunciato l’invito, non che gli europei lo abbiano accettato."
+        },
+        {
+          "heading": "Il chiarimento russo del giorno dopo",
+          "text": "Il viceministro degli Esteri russo Sergej Rjabkov ha precisato che un’eventuale visita a Mosca di rappresentanti di Francia, Germania e Regno Unito non li farebbe entrare nel formato Russia–Stati Uniti–Ucraina. Ha detto che Mosca attende una risposta. Il ministro tedesco della Difesa Boris Pistorius si è detto favorevole a non respingere l’invito se il dialogo può dare risultati concreti, secondo il resoconto di Ukrainska Pravda. Non è un’accettazione congiunta e non fissa una data. Il formato di cui parla Rjabkov non è il trilaterale di Shenzhen con la Cina."
+        },
+        {
+          "heading": "Berlino: chi deve sedersi al tavolo",
+          "text": "Merz ha respinto un formato sul modello di Yalta, in cui altre potenze decidano sulle sorti dell’Europa e dell’Ucraina. Zelensky ha chiesto che i leader europei partecipino al prossimo round e ha richiamato le garanzie di sicurezza. Il 13 novembre il presidente del Consiglio europeo António Costa aveva già indicato il gruppo europeo: le istituzioni dell’UE con Francia, Germania, Italia, Polonia e Regno Unito. È una scelta interna dell’Europa; non dimostra che il gruppo sia stato ammesso a un nuovo round."
+        },
+        {
+          "heading": "La prova di Berlino: due tregue proposte, nessuna concordata",
+          "text": "Germania, Francia, Regno Unito e Ucraina hanno messo per iscritto due richieste: una tregua energetica per l’inverno e una sospensione delle ostilità che permetta le esportazioni alimentari dal Mar Nero. A Shenzhen, prima della pubblicazione del testo, Putin aveva escluso una moratoria in quei due ambiti, citando gli attacchi al ponte di Crimea. Il testo di Berlino sostiene inoltre un dialogo diretto Kyiv–Mosca con partecipazione statunitense ed europea e indica possibili garanzie giuridicamente vincolanti, da attivare una volta in vigore un cessate il fuoco. La partecipazione degli Stati Uniti al vertice non li rende firmatari della dichiarazione."
+        }
+      ],
+      "chronology": [
+        {
+          "date": "19 nov",
+          "text": "Contatti separati tra Trump e Putin, poi tra Trump e Xi.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "Al primo controllo",
+          "text": "Nessuna intesa con il consenso di Kyiv verificata.",
+          "status": "NON VERIFICATO"
+        },
+        {
+          "date": "19 nov · dopo il trilaterale",
+          "text": "Putin annuncia un invito russo a rappresentanti europei.",
+          "status": "ATTRIBUITO"
+        },
+        {
+          "date": "19 nov · conferenza di Berlino",
+          "text": "Merz e Zelensky chiedono la partecipazione europea ai prossimi negoziati.",
+          "status": "ATTRIBUITO"
+        },
+        {
+          "date": "19 nov · dopo il trilaterale",
+          "text": "Putin esclude una moratoria sull’energia e nel Mar Nero, secondo Reuters.",
+          "status": "ATTRIBUITO"
+        },
+        {
+          "date": "19 nov · documento di Berlino",
+          "text": "Quattro leader chiedono una tregua energetica invernale e una tregua per le esportazioni alimentari dal Mar Nero.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "20 nov · dopo Shenzhen",
+          "text": "Rjabkov distingue l’invito a Mosca dalla partecipazione europea al formato Russia–Stati Uniti–Ucraina.",
+          "status": "ATTRIBUITO"
+        }
+      ],
+      "statements": [
+        {
+          "text": "Il resoconto russo del bilaterale parlava del conflitto ucraino, secondo la cronaca.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "s"
+          ]
+        },
+        {
+          "text": "La reazione di Kyiv è un punto di verifica, non una conclusione.",
+          "status": "ANALISI",
+          "sourceIds": [
+            "b",
+            "s"
+          ]
+        },
+        {
+          "text": "Il portavoce del Cremlino ha detto che il tema ucraino non era centrale al trilaterale.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "peskov"
+          ]
+        },
+        {
+          "text": "Merz ha chiesto che Ucraina ed Europa partecipino ai negoziati; Zelensky ha chiesto la presenza di leader europei nel prossimo round.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "berlin-live",
+            "berlin-video"
+          ]
+        },
+        {
+          "text": "Una visita europea a Mosca, se avvenisse, non comporterebbe l’ingresso nei negoziati Russia–Stati Uniti–Ucraina, secondo Rjabkov.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "ryabkov-interfax",
+            "ryabkov-tass",
+            "ryabkov-ap"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "b",
+          "label": "ABC News · cronaca dalla Kylin Villa",
+          "url": "https://abcnews.com/Politics/live-updates/trump-asia-trip-2026?id=138187702",
+          "date": "19 novembre 2026",
+          "supports": "Avvio dei colloqui, luogo e contesto delle immagini.",
+          "limits": "Cronaca e materiale del pool; non registra la parte a porte chiuse."
+        },
+        {
+          "id": "s",
+          "label": "Sky TG24 · cronaca dei bilaterali",
+          "url": "https://tg24.sky.it/mondo/2026/11/19/trump-putin-xi-jinping-incontro-shenzhen-cina-diretta",
+          "date": "19 novembre 2026",
+          "supports": "Quale colloquio ha preceduto il trilaterale e dichiarazioni attribuite.",
+          "limits": "Resoconto mediato; non è una conferma indipendente del contenuto a porte chiuse."
+        },
+        {
+          "id": "pcn",
+          "label": "Ministero degli Esteri cinese · dichiarazione in quattro punti",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12063191.shtml",
+          "date": "19 novembre 2026",
+          "supports": "Il testo ufficiale pubblicato da Pechino.",
+          "limits": "Non è un verbale e non documenta un calendario di attuazione."
+        },
+        {
+          "id": "putin-pc",
+          "label": "Interfax · risposta di Putin a Shenzhen",
+          "url": "https://www.interfax-russia.ru/rossiya-i-mir/rossiya-priglasila-evropeycev-v-moskvu-chtoby-ponyat-ih-poziciyu-po-ukrainskomu-uregulirovaniyu-putin",
+          "date": "19 novembre 2026",
+          "supports": "Dichiarazione sull’invito e sul formato dei colloqui.",
+          "limits": "Non conferma una risposta europea né una data."
+        },
+        {
+          "id": "afp-pc",
+          "label": "AFP · riscontro dalla conferenza stampa",
+          "url": "https://www.nampa.org/text/23070368",
+          "date": "19 novembre 2026",
+          "supports": "Riscontro indipendente delle parole di Putin.",
+          "limits": "Non è una risposta europea."
+        },
+        {
+          "id": "peskov",
+          "label": "Interfax · dichiarazione di Dmitrij Peskov",
+          "url": "https://www.interfax.ru/russia/1130112",
+          "date": "19 novembre 2026",
+          "supports": "Il portavoce russo nega che l’Ucraina fosse al centro del trilaterale.",
+          "limits": "Non è un verbale e non certifica la posizione delle altre delegazioni."
+        },
+        {
+          "id": "dublin-costa",
+          "label": "Consiglio europeo · dichiarazione di António Costa",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/13/remarks-by-president-antonio-costa-at-the-press-conference-following-the-informal-meeting-of-heads-of-state-or-government-of-13-november-2026/",
+          "date": "13 novembre 2026",
+          "supports": "Composizione della squadra europea concordata a Dublino.",
+          "limits": "Non equivale all’accettazione del formato da parte di Mosca."
+        },
+        {
+          "id": "berlin-live",
+          "label": "The Guardian · conferenza di Berlino",
+          "url": "https://www.theguardian.com/world/live/2026/nov/19/russia-ukraine-war-coalition-of-the-willing-europe-latest-news-updates?page=with%3Ablock-6aff26858f0857f622c1bf14",
+          "date": "19 novembre 2026",
+          "supports": "Resoconto degli interventi di Merz e Zelensky.",
+          "limits": "Non documenta il contenuto dei colloqui riservati."
+        },
+        {
+          "id": "berlin-video",
+          "label": "Governo tedesco · pagina della conferenza",
+          "url": "https://www.bundesregierung.de/breg-de/mediathek/livestream/ab-ca-17-uhr-pressekonferenz-nach-dem-treffen-der-koalition-der-willigen-1761694",
+          "date": "19 novembre 2026",
+          "supports": "Pagina ufficiale della conferenza stampa della Coalizione dei volenterosi.",
+          "limits": "Non è un comunicato negoziale congiunto con Mosca."
+        },
+        {
+          "id": "berlin-joint",
+          "label": "Governo tedesco · testo congiunto dei quattro leader",
+          "url": "https://www.bundesregierung.de/resource/blob/992814/2461956/d8ca129d517686c27bc6f3fb06ca0bca/2026-11-19-cow-data.pdf?download=1",
+          "date": "19 novembre 2026",
+          "supports": "Richieste di tregua settoriale, formato proposto per i colloqui e ipotesi di garanzie.",
+          "limits": "È la posizione dei quattro leader, non un accordo con la Russia o un impegno firmato dagli Stati Uniti."
+        },
+        {
+          "id": "putin-truce",
+          "label": "Reuters · dichiarazioni di Putin a Shenzhen",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/putin-rules-out-black-sea-energy-truce-after-crimea-bridge-strike",
+          "date": "19 novembre 2026",
+          "supports": "Il rifiuto di una moratoria sull’energia e nel Mar Nero dopo gli attacchi al ponte di Crimea.",
+          "limits": "Dichiarazione precedente al testo di Berlino, non una risposta a quel documento."
+        },
+        {
+          "id": "mfa-readout-en",
+          "label": "Ministero degli Esteri cinese · resoconto del trilaterale (inglese)",
+          "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063266.html",
+          "date": "19 novembre 2026",
+          "supports": "Attribuzioni dei tre interventi e lista dei temi discussi, distinta dal testo comune.",
+          "limits": "È il resoconto del Paese ospitante, non un verbale né un testo approvato dagli altri due."
+        },
+        {
+          "id": "witkoff-ap",
+          "label": "Associated Press · parole di Steve Witkoff a Berlino",
+          "url": "https://apnews.com/article/7b4a86809dcd466bba97d374045a1a78",
+          "date": "19 novembre 2026",
+          "supports": "Secondo l’inviato USA, Trump ha discusso dell’Ucraina anche al trilaterale.",
+          "limits": "Non conferma il resoconto cinese su Medio Oriente o penisola coreana né un accordo con Mosca."
+        },
+        {
+          "id": "ryabkov-interfax",
+          "label": "Interfax · dichiarazione di Rjabkov ai giornalisti",
+          "url": "https://www.interfax.ru/amp/1130402",
+          "date": "20 novembre 2026",
+          "supports": "Riporta in russo le parole del viceministro sulla distinzione fra visita e formato negoziale.",
+          "limits": "Non rappresenta una decisione europea o un calendario."
+        },
+        {
+          "id": "ryabkov-tass",
+          "label": "TASS · parole di Rjabkov in inglese",
+          "url": "https://tass.com/politics/2222425",
+          "date": "20 novembre 2026",
+          "supports": "Identifica Francia, Germania e Regno Unito; Mosca attende una risposta.",
+          "limits": "È il resoconto di un’agenzia statale russa, non un accordo."
+        },
+        {
+          "id": "ryabkov-ap",
+          "label": "Associated Press · riscontro indipendente",
+          "url": "https://apnews.com/article/433e18f00cbd37a2a9da94e60fce0e07",
+          "date": "20 novembre 2026",
+          "supports": "Attribuisce a Rjabkov la distinzione tra invito e partecipazione ai negoziati.",
+          "limits": "Non conferma l’accettazione dell’invito."
+        },
+        {
+          "id": "pistorius-up",
+          "label": "Ukrainska Pravda · reazione di Pistorius",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/20/8063793/index.amp",
+          "date": "20 novembre 2026",
+          "supports": "Riporta, citando Der Spiegel, l’apertura condizionata del ministro tedesco.",
+          "limits": "Non è un’accettazione dell’invito da parte dei tre governi."
+        }
+      ],
+      "interview": [
+        {
+          "question": "Se dicono ‘vogliamo la pace’, che cosa è cambiato?",
+          "answer": "Per il momento conosciamo una posizione espressa. Per chi vive sotto attacco, il cambiamento è una misura verificabile: quando comincia, chi la attua e cosa accade se viene violata.",
+          "sourceIds": [
+            "b",
+            "s"
+          ]
+        },
+        {
+          "question": "Se l’Europa ha già scelto chi la rappresenta, ha già un posto al tavolo?",
+          "answer": "No. Dublino ci dice chi l’Europa vuole mandare. Berlino chiarisce perché Kyiv e Merz chiedono che ci sia. Per dire che il posto è confermato serve un altro documento: il formato del prossimo round, con i partecipanti accettati dalle parti.",
+          "sourceIds": [
+            "dublin-costa",
+            "berlin-live"
+          ]
+        },
+        {
+          "question": "Come capire se la tregua passa dalla carta ai fatti?",
+          "answer": "Occorre che le parti accettino gli stessi limiti: quali impianti o rotte sono protetti, da quando e chi verifica le violazioni. Berlino mette per iscritto la richiesta. Putin, a Shenzhen, aveva escluso una moratoria in quei due ambiti. Il confronto mostra la distanza, non l’inizio di una tregua.",
+          "sourceIds": [
+            "berlin-joint",
+            "putin-truce"
+          ]
+        },
+        {
+          "question": "Perché l’Ucraina è nel resoconto di Pechino ma non nel testo congiunto?",
+          "answer": "Il resoconto dice di che cosa si è parlato. Il testo comune dice che cosa i tre hanno messo per iscritto insieme. Su Kyiv, il primo conferma il tema e il secondo non registra alcuna intesa. Sono risposte a due domande diverse.",
+          "sourceIds": [
+            "mfa-readout-en",
+            "witkoff-ap",
+            "pcn",
+            "peskov"
+          ]
+        },
+        {
+          "question": "Se un europeo va a Mosca, vuol dire che partecipa ai negoziati per l’Ucraina?",
+          "answer": "Non automaticamente. Una visita può servire a chiarire le posizioni; la partecipazione al prossimo round richiede un formato accettato dalle parti. La stessa Mosca, attraverso Rjabkov, distingue oggi le due cose.",
+          "sourceIds": [
+            "ryabkov-interfax",
+            "ryabkov-ap",
+            "pistorius-up"
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": 4,
+      "kicker": "Energia e conflitti",
+      "title": "Iran e Hormuz: parola o impegno?",
+      "summary": "Il tema riguarda sia la sicurezza sia le rotte dell’energia. Le dichiarazioni americane non dimostrano un accordo con l’Iran.",
+      "question": "Quale fonte distinguerebbe il messaggio inviato a Teheran da una misura realmente applicata?",
+      "caution": "Una frase riportata dal bilaterale Trump–Xi non è una decisione dei tre.",
+      "sections": [
+        {
+          "heading": "La posizione attribuita",
+          "text": "Secondo la cronaca Sky, Trump ha detto durante il bilaterale con Xi che Washington e Pechino condividevano l’obiettivo di impedire all’Iran di dotarsi di un’arma nucleare e di garantire il passaggio dell’energia nello Stretto di Hormuz. È la formulazione attribuita a Trump."
+        },
+        {
+          "heading": "Che cosa sarebbe osservabile",
+          "text": "Per valutare un’intesa sulla navigazione cerchiamo il testo della misura, chi la applica e un riscontro sul traffico. Per una svolta sul nucleare iraniano cerchiamo dichiarazioni concordanti delle parti e, se pertinente, verifiche dell’AIEA. Non possiamo dedurle dalla foto del vertice."
+        },
+        {
+          "heading": "Energia sì, Hormuz no",
+          "text": "Il testo parla di stabilità dei flussi energetici e di aumentare l’offerta di prodotti petroliferi raffinati. Non nomina l’Iran o lo Stretto di Hormuz e non annuncia misure di riapertura."
+        }
+      ],
+      "chronology": [
+        {
+          "date": "19 nov",
+          "text": "La cronaca riporta le parole di Trump al bilaterale con Xi.",
+          "status": "DICHIARAZIONE"
+        },
+        {
+          "date": "Al primo controllo",
+          "text": "Nessun testo trilaterale conclusivo verificato.",
+          "status": "NON VERIFICATO"
+        }
+      ],
+      "statements": [
+        {
+          "text": "AP inquadra l’Iran come tema del vertice, non come accordo raggiunto.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "p"
+          ]
+        },
+        {
+          "text": "Le parole citate sullo Stretto sono riportate nel contesto bilaterale.",
+          "status": "ATTRIBUITO",
+          "sourceIds": [
+            "s"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "p",
+          "label": "Associated Press · resoconto da Shenzhen",
+          "url": "https://apnews.com/article/a04dc76ed8e786b087e2c1ea9598783a",
+          "date": "19 novembre 2026",
+          "supports": "Brevi dichiarazioni pubbliche d’apertura; temi del vertice.",
+          "limits": "Non è una trascrizione dei negoziati."
+        },
+        {
+          "id": "s",
+          "label": "Sky TG24 · cronaca dei bilaterali",
+          "url": "https://tg24.sky.it/mondo/2026/11/19/trump-putin-xi-jinping-incontro-shenzhen-cina-diretta",
+          "date": "19 novembre 2026",
+          "supports": "Quale colloquio ha preceduto il trilaterale e dichiarazioni attribuite.",
+          "limits": "Resoconto mediato; non è una conferma indipendente del contenuto a porte chiuse."
+        },
+        {
+          "id": "pcn",
+          "label": "Ministero degli Esteri cinese · dichiarazione in quattro punti",
+          "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12063191.shtml",
+          "date": "19 novembre 2026",
+          "supports": "Il testo ufficiale pubblicato da Pechino.",
+          "limits": "Non è un verbale e non documenta un calendario di attuazione."
+        }
+      ],
+      "interview": [
+        {
+          "question": "Basta annunciare che le rotte devono restare aperte?",
+          "answer": "No. La prova sta in misure concrete, tempi e riscontro sul traffico. Finché mancano, segnaliamo la posizione diplomatica, non il suo effetto.",
+          "sourceIds": [
+            "s",
+            "p"
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": 5,
+      "kicker": "Documenti",
+      "title": "Il discorso di Xi, per intero alla fonte",
+      "summary": "Pechino ha pubblicato il testo integrale di Xi alla plenaria APEC. È una fonte primaria, ma non è il verbale dei tre.",
+      "question": "Che differenza c’è tra una posizione cinese, una dichiarazione APEC e un testo trilaterale?",
+      "caution": "Non attribuire alla Russia o agli Stati Uniti quello che Xi ha annunciato alla plenaria.",
+      "sections": [
+        {
+          "heading": "La proposta di Xi",
+          "text": "Nella sua plenaria Xi ha indicato commercio, connettività, innovazione e sviluppo come pilastri della cooperazione. Ha annunciato 20 milioni di dollari per la cooperazione APEC e un centro di studi a Shenzhen. L’annuncio è verificabile; il versamento effettivo è una verifica diversa."
+        },
+        {
+          "heading": "Il registro dei testi",
+          "text": "Disponibile: versione ufficiale integrale in inglese di Xi all’APEC; resoconto cinese del bilaterale Xi–Putin del 18. Disponibili in cronaca: brevi estratti dell’apertura del trilaterale. Non reperiti al primo controllo: verbale integrale dei colloqui, testo congiunto conclusivo e trascrizioni integrali di Trump e Putin al trilaterale."
+        },
+        {
+          "heading": "Un testo diverso: quello che Xinhua attribuisce a Xi al tavolo dei tre",
+          "text": "Ora è disponibile anche un resoconto in cinese delle proposte di Xi al trilaterale. Non va sommato al discorso APEC come se fosse un unico intervento. Nell’estratto sul nucleare Xi richiama il Trattato di non proliferazione, mentre sul dialogo propone un modo per evitare che le incomprensioni diventino crisi."
+        }
+      ],
+      "chronology": [
+        {
+          "date": "18 nov",
+          "text": "Pechino pubblica il resoconto del bilaterale Xi–Putin.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "19 nov",
+          "text": "Il ministero cinese pubblica il discorso completo di Xi alla plenaria APEC.",
+          "status": "DOCUMENTATO"
+        },
+        {
+          "date": "19 nov, 10:02 Bruxelles",
+          "text": "Ora di pubblicazione del resoconto Xinhua sui quattro punti attribuiti a Xi al tavolo trilaterale, non ora dell’intervento.",
+          "status": "DOCUMENTATO"
+        }
+      ],
+      "statements": [
+        {
+          "text": "«We should champion free and open trade and investment», Xi, versione inglese ufficiale della plenaria.",
+          "status": "CITAZIONE · PLENARIA APEC",
+          "sourceIds": [
+            "z"
+          ]
+        },
+        {
+          "text": "Il testo di Xi documenta un annuncio cinese, non un impegno dei tre.",
+          "status": "VERIFICATO",
+          "sourceIds": [
+            "z",
+            "c"
+          ]
+        },
+        {
+          "text": "«核战争打不赢也打不得» (traduzione redazionale: «Una guerra nucleare non si può vincere e non si deve combattere»), parole di Xi al trilaterale secondo Xinhua.",
+          "status": "CITAZIONE · RESOCONTO DEL TRILATERALE",
+          "sourceIds": [
+            "xt"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "z",
+          "label": "Ministero degli Esteri cinese · testo integrale di Xi all’APEC",
+          "url": "https://www.fmprc.gov.cn/eng./xw/zyjh/202611/t20261119_12062666.html",
+          "date": "19 novembre 2026",
+          "supports": "Testo ufficiale in inglese, proposte e 20 milioni di dollari annunciati.",
+          "limits": "Discorso alla plenaria APEC, distinto dal trilaterale."
+        },
+        {
+          "id": "c",
+          "label": "Ministero degli Esteri cinese · resoconto Xi–Putin",
+          "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261118_12062204.html",
+          "date": "18 novembre 2026",
+          "supports": "Il colloquio Cina–Russia del giorno prima.",
+          "limits": "Versione di Pechino; non è una trascrizione concordata."
+        },
+        {
+          "id": "p",
+          "label": "Associated Press · resoconto da Shenzhen",
+          "url": "https://apnews.com/article/a04dc76ed8e786b087e2c1ea9598783a",
+          "date": "19 novembre 2026",
+          "supports": "Brevi dichiarazioni pubbliche d’apertura; temi del vertice.",
+          "limits": "Non è una trascrizione dei negoziati."
+        },
+        {
+          "id": "w",
+          "label": "Casa Bianca · comunicati",
+          "url": "https://www.whitehouse.gov/briefings-statements/",
+          "date": "Indice",
+          "supports": "Canale da consultare per eventuali comunicati USA.",
+          "limits": "L’indice non prova da solo l’assenza di un testo."
+        },
+        {
+          "id": "q",
+          "label": "APEC · archivio dichiarazioni dei leader",
+          "url": "https://www.apec.org/meeting-papers/listings/leaders-declarations",
+          "date": "Indice",
+          "supports": "Archivio del forum economico.",
+          "limits": "Un documento APEC non equivale a un accordo del trilaterale."
+        },
+        {
+          "id": "xt",
+          "label": "Xinhua · i quattro punti di Xi al trilaterale (cinese)",
+          "url": "https://www.news.cn/world/20261119/31958e421be74d00834fae7a86460168/c.html",
+          "date": "19 novembre 2026, 17:02 Shenzhen / 10:02 Bruxelles · ora di pubblicazione",
+          "supports": "Il resoconto colloca al tavolo dei tre il richiamo al Trattato di non proliferazione (TNP) e la proposta di meccanismi di comunicazione per le crisi.",
+          "limits": "Resoconto attribuito al presidente cinese, non verbale integrale né adesione degli altri due Paesi."
+        }
+      ],
+      "interview": [
+        {
+          "question": "Perché linkare il discorso intero ma riportarne solo una frase?",
+          "answer": "La fonte permette di leggere le parole nel loro contesto. La frase è un estratto; per il trilaterale a porte chiuse non fingiamo di avere il verbale.",
+          "sourceIds": [
+            "z",
+            "p"
+          ]
+        },
+        {
+          "question": "Quale notizia farebbe cambiare questa pagina?",
+          "answer": "Un comunicato congiunto, una decisione verificabile o un nuovo testo ufficiale. Qualunque novità resterà separata dalla lettura editoriale e avrà fonte e orario.",
+          "sourceIds": [
+            "w",
+            "q"
+          ]
+        }
+      ],
+      "image": null
+    }
+  ],
+  "updates": [
+    {
+      "date": "20 novembre, 15:02 (Bruxelles) · verifica",
+      "status": "Mosca distingue l’invito agli europei da un posto nei negoziati",
+      "text": "Il viceministro degli Esteri russo Sergej Rjabkov ha precisato che un’eventuale visita a Mosca di rappresentanti di Francia, Germania e Regno Unito non li farebbe entrare nel formato Russia–Stati Uniti–Ucraina. Ha detto che Mosca attende una risposta. Il ministro tedesco della Difesa Boris Pistorius si è detto favorevole a non respingere l’invito se il dialogo può dare risultati concreti, secondo il resoconto di Ukrainska Pravda. Non è un’accettazione congiunta e non fissa una data. Il formato di cui parla Rjabkov non è il trilaterale di Shenzhen con la Cina.",
+      "url": "https://www.interfax.ru/amp/1130402",
+      "source": "Interfax · dichiarazione di Rjabkov ai giornalisti"
+    },
+    {
+      "date": "20 novembre, 11:33 (Bruxelles) · verifica",
+      "status": "Il documento APEC è pubblico: non è la dichiarazione dei tre",
+      "text": "Lo Shenzhen Outlook dei leader APEC, pubblicato in inglese dal ministero cinese, riguarda le 21 economie del forum. Il testo accoglie un quadro per digitalizzare il commercio dal 2027 al 2030 e rilancia il lavoro sull’integrazione economica regionale. È un documento separato dalla dichiarazione di Trump, Xi e Putin: il calendario riguarda il commercio, non il disarmo. Il testo ribadisce che la cooperazione APEC è volontaria e non vincolante.",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063280.html",
+      "source": "Ministero degli Esteri cinese · testo integrale dello Shenzhen Outlook"
+    },
+    {
+      "date": "19 novembre, 20:50 (Bruxelles) · verifica",
+      "status": "Il ministero cinese elenca i temi discussi, oltre i quattro punti del testo comune",
+      "text": "Nel suo resoconto del trilaterale, il ministero cinese indica che i tre leader hanno discusso anche di Ucraina, Medio Oriente e penisola coreana, oltre alla non proliferazione. Sul caso ucraino il resoconto converge con quanto riferito dall’inviato USA Steve Witkoff. Il portavoce russo Peskov aveva detto che l’Ucraina non era il tema centrale: non è una smentita del fatto che se ne sia parlato. Pechino non riferisce intese specifiche su queste crisi. Il resoconto cinese e la dichiarazione congiunta sono documenti distinti.",
+      "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063266.html",
+      "source": "Ministero degli Esteri cinese · resoconto del trilaterale"
+    },
+    {
+      "date": "19 novembre, 19:55 (Bruxelles) · verifica",
+      "status": "Berlino chiede una tregua sull’energia; Putin l’aveva esclusa a Shenzhen",
+      "text": "Nel documento congiunto Germania, Francia, Regno Unito e Ucraina chiedono a Mosca una tregua invernale sugli attacchi al settore energetico e una tregua che consenta le esportazioni alimentari dal Mar Nero. Nel pomeriggio, parlando dopo il trilaterale a Shenzhen, Putin aveva già escluso una sospensione degli attacchi in quei due ambiti dopo i colpi al ponte di Crimea, secondo Reuters. Le due posizioni divergono: non c’è una tregua concordata. Il documento di Berlino non è firmato da Washington né da Mosca.",
+      "url": "https://www.bundesregierung.de/resource/blob/992814/2461956/d8ca129d517686c27bc6f3fb06ca0bca/2026-11-19-cow-data.pdf?download=1",
+      "source": "Governo tedesco · testo congiunto dei quattro leader"
+    },
+    {
+      "date": "19 novembre, 18:39 (Bruxelles) · verifica",
+      "status": "Da Berlino, Merz e Zelensky chiedono un posto ai negoziati per l’Europa",
+      "text": "Nella conferenza dopo la riunione di Berlino, Merz ha detto che senza Ucraina ed Europa non si arriva alla pace e ha respinto un formato sul modello di Yalta. Zelensky ha chiesto che i leader europei partecipino al prossimo round e ha sottolineato il peso delle garanzie di sicurezza. L’Europa aveva già indicato i propri rappresentanti a Dublino il 13 novembre. Le dichiarazioni di Berlino non equivalgono a un nuovo formato concordato con Mosca né confermano che l’invito russo sia stato accettato.",
+      "url": "https://www.theguardian.com/world/live/2026/nov/19/russia-ukraine-war-coalition-of-the-willing-europe-latest-news-updates?page=with%3Ablock-6aff26858f0857f622c1bf14",
+      "source": "The Guardian · resoconto della conferenza di Berlino"
+    },
+    {
+      "date": "19 novembre, 18:00 (Bruxelles) · verifica",
+      "status": "Ucraina, Putin dice di aver invitato gli europei a Mosca",
+      "text": "Nella conferenza stampa dopo il vertice, Putin ha detto che Mosca ha invitato rappresentanti europei per conoscere la loro posizione prima di decidere il formato dei prossimi colloqui sull’Ucraina. È una proposta russa, non un accordo dei tre. Non risultano confermati né una data né l’accettazione europea. Sul trilaterale, il portavoce del Cremlino Peskov ha detto che l’Ucraina non era il tema centrale; la dichiarazione congiunta non la menziona.",
+      "url": "https://www.interfax-russia.ru/rossiya-i-mir/rossiya-priglasila-evropeycev-v-moskvu-chtoby-ponyat-ih-poziciyu-po-ukrainskomu-uregulirovaniyu-putin",
+      "source": "Interfax · domanda a Putin nella conferenza stampa di Shenzhen"
+    },
+    {
+      "date": "19 novembre, 15:20 (Bruxelles)",
+      "status": "Anche Washington pubblica la dichiarazione",
+      "text": "La Casa Bianca rende disponibile il testo integrale in inglese. Coincide nei quattro punti con le versioni di Pechino e Mosca: è ora verificabile sui canali ufficiali di tutte e tre le capitali. Nessun nuovo impegno: il testo non cita Ucraina né Iran e non prevede tetti agli arsenali, ispezioni o date per i colloqui.",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
+      "source": "Casa Bianca · dichiarazione integrale in inglese"
+    },
+    {
+      "date": "19 novembre, 12:55 (Bruxelles)",
+      "status": "Pubblicata la dichiarazione di Shenzhen",
+      "text": "Pechino e Mosca pubblicano un testo in quattro punti presentato come dichiarazione dei tre: riforma dell’ONU, aumento di produzione e offerta di prodotti petroliferi raffinati, richiamo a consenso degli Stati e immunità dei funzionari rispetto alla giurisdizione della Corte penale internazionale, e dialogo su rischi nucleari e non proliferazione. Il testo non cita Ucraina né Iran e non fissa riduzioni degli arsenali, verifiche o scadenze. Non abbiamo reperito una pubblicazione autonoma della Casa Bianca; Associated Press riferisce la stessa distinzione.",
+      "url": "https://www.mfa.gov.cn/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12063191.shtml",
+      "source": "Ministero degli Esteri cinese · dichiarazione integrale in cinese"
+    },
+    {
+      "date": "19 novembre, 10:47 (Bruxelles)",
+      "status": "Dichiarazioni attribuite al trilaterale",
+      "text": "Xinhua riporta quattro proposte di Xi al tavolo dei tre: rispetto reciproco, coesistenza pacifica, cooperazione e dialogo. Nei passaggi concreti cita il rispetto del Trattato di non proliferazione e la creazione di meccanismi di comunicazione per prevenire crisi. Yonhap riporta che Trump, all’apertura, ha invitato i tre Paesi a discutere come ridurre gli arsenali e il rischio che le armi vengano usate. Sono posizioni distinte, non l’annuncio di un impegno comune. A questa verifica non abbiamo reperito un testo conclusivo congiunto.",
+      "url": "https://www.news.cn/world/20261119/31958e421be74d00834fae7a86460168/c.html",
+      "source": "Xinhua · i quattro punti di Xi (testo in cinese)"
+    },
+    {
+      "date": "19 novembre, 10:25 (Bruxelles)",
+      "status": "Prima verifica",
+      "text": "Il trilaterale si è tenuto. Nessun testo congiunto conclusivo verificato a quest’ora.",
+      "url": "https://english.news.cn/20261119/d26eb81bdb4142478feede97a93c8180/c.html",
+      "source": "Xinhua · conferma dell’incontro"
+    }
+  ]
+}

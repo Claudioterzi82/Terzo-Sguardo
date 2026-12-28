@@ -1,0 +1,37 @@
+Cuba et les États-Unis. Qui a inscrit la guerre au calendrier ?
+
+Première édition · Données arrêtées au 27 décembre 2026 à 09 h 00 UTC
+
+https://terzosguardo.com/fr/notizie/usa-cuba/
+
+Pour les événements politiques, la période commence à la publication et se termine à 23 h 59 UTC le jour indiqué. Pour le réseau électrique, la journée s’entend à l’heure locale cubaine. Les événements peuvent se produire simultanément et leurs probabilités ne s’additionnent pas.
+
+28 décembre 2026 · ≈56%
+
+Le maximum national de puissance délestée faute de production suffisante atteindra-t-il au moins 1 500 MW ?
+
+Nous utiliserons le bilan de l’UNE pour le 28, qui figure habituellement dans le bulletin du 29. Estimation ponctuelle de 1 626 MW contre une valeur de référence de 1 139 MW. Pour le calcul du score, nous retiendrons la fraction exacte 5/9.
+
+7 janvier 2027 · 15%
+
+Les forces armées américaines auront-elles frappé physiquement une cible en territoire cubain ?
+
+Nous retenons les bombardements, les tirs suivis d’un impact et les actions armées au sol contre des objectifs à Cuba. Sont exclus les exercices, les sanctions, les opérations exclusivement informatiques, les incidents involontaires et les actions dans les eaux internationales. Nous exigeons une confirmation officielle corroborée par une source journalistique indépendante ou deux récits indépendants fondés sur des preuves distinctes.
+
+31 janvier 2027 · 35%
+
+Les deux gouvernements auront-ils confirmé publiquement la tenue d’une même nouvelle rencontre bilatérale ?
+
+Elle devra s’être tenue au cours de la période, en personne ou par visioconférence, au niveau au moins d’un vice-ministre ou de son équivalent de chaque côté. Deux communications officielles sont nécessaires avant l’échéance, avec la date de la rencontre et au moins un sujet commun. Un appel téléphonique dont une seule partie fait état ne suffit pas.
+
+Notre estimation pour le 28 décembre est de 1 626 MW. Sur les sept derniers jours, quatre maxima ont atteint au moins 1 500 MW. Nous ajoutons un cas favorable et un cas défavorable pour éviter les certitudes sur un échantillon aussi réduit. Nous obtenons (4 + 1) / (7 + 2) = 5/9, soit environ 56 %. Sur l’ensemble des 25 jours, la même correction donnerait 23/27, soit environ 85 %. Cet écart montre à quel point le résultat dépend de la période passée que nous jugeons encore pertinente.
+
+Pour le conflit, nous changeons de méthode. Nous n’avons pas 25 crises cubaines comparables. Nous attribuons un poids à chacune de trois hypothèses sur l’intention qui prédomine aujourd’hui à Washington. Pour chacune, nous estimons ensuite la probabilité d’une attaque d’ici au 7 janvier. Les poids et les probabilités conditionnelles relèvent de l’appréciation de la rédaction, que nous explicitons et que chacun peut contester. Le calcul est reproductible. Sa justesse reste à démontrer.
+
+Notre calcul donne 0,55 × 5 % + 0,25 × 1 % + 0,20 × 60 % = 15 %. Si nous transférons dix points de la pression à la préparation d’une attaque, nous passons à 20,5 %. En les déplaçant dans le sens inverse, nous redescendons à 9,5 %. C’est un test de sensibilité, qui n’a pas valeur d’intervalle de confiance statistique.
+
+Pour la rencontre, nous attribuons aux trois mêmes hypothèses des probabilités conditionnelles de 30 %, 70 % et 5 %. La moyenne pondérée est de 35 %. L’exigence d’une double confirmation nous expose à une erreur bien précise. Un véritable travail diplomatique peut se mener en secret et la réponse à notre question rester « non ».
+
+Le score de Brier est le carré de l’écart entre la probabilité exprimée sous forme de fraction et le résultat, 1 si l’événement se produit, 0 dans le cas contraire. Avec une prévision de 15 %, une attaque coûte 0,7225 point, son absence 0,0225. Le score le plus bas l’emporte. Nous comparerons aussi notre moyenne à celles de deux autres stratégies, l’une consistant à donner systématiquement une probabilité de 50 %, l’autre à toujours répondre « non ». [40]
+
+Pour le réseau, nous attendrons le 4 janvier et pour l’attaque, le 14 janvier, afin de vérifier d’éventuelles confirmations tardives de faits survenus avant l’échéance. En l’absence d’informations crédibles sur une attaque, le résultat sera « non ». Si des preuves sérieuses sont inconciliables ou si un bulletin manque, le cas restera en suspens, exclu de la moyenne et visible dans le registre. Pour la rencontre, seul compte ce qui sera public au 31 janvier.

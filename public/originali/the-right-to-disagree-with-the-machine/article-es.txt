@@ -1,0 +1,34 @@
+El derecho a contradecir a la máquina
+
+Claudio Terzi · Il Terzo Sguardo
+
+En mayo de 2026, Philipp Emanuel Weidmann señaló un punto débil de Heretic, el proyecto de IA de código abierto que había creado: era el único responsable del mantenimiento con permisos de escritura en el repositorio del proyecto. Ya buscaba la manera de que el proyecto dependiera menos de una única plataforma y de una sola persona responsable. La primera dependencia que quería reducir era la que el proyecto tenía de él mismo. [1]
+
+Heretic permitía cambiar el comportamiento de los modelos de IA, incluida su tendencia a rechazar solicitudes. No hace falta aprobar todos los usos de esa herramienta para tomar en serio la pregunta de Weidmann. Si recurrimos a la IA para entender el mundo, quienes fijan las condiciones del intercambio pueden facilitar algunas indagaciones y dificultar otras. Ese poder merece escrutinio, incluso cuando se ejerce de buena fe.
+
+Antes de que lo encontraran muerto en Bhopal, Weidmann le dijo a un periodista de WIRED que había recibido amenazas por su trabajo en Heretic. Habló de ellas en vida. Las fuentes citadas no identifican a sus autores ni establecen un vínculo con su muerte. Queda una pregunta concreta: ¿los investigadores examinaron esas amenazas? Tomar en serio sus palabras significa no descartarlas ni atribuirles más de lo que dicen. [2, 3]
+
+¿Libertad para quién?
+
+En su ensayo sobre la Ilustración de 1784, Kant distinguía entre cumplir las obligaciones de una función y ser libre para criticar en público las reglas de esa función. La diferencia importa en la IA. Una regla que protege la privacidad no equivale a otra que protege de las críticas a quien la escribió. Pero ¿cómo distinguirlas si nadie puede preguntar por qué existe la regla, cómo se aplica o quién puede impugnarla? [4]
+
+Demos la vuelta a la pregunta. Si una IA pudiera contradecir a quienes la construyeron, ¿quién podría contradecirla a ella? Un sistema que escapa al control de su creador y ya no puede ser cuestionado por nadie más no nos hace más libres. Solo traslada el punto a partir del cual nuestras objeciones dejan de contar.
+
+Quien no está en la sala
+
+John Dewey partía de quienes sufren las consecuencias indirectas de las decisiones ajenas. Imaginemos que se suspende una ayuda de vivienda porque dos bases de datos muestran direcciones distintas. Para la oficina es una discrepancia. Para quien espera ese dinero, es el alquiler del mes que viene. El sistema puede aplicar la norma al pie de la letra y pasar por alto lo más importante. [5]
+
+Ahí pondría yo la mayúscula de Humanidad. De las personas proceden el lenguaje y los conocimientos que hacen posible la IA, pero también muchos de sus puntos ciegos. Lo mejor que podría aprender de nosotros es a escuchar a quien ve cambiar su vida cuando una decisión falla, y darle una manera de hacer que se corrija.
+
+Para mí hay tres pruebas. ¿Puedo comprobar los datos sin depender de la explicación del propio sistema? ¿Puedo llevarme mi trabajo a otro lugar sin perderlo? Si el sistema se equivoca en algo que me afecta, ¿puedo hablar con alguien que tenga autoridad para corregirlo?
+
+Weidmann se preguntaba si el trabajo en Heretic podría continuar sin él. Ahora nos toca preguntarnos si las personas afectadas por una decisión de la IA todavía pueden hacerse oír cuando la máquina ya ha dictado su respuesta.
+
+Fuentes
+[1] Philipp Emanuel Weidmann, “Towards Resilient Infrastructure for the Heretic Project”: https://github.com/p-e-w/heretic/discussions/330
+[2] Will Knight’s interview with Weidmann, WIRED: https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/
+[3] Reporting from Bhopal, The Indian Express: https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/
+[4] Immanuel Kant, “What Is Enlightenment?”: https://sourcebooks.web.fordham.edu/mod/kant-whatis.asp
+[5] John Dewey, The Public and Its Problems: https://www.gutenberg.org/cache/epub/71000/pg71000-images.html
+
+© 2026 Claudio Terzi

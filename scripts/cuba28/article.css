@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+:root{--ink:#122c39;--rust:#9b3925;--rule:#c2c9c6;--p:#fbfaf5}
+body{margin:0;color:var(--ink);background:var(--p);font:18px/1.5 system-ui,sans-serif}
+.frame{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #ce602c;outline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:20px 0 14px;border-bottom:3px double var(--ink)}
+header>a{font:bold clamp(23px,3.2vw,39px) Georgia,serif;text-decoration:none;letter-spacing:-.05em}
+nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:.82rem;font-weight:bold}
+nav a{text-decoration:none;padding:7px 3px}nav [aria-current]{color:var(--rust);border-bottom:2px solid}
+.kicker,.time,.by,figcaption,footer,.links,.meta,.credits{font:500 .88rem/1.5 system-ui,sans-serif;letter-spacing:.01em}
+.kicker{display:flex;gap:1em;justify-content:space-between;flex-wrap:wrap;color:var(--rust);margin:24px 0 14px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
+.time{letter-spacing:0;text-transform:none;color:#455e69;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(1.5em,3vw,3.3em);align-items:center;border-bottom:1px solid var(--rule);padding:12px 0 30px}
+h1,h2,blockquote,.deck{font-family:Georgia,"Times New Roman",serif;text-wrap:balance}
+h1{font-size:clamp(2.6rem,4.2vw,3.85rem);line-height:1.02;letter-spacing:-.042em;margin:0}
+.deck{font-size:clamp(1.25rem,1.8vw,1.55rem);line-height:1.32;margin:.78em 0;color:#344c52}
+.by{font-weight:650;margin:.75em 0}
+figure{margin:0}img{width:100%;display:block;height:auto}figcaption{margin-top:10px;font-size:.8rem;color:#475f62}
+.listen{background:#163644;color:white;padding:14px 17px 11px;margin-top:19px}
+.listen>div{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.listen strong{font-size:1.05rem;letter-spacing:-.01em}audio{margin:8px 0;width:100%;height:43px;display:block}
+.listen a{color:white}.meta{font-size:.78rem;color:#f5ead5}
+article{max-width:720px;margin:2.3rem auto;font:clamp(1.22rem,2.05vw,1.39rem)/1.56 Georgia,'Times New Roman',serif}
+p{margin:1em 0;text-wrap:pretty}
+.lead{font-size:1.14em}.lead:first-letter{font-size:3.4em;float:left;color:var(--rust);line-height:.88;margin-right:.08em}
+h2{font-size:clamp(1.85rem,3.6vw,2.55rem);line-height:1.08;letter-spacing:-.03em;margin:1.35em 0 .55em}
+sup{font:600 .64em system-ui;line-height:0;margin-left:3px}sup a{color:var(--rust);text-decoration:none}
+blockquote{border-block:1px solid var(--rule);margin:1.2em 0;padding:1em 0;color:#8c3727;font-size:1.3em;line-height:1.3;font-style:italic}
+.links{display:flex;gap:14px 28px;flex-wrap:wrap;margin:20px 0;font-weight:bold}
+table{border-collapse:collapse;width:100%;font:500 1rem/1.4 system-ui,sans-serif;border-block:2px solid}
+th,td{text-align:left;padding:14px 10px 14px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:730;color:var(--rust);width:29%}td:last-child{color:#234550;width:71%}
+.docs{font:1rem/1.5 system-ui,sans-serif}.docs h2{font-size:1.6rem}
+ol{padding-left:1.9em;columns:2;column-gap:3em}li{break-inside:avoid;padding:.35em 0}li:target{background:#ffe2ad}
+.credits{border-top:1px solid var(--rule);padding-top:16px;color:#425965}
+footer{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;padding:1.5em 0 3em;border-top:2px solid}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:1.3rem}.frame{max-width:700px}.kicker{gap:5px;margin-top:15px}.grid h1{font-size:clamp(2.2rem,7.3vw,3.6rem)}.time{font-size:.78rem}article{margin-top:1.5rem}}
+@media(max-width:550px){nav{gap:10px}header{padding:12px 0 8px}.kicker{font-size:.77rem}.grid{padding:7px 0 17px}ol{columns:1}table{font-size:.83rem}th,td{padding:12px 5px 12px 0;hyphens:auto}.meta{font-size:.76rem}.listen{padding:11px}.deck{font-size:1.23rem}}
+@media print{.listen,nav,footer{display:none}.grid{display:block}figure{max-width:420px;margin:1em auto}h2{break-after:avoid}figure,table,blockquote{break-inside:avoid}article{font-size:12pt}body{background:white}}

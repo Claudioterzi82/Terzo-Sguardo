@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /editorial-media/
+Sitemap: https://terzosguardo.com/sitemap.xml

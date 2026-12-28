@@ -1,0 +1,34 @@
+The Right to Disagree with the Machine
+
+Claudio Terzi · Il Terzo Sguardo
+
+In May 2026, Philipp Emanuel Weidmann pointed to a weakness in Heretic, the open-source AI project he had created: he was the only maintainer with write access to the project’s repository. He was already looking for ways to make the project less dependent on a single platform and a single maintainer. The first dependency he wanted to reduce was himself. [1]
+
+Heretic was built to let people change how AI models behave, including how readily they refuse a request. You don’t have to endorse every use of that tool to see the force of Weidmann’s question. If we use AI to make sense of the world, whoever sets the terms of that interaction can make a line of inquiry easier to pursue or harder to sustain. That influence deserves scrutiny even when the people exercising it mean well.
+
+Before he was found dead in Bhopal, Weidmann told a WIRED reporter that he had received threats over his work on Heretic. We know he spoke of the threats while he was alive. The reporting does not identify who made them or establish a link to his death. There is a question worth asking without pretending we already know the answer: did investigators examine those threats? Taking a person’s words seriously means neither brushing them aside nor making them say more than they do. [2, 3]
+
+Freedom for whom?
+
+In his 1784 essay on enlightenment, Immanuel Kant distinguished between acting within the rules of a role and being free to criticise those rules in public. The distinction matters for AI. A rule that protects someone’s privacy is not the same as a rule that shields its maker from criticism. But users cannot tell the difference if no one can ask why a rule exists, how it is applied or who can challenge it. [4]
+
+Now run the argument the other way. Suppose an AI really could contradict the people who built it. Who could contradict the AI? A system that escapes its creator’s control and becomes impossible for anyone else to challenge has not made us freer. It has simply moved the point at which our objections stop counting.
+
+The person who isn’t in the room
+
+John Dewey began with the people who bear the indirect consequences of decisions. Imagine a housing benefit suspended because two databases disagree about an applicant’s address. To the office it is a discrepancy. To the applicant it is next month’s rent. A system may apply the rule exactly and still miss the most important thing about the decision. [5]
+
+That is where I would put the capital H in Humanity. The language and knowledge that make AI possible came from people. So did many of its blind spots. The best thing it could learn from us is not deference to whoever has the final say. It is the habit of listening to the person whose life changes when a decision goes wrong, and giving that person a way to change the decision.
+
+For me, there are three practical tests. Can I check the evidence without relying on the system’s own explanation? Can I take my work somewhere else without losing it? If the system is wrong about me, can I reach someone with the authority to correct the mistake?
+
+Weidmann’s question about Heretic was whether the work could survive without him. The next question is whether the people affected by an AI can still be heard when the system has already made up its mind.
+
+Sources
+[1] Philipp Emanuel Weidmann, “Towards Resilient Infrastructure for the Heretic Project”: https://github.com/p-e-w/heretic/discussions/330
+[2] Will Knight’s interview with Weidmann, WIRED: https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/
+[3] Reporting from Bhopal, The Indian Express: https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/
+[4] Immanuel Kant, “What Is Enlightenment?”: https://sourcebooks.web.fordham.edu/mod/kant-whatis.asp
+[5] John Dewey, The Public and Its Problems: https://www.gutenberg.org/cache/epub/71000/pg71000-images.html
+
+© 2026 Claudio Terzi

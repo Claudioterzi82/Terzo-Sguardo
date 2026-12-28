@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Terzo Sguardo · Podcasts (Français)</title>
+    <link>https://terzosguardo.com/fr/podcast/</link>
+    <description>Discussions éditoriales et articles complets avec images et sources.</description>
+    <language>fr-FR</language>
+    <atom:link href="https://terzosguardo.com/fr/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Claudio Terzi</itunes:author>
+    <itunes:summary>Discussions éditoriales et articles complets avec images et sources.</itunes:summary>
+    <itunes:image href="https://terzosguardo.com/assets/podcast-cover.png" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Cuba après la frappe américaine. Et si le dialogue reprenait autour de l’eau ?</title>
+      <link>https://terzosguardo.com/fr/notizie/cuba-28-dicembre-2026/</link>
+      <guid isPermaLink="false">terzosguardo:fr-cuba-20261228</guid>
+      <description>Donald Trump a confié au Wall Street Journal que Washington ne cherchait pas à frapper de nouveau dans l’immédiat. Les pays des Caraïbes ont offert leur médiation. Acheminer des pièces de rechange pour le réseau d’eau de La Havane pourrait être un premier objectif. Dialogue avec voix IA · Sound</description>
+      <pubDate>Mon, 28 Dec 2026 08:57:49 GMT</pubDate>
+      <itunes:author>Claudio Terzi</itunes:author>
+      <enclosure url="https://terzosguardo.com/ascolto/cuba28/fr.mp3" length="958660" type="audio/mpeg" />
+      <itunes:duration>72</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-11-17 — IL TERZO SGUARDO — Les conséquences avant les slogans · Discussion NotebookLM, et non lecture intégrale</title>
+      <link>https://terzosguardo.com/fr/leggi/news-2026-11-17/</link>
+      <guid isPermaLink="false">terzosguardo:fr-news-2026-11-17</guid>
+      <description>Cinq systèmes publics mis à l’épreuve : migration, espace aérien, diagnostic, organisation du travail et santé mentale dans les crises. Discussion NotebookLM, et non lecture intégrale</description>
+      <enclosure url="https://terzosguardo.com/media/news-2026-11-17/fr-e458ada9e2b1.m4a" length="11540822" type="audio/mp4" />
+      <itunes:duration>946</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

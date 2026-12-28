@@ -1,0 +1,21 @@
+details[data-figure-key] {
+  margin: .55rem 0 1rem;
+  padding: .45rem .8rem;
+  border-inline-start: 2px solid currentColor;
+  text-align: start;
+  font-size: .95rem;
+}
+details[data-figure-key] summary { cursor: pointer; }
+details[data-figure-key] dl {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(6rem, 1.5fr);
+  gap: .35rem 1rem;
+  margin: .8rem 0 .2rem;
+}
+details[data-figure-key] dt,
+details[data-figure-key] dd { margin: 0; overflow-wrap: anywhere; }
+details[data-figure-key] dt { font-weight: 600; }
+@media (max-width: 32rem) {
+  details[data-figure-key] dl { display: block; }
+  details[data-figure-key] dd { margin: 0 0 .6rem; }
+}

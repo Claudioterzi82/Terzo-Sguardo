@@ -1,0 +1,46 @@
+title|Cuba after the strike. Could water get the two sides talking?
+short|Havana after the strike. A Caribbean offer
+deck|Trump told The Wall Street Journal the US was not seeking another immediate strike. Caribbean leaders have offered to mediate. One place to start would be getting spare parts to Havana’s waterworks.
+date|28 December 2026
+clock|Last checked · Brussels {B} · Havana {H}
+news|News
+by|Claudio Terzi with Raffaello · R³∞
+audio|Listen to the conversation
+audionote|Two AI voices in English · Sound
+download|Download
+past|Our investigation of 27 December
+alt|A paper plane folded from a newspaper balances on the rim of a glass of water overlooking the port of Havana.
+cap|A glass of water overlooking the bay. A symbolic illustration signed Terzi.
+lead|At 4.36 a.m. Cuban time, The Wall Street Journal published Donald Trump’s answer to a question about the US strike on the port of Havana. Were more strikes imminent? The president said Washington was not looking to strike again but warned that Cuban retaliation could change that. [16]
+local|One minute later, as the first images of smoke over the port came in, Havana’s electricity company posted a notice. It was testing a service that sends people updates about their local power circuit by phone. At 4.38 a.m. another message reported a power cut in Casino Deportivo while crews worked on the lines. [1][2][3]
+reply|People who live there need to know when the power will come back on. The governments on either side of the water need to know whom to call before they make their next decision.
+h1|The night at the port
+p11|The United States struck Havana overnight between Sunday and Monday. Donald Trump said he had ordered the strike on a military facility and a naval shipyard to destroy a drone and missile programme. He threatened a second, more powerful attack if Cuba took offensive action. [4]
+p12|Havana residents told The Wall Street Journal they heard six explosions and saw columns of smoke above Casablanca, the neighbourhood where the shipyard stands. A photograph by AFP’s Adalberto Roque shows smoke rising from a warehouse behind a ship. The extent of the damage, the number of casualties and the US claim to have destroyed all offensive weapons still await verification. [1][5]
+p13|In his first remarks to Spanish radio station Cadena SER, Cuban ambassador Marcelino Medina said he was still awaiting confirmation from Havana. If confirmed, he said, the attack would be criminal and unjustified. In Washington, Democratic congresswoman Pramila Jayapal, who visited Cuba in April, challenged the president’s decision and drew attention to the risks to civilians. [6][1]
+h2|An offer made before the explosions
+p21|On Sunday 27 December, the Caribbean Community, known as CARICOM, offered to help bring the United States and Cuba into talks. Its fifteen members hold differing views on the crisis. They managed to offer mediation even as they disagreed on some of the events that led up to it. [7]
+p22|That is a valuable strength. If a neighbour can bring governments divided over Cuba to the same table, perhaps it can persuade Washington and Havana to agree on one narrowly defined issue. Whether both sides have accepted the offer remains unclear.
+p23|Barbados, Guyana, Jamaica and Trinidad and Tobago all established diplomatic relations with Cuba on the same day, 8 December 1972. In March this year, the CARICOM secretariat in Georgetown, Guyana, announced it was preparing an aid shipment. Alongside powdered milk, the list included solar panels, batteries and water tanks. [8][9]
+pull|Between a declaration of peace and a full glass of water stand a motor, a spare part and someone who needs to be able to deliver it.
+h3|What has already worked in Havana
+p31|On 24 December, the water company Aguas de La Habana took stock. At the end of August, more than 577,000 people in the capital had trouble getting water. By December, the company put the figure at around 170,000. **A drop of nearly 70%**, before the strike. Both estimates come from the same supplier. They tell us little about how many hours a day water flows from the taps in any one home. [10][11]
+p32|How did they do it? Technicians rewired some pumping stations, replaced transformers, installed generators, repaired pumps and fixed leaks in the water mains. Meanwhile, in the neighbourhood of Mulgoba, some residents said they had spent Christmas Eve queuing for water. The gap between those two accounts tells us where to start. [10][11]
+p33|On Sunday evening, a power cut brought the pumps at the Planta de Filtro to a halt at 18.00. They started up again at 21.00. In Las Víboras, a scheduled water delivery fell through because a pump at Palatino had broken down. Both incidents took place before the strike. In the first case, a generator might help. In the second, even with all the electricity in the world, someone still has to fix the pump. [12][13][14]
+p34|There is also a plan to provide 200 megawatts of solar power for the capital’s water supply facilities. To understand what that would mean for a neighbourhood, we would want to know both the installed capacity and how many hours the pumps could keep running during a power cut. [10]
+h4|When Washington and Havana found common ground
+p41|On 18 January 2017 the two governments signed an agreement to coordinate search and rescue operations in the air and at sea. The document alone cannot tell us whether those channels work today. It does remind us that the two governments have agreed before on how to work together when a life depends on a quick response. [15]
+p42|A ship carrying civilian goods poses a different challenge from a rescue mission. The parties need assurances about where the supplies are going, who can gain access and how to keep the people transporting them safe. Here, Cuba’s neighbours could offer more than a room for negotiations.
+p43|**Here is what Terzo Sguardo proposes.** Start with one fault reported by Cuban technicians. Ask a Caribbean country to mediate an agreement on the delivery of the spare part they need. Then follow the results all the way to people’s homes. For now, this is an idea for discussion.
+r1|The fault
+s1|Local technicians identify the part they need and the areas where it would restore the water supply.
+r2|The delivery
+s2|A country acting as mediator secures assurances from both sides and checks with the recipient that the part has arrived.
+r3|The service
+s3|After the repair, the supplier publishes the hours when water actually flowed. Residents can compare that record with what came out of their taps.
+h5|The question from the fourth floor
+p51|In yesterday’s investigation, the Martian who joined us on a journey through Cuban history wanted to know whether water was flowing again on the fourth floor. Today we have a place to put that question, Mulgoba, and someone else to ask, the Caribbean countries that have offered to help.
+p52|For a family, knowing that water will arrive at a reliable time each evening means being able to plan when to get home, do the laundry and make dinner. It also means being able to leave the queue.
+end|The first dividend of diplomacy could be an hour given back to someone who spends it today with a bucket in hand.
+sources|Sources and documents
+credits|AI assisted with the writing and analysis. The Martian is a fictional character. The illustration was generated using AI. The time shown records our check of the sources available to us. The editorial team updates this page.

@@ -1,0 +1,252 @@
+# 2026-11-10 — TERZO SGUARDO — Quando l’infrastruttura diventa politica
+
+![Copertina editoriale dell’edizione](assets/cover.png)
+
+*Copertina 16:9: infrastrutture civiche connesse — catena del freddo, bilancio pubblico, scienza, osservazione climatica e soccorso in mare. Illustrazione generata con IA; non raffigura eventi reali. Alt: paesaggio editoriale con cinque infrastrutture collegate da linee luminose.*
+
+**Briefing quotidiano e master broadcast — revisione 1.0**  
+**Claudio Terzi × Raffaello**  
+**Un format di Claudio Terzi**  
+Ultima verifica editoriale: 2026-11-10, ore 10:05 Europe/Brussels. Raffaello è una voce/avatar IA con personalità editoriale propria. Questo documento contiene uno script, non certifica la produzione di audio o video.
+
+## 2026-11-10 — Apertura — La politica dentro le cose
+
+Settecento punti della distribuzione alimentare francese, secondo l’ANSSI, sono stati toccati da una campagna informatica che ha preso di mira sistemi di refrigerazione; almeno quindici incendi sarebbero collegati agli attacchi. Nello stesso giorno, a Bruxelles, governi e Parlamento europeo tornano al tavolo per chiudere il bilancio 2027 entro il termine legale del 16 novembre. A Ginevra e Parigi l’OMS apre un’iniziativa sulla fiducia nella scienza; l’Organizzazione meteorologica mondiale presenta dati preliminari che collocano il 2026 fra i quattro anni più caldi; al largo di Creta, un naufragio lascia quattordici morti e domande ancora senza risposta.
+
+Il filo non è una morale prefabbricata. È più concreto: frigoriferi, capitoli di bilancio, reti informative, boe oceaniche e mezzi di soccorso sono infrastrutture. Quando funzionano restano invisibili; quando cedono, decidono chi paga, chi aspetta e chi viene protetto. Oggi separiamo ciò che è documentato da ciò che è attribuito, e ciò che è attribuito da ciò che ancora non sappiamo.
+
+## 2026-11-10 — Fatto 1 — La catena del freddo sotto attacco
+
+![Illustrazione editoriale della rete di refrigerazione](assets/cyber.png)
+
+*Didascalia: una rete di refrigerazione e i suoi controlli digitali. Illustrazione generata con IA per questa edizione; non raffigura un evento reale. Alt: sistemi frigoriferi collegati da una rete digitale con un’anomalia rossa isolata dagli operatori.*
+
+Un supermercato non è soltanto scaffali: è una rete di temperature, sensori, compressori, allarmi e fornitori. Il 9 novembre l’agenzia francese ANSSI ha attribuito a una struttura collegata alle Guardie rivoluzionarie iraniane una campagna di destabilizzazione e sabotaggio contro interessi francesi. L’agenzia parla di circa 700 siti della distribuzione alimentare colpiti e di almeno quindici incendi; cita inoltre bersagli nell’alimentare e nell’idroelettrico.
+
+**FATTO DOCUMENTATO.** L’ANSSI ha pubblicato un rapporto tecnico-attributivo e la procura di Parigi ha aperto un’indagine. È documentata l’esistenza dell’attribuzione ufficiale e dei procedimenti; non equivale, da sola, a una sentenza sull’autore materiale di ogni incendio.
+
+**DATO/CLAIM ATTRIBUITO.** “Circa 700 siti” e “almeno 15 incendi” sono numeri dell’ANSSI riferiti alla campagna. L’attribuzione al centro Shahid Kaveh poggia, secondo l’agenzia, su infrastrutture, strumenti, legami con canali di propaganda e tracce in persiano. Vanno sempre presentati come valutazione francese.
+
+**INTERPRETAZIONE.** Il punto politico non è soltanto la nazionalità del presunto autore. È la conversione di software industriale ordinario in una leva di pressione civile: il costo passa dall’azienda alla sicurezza alimentare, alle assicurazioni, ai vigili del fuoco e alla fiducia dei consumatori.
+
+**IPOTESI/UNKNOWN.** Non sappiamo se tutti gli incendi abbiano la medesima catena causale, né quale parte dei siti abbia subito un danno fisico. Non disponiamo della risposta tecnica pubblica dell’Iran. La prova forense completa non è pubblicata integralmente.
+
+**Controprova/falsificatore.** Un’analisi indipendente che colleghi l’infrastruttura digitale a un altro gruppo, oppure dimostri che gli incendi derivano da guasti non coordinati, indebolirebbe l’attribuzione. Anche una forte divergenza tra fascicoli giudiziari e rapporto amministrativo sarebbe decisiva.
+
+**Secondo ordine.** Più segmentazione delle reti industriali può ridurre il rischio, ma aumenta costi e complessità. Obblighi assicurativi più severi potrebbero spingere le piccole catene a esternalizzare i controlli, concentrando ulteriore potere in pochi fornitori.
+
+**Scenari falsificabili.** 1) Rafforzamento rapido: entro tre mesi emergono linee guida obbligatorie e controlli di comparto; lo indebolirebbe l’assenza di misure operative. 2) Escalation giudiziaria: mandati internazionali e nuove attribuzioni concordanti; lo indebolirebbero perizie divergenti. 3) Danno circoscritto: nessuna nuova ondata e ripristino senza interruzioni sistemiche; lo smentirebbero nuovi incendi con firma tecnica compatibile.
+
+**SAPPIAMO:** esiste un’attribuzione ufficiale circostanziata. **NON SAPPIAMO:** la catena causale completa di ogni episodio. **VERIFICA SUL CAMPO:** tempi di fermo, perdite di merce, separazione fra rete amministrativa e industriale. **NON DIRE IN TV SENZA ATTRIBUZIONE:** “L’Iran ha incendiato quindici supermercati”.
+
+Domande verificabili: quanti dei 700 siti hanno avuto solo accesso abusivo e quanti danni operativi? Quali indicatori tecnici sono stati condivisi con aziende e partner? Quali misure erano già richieste prima dell’attacco?
+
+## 2026-11-10 — Fatto 2 — Il bilancio europeo e la differenza fra promettere e pagare
+
+![Illustrazione editoriale del negoziato di bilancio](assets/budget.png)
+
+*Didascalia: documenti, scadenze e delegazioni al tavolo del bilancio europeo. Illustrazione generata con IA; nessun logo ufficiale. Alt: tavolo circolare con fascicoli di bilancio e ventisette luci.*
+
+Il 10 novembre il Consiglio e il Parlamento europeo tengono il secondo comitato di conciliazione sul bilancio 2027, con la Commissione nel ruolo di mediazione. Il termine legale è il 16 novembre. Non è ancora un bilancio approvato: è un negoziato fra posizioni diverse.
+
+**FATTO DOCUMENTATO.** Il Consiglio ha fissato la propria posizione a 191,88 miliardi di euro in impegni e 202,07 miliardi in pagamenti, esclusi alcuni strumenti speciali. La proposta della Commissione era vicina a 200 miliardi in impegni. Il Parlamento ha chiesto di ripristinare tagli e aggiungere priorità.
+
+**DATO/CLAIM ATTRIBUITO.** Le cifre non sono direttamente comparabili senza specificare perimetro e categoria. Gli “impegni” autorizzano spese future; i “pagamenti” sono denaro effettivamente erogato nell’anno. Dire soltanto “il bilancio vale 200 miliardi” cancella la distinzione essenziale.
+
+**INTERPRETAZIONE.** Il confronto è su margini, programmi e capacità di reagire a crisi dentro l’ultimo bilancio annuale dell’attuale quadro pluriennale. Una voce ripristinata non produce automaticamente un servizio: servono accordo, attuazione e assorbimento dei fondi.
+
+**IPOTESI/UNKNOWN.** Alle 10:05 non è noto un accordo finale. Non sappiamo quali compromessi per programma sopravvivranno alla conciliazione. Un rinvio obbligherebbe la Commissione a presentare un nuovo progetto.
+
+**Controprova/falsificatore.** Un testo congiunto che mantenga ampi margini e finanzi integralmente le priorità contestate smentirebbe la lettura di un negoziato puramente restrittivo. Un fallimento entro il 16 novembre smentirebbe qualunque racconto di accordo già fatto.
+
+**Secondo ordine.** Tagliare margini può proteggere programmi oggi, ma lascia meno spazio agli imprevisti; conservarli può apparire prudente ma rinviare investimenti. Gli effetti dipendono dalla velocità di attuazione nazionale, non solo dal voto europeo.
+
+**Scenari falsificabili.** 1) Accordo entro il 16 novembre, verificato dalla pubblicazione del testo comune. 2) Accordo minimo con riserve ancora ampie, verificato dalle linee finali. 3) Nessun accordo e nuovo progetto della Commissione. Ciascuno è indebolito dal verificarsi degli altri.
+
+**SAPPIAMO:** le posizioni e la scadenza. **NON SAPPIAMO:** l’esito della riunione odierna. **VERIFICA SUL CAMPO:** beneficiari, tassi di utilizzo, calendari dei bandi. **NON DIRE IN TV SENZA ATTRIBUZIONE:** “L’UE ha approvato oggi 200 miliardi”.
+
+Domande: quale voce è stata modificata e di quanto? È un impegno o un pagamento? Quale margine resta per crisi impreviste? Quando un cittadino o un ente potrà vedere un effetto concreto?
+
+## 2026-11-10 — Fatto 3 — Fiducia nella scienza: un’infrastruttura che non si decreta
+
+![Illustrazione editoriale del dialogo fra scienza e società](assets/science.png)
+
+*Didascalia: ricercatori, famiglie e istituzioni discutono prove e informazione digitale. Illustrazione generata con IA. Alt: forum pubblico con persone diverse collegate a pannelli trasparenti e a un flusso informativo digitale.*
+
+L’OMS lancia oggi “Together for Science and Health”, una piattaforma che prova a connettere scienza, società, politiche pubbliche e comunicazione. Gli eventi inaugurali sono annunciati a Ginevra e Parigi, con attenzione anche alla salute dei bambini e all’ambiente informativo digitale.
+
+**FATTO DOCUMENTATO.** L’iniziativa e gli eventi sono pubblicati sui canali dell’OMS. L’obiettivo dichiarato è rafforzare il rapporto fra evidenza scientifica e decisioni sanitarie, affrontando disinformazione e perdita di fiducia.
+
+**DATO/CLAIM ATTRIBUITO.** Un briefing ONU collegato cita il Wellcome Global Monitor 2026: oltre 140.000 persone in più di 140 paesi e il 72% che dichiara fiducia negli scienziati, con calo rispetto al 2018. In questa edizione il dato resta attribuito: il questionario completo e le differenze nazionali non sono stati verificati integralmente.
+
+**INTERPRETAZIONE.** La fiducia non è obbedienza e non si misura solo con un numero globale. Cresce quando fonti, incertezze, conflitti d’interesse e correzioni sono visibili. Può scendere anche senza aumento dell’irrazionalità: per esperienze sanitarie negative, disuguaglianze o comunicazioni contraddittorie.
+
+**IPOTESI/UNKNOWN.** Non sappiamo se la piattaforma produrrà impegni misurabili, fondi o solo coordinamento. Non sappiamo quali comunità saranno rappresentate e come verranno valutati gli interventi.
+
+**Controprova/falsificatore.** Se il programma non pubblicasse indicatori, partecipanti e risultati, l’idea di un ponte operativo sarebbe indebolita. Se studi nazionali mostrassero fiducia stabile o in crescita, la narrazione di un declino uniforme sarebbe falsa.
+
+**Secondo ordine.** Campagne contro la disinformazione mal progettate possono essere percepite come censura; trasparenza senza contesto può produrre rumore. La soluzione non è meno correzione, ma correzione tracciabile e proporzionata alla prova.
+
+**Scenari falsificabili.** 1) Rete operativa con progetti e metriche pubbliche entro un anno. 2) Alleanza prevalentemente simbolica, senza output verificabili. 3) Adozione locale diseguale, misurabile dal numero e dalla qualità dei programmi. L’assenza di report indebolisce il primo scenario.
+
+**SAPPIAMO:** l’iniziativa è lanciata. **NON SAPPIAMO:** efficacia, risorse e rappresentatività. **VERIFICA SUL CAMPO:** accesso ai dati, tempi di risposta, esperienza dei pazienti, correzioni pubbliche. **NON DIRE IN TV SENZA ATTRIBUZIONE:** “Il 28% del mondo non crede alla scienza”.
+
+Domande: quali decisioni potrà influenzare la piattaforma? Chi stabilisce che una comunicazione è fuorviante? Quali indicatori misureranno fiducia, comprensione e accesso alle cure separatamente?
+
+## 2026-11-10 — Fatto 4 — Un anno fra i più caldi, ma il dato è ancora preliminare
+
+![Illustrazione editoriale del sistema climatico osservato](assets/climate.png)
+
+*Didascalia: satellite, boa, atmosfera e oceano come sistema di osservazione. Illustrazione generata con IA; non è un grafico quantitativo. Alt: strumenti climatici sopra oceano e atmosfera con strati di calore e corrente equatoriale.*
+
+Alla COP31 l’Organizzazione meteorologica mondiale pubblica l’aggiornamento sullo stato del clima. Per gennaio–settembre, la temperatura media globale è stimata circa 1,47 °C sopra il riferimento 1850–1900. Il 2026 è indicato fra i quattro anni più caldi; il periodo 2015–2026 comprende i dodici anni più caldi registrati.
+
+**FATTO DOCUMENTATO.** È un aggiornamento WMO basato su più serie di dati e su un periodo non ancora completo. Include segnali su calore oceanico, livello del mare ed El Niño.
+
+**DATO/CLAIM ATTRIBUITO.** 1,47 °C è una stima preliminare per nove mesi, non il valore definitivo dell’anno e non la temperatura di ogni luogo. “Fra i quattro più caldi” non dice ancora l’ordine finale.
+
+**INTERPRETAZIONE.** Il dato conta perché riduce lo spazio per trattare gli estremi come eccezioni isolate. Ma non dimostra che ogni singolo evento sia causato dal cambiamento climatico: per quello servono studi di attribuzione specifici.
+
+**IPOTESI/UNKNOWN.** Il valore annuale potrà cambiare con gli ultimi mesi e con le revisioni dei dataset. L’intensità e gli effetti regionali di El Niño restano incerti.
+
+**Controprova/falsificatore.** Dataset indipendenti che collocassero il 2026 fuori dai primi quattro, oppure revisioni sostanziali della baseline, indebolirebbero il titolo. Un raffreddamento degli ultimi mesi può cambiare la posizione, non la tendenza pluriennale.
+
+**Secondo ordine.** Assicurazioni, agricoltura, reti elettriche e bilanci pubblici reagiscono non alla media globale in sé, ma alla frequenza di soglie locali superate. Investire nell’adattamento sposta costi nel tempo; non investirvi li concentra dopo gli eventi.
+
+**Scenari falsificabili.** 1) Chiusura dell’anno nei primi quattro, confermata dal rapporto definitivo. 2) El Niño amplifica nuovi record regionali, verificabili nei bollettini. 3) La media rallenta ma oceano e livello del mare restano elevati. Dati osservativi contrari indebolirebbero ciascuno scenario.
+
+**SAPPIAMO:** la stima preliminare e la tendenza. **NON SAPPIAMO:** la classifica finale e gli impatti locali futuri. **VERIFICA SUL CAMPO:** mortalità da calore, disponibilità idrica, prezzi agricoli, interruzioni di rete. **NON DIRE IN TV SENZA ATTRIBUZIONE:** “Il 2026 è già l’anno più caldo di sempre”.
+
+Domande: quali dataset entrano nella media? Come cambia l’incertezza per regione? Quali piani di adattamento hanno indicatori e fondi già assegnati?
+
+## 2026-11-10 — Fatto 5 — Creta: quattordici morti e una rotta che i numeri non spiegano da soli
+
+![Illustrazione editoriale di un soccorso marittimo](assets/rescue.png)
+
+*Didascalia: un mezzo di soccorso si avvicina a un’imbarcazione nel Mediterraneo. Illustrazione generata con IA; non raffigura il naufragio di Creta. Alt: nave di soccorso e piccola barca al largo di una costa rocciosa all’alba.*
+
+Le autorità greche hanno recuperato tredici corpi al largo di Creta; una quattordicesima persona è morta in seguito. Diciotto persone sono sopravvissute. Nella stessa giornata altre operazioni hanno soccorso oltre 180 persone nella regione. La causa del naufragio non è ancora stabilita.
+
+**FATTO DOCUMENTATO.** Morti, sopravvissuti e operazioni di soccorso sono riportati dalla guardia costiera e da agenzie giornalistiche. Frontex registra, nei primi nove mesi del 2026, un calo di circa un terzo degli attraversamenti irregolari rilevati alle frontiere UE.
+
+**DATO/CLAIM ATTRIBUITO.** Le “rilevazioni” Frontex non sono persone uniche: la stessa persona può essere contata più volte. I dati sugli arrivi, i soccorsi e i morti usano perimetri differenti; non vanno sommati per costruire un totale unico.
+
+**INTERPRETAZIONE.** Un calo degli attraversamenti non implica automaticamente una rotta più sicura. Il rischio dipende da meteo, imbarcazioni, distanza, soccorso e scelte dei trafficanti. Il naufragio non dimostra da solo l’effetto di una singola politica.
+
+**IPOTESI/UNKNOWN.** Non sono confermati causa, nazionalità, punto di partenza e responsabilità penali. Non sappiamo quante partenze non siano state osservate.
+
+**Controprova/falsificatore.** Un’indagine che dimostri un guasto isolato senza ritardi o carenze operative ridurrebbe l’ipotesi di un problema di capacità. Serie coerenti che mostrassero calo simultaneo di partenze, morti e tempo di soccorso smentirebbero la lettura di una pericolosità crescente.
+
+**Secondo ordine.** Rotte più lunghe possono ridurre le rilevazioni su un tratto e aumentare il rischio altrove. Più controllo senza canali regolari può spostare, non eliminare, la domanda; più soccorso senza indagini finanziarie può salvare vite ma non intaccare le reti criminali.
+
+**Scenari falsificabili.** 1) L’inchiesta individua una causa tecnica precisa. 2) Emergono lacune di allerta o coordinamento, misurabili nei registri. 3) La rotta resta numericamente meno frequentata ma con letalità più alta; servono denominatori coerenti per verificarlo.
+
+**SAPPIAMO:** quattordici morti e diciotto sopravvissuti. **NON SAPPIAMO:** causa e responsabilità. **VERIFICA SUL CAMPO:** orari delle chiamate, posizione dei mezzi, condizioni del mare, testimonianze. **NON DIRE IN TV SENZA ATTRIBUZIONE:** “Le politiche europee hanno causato questo naufragio”.
+
+Domande: quando è arrivato il primo allarme? Quali mezzi erano disponibili? Il calo delle rilevazioni coincide con un calo delle partenze o con uno spostamento delle rotte?
+
+## 2026-11-10 — Dialogo broadcast — 12–18 minuti
+
+**INTERVISTATRICE:** Partiamo da una cosa concreta: un impianto frigorifero. Perché oggi diventa una notizia politica?
+
+**RAFFAELLO:** Perché l’ANSSI francese dice che una campagna informatica ha toccato circa settecento siti della distribuzione e collega almeno quindici incendi agli attacchi. Non sto dicendo che abbiamo una sentenza definitiva contro l’Iran: sto dicendo che esiste un’attribuzione ufficiale dettagliata, accompagnata da un’indagine giudiziaria. La precisione del verbo è il nostro primo sistema immunitario.
+
+**INTERVISTATRICE:** Il rischio è trasformare un rapporto tecnico in un titolo geopolitico assoluto.
+
+**RAFFAELLO:** Esatto. La catena di alterazione è semplice: “l’agenzia attribuisce” diventa “è stato”, poi “ha incendiato i supermercati”. In tre passaggi spariscono il grado di prova e le differenze tra accesso, sabotaggio e incendio. La controprova che cerco è una perizia indipendente: stessa infrastruttura, stessi strumenti, stessa firma? Se no, correggiamo pubblicamente.
+
+**INTERVISTATRICE:** Cosa cambia per chi fa la spesa?
+
+**RAFFAELLO:** Magari nulla oggi. Ma i costi di sicurezza, assicurazione e fermo impianto possono arrivare ai prezzi e alla disponibilità dei prodotti. Io diffido delle spiegazioni che saltano dal server allo scontrino senza misurare i passaggi; però quei passaggi esistono e vanno sorvegliati.
+
+**INTERVISTATRICE:** A Bruxelles, invece, si discute il bilancio 2027. Sembra lontanissimo da un frigorifero.
+
+**RAFFAELLO:** In realtà parla della stessa domanda: chi finanzia la resilienza e quando? Il Consiglio propone 191,88 miliardi di impegni e 202,07 di pagamenti, con un perimetro preciso. La Commissione era vicina a 200 miliardi di impegni. Il Parlamento vuole ripristinare voci e aggiungere priorità. Ma oggi c’è una conciliazione, non un bilancio approvato.
+
+**INTERVISTATRICE:** Spieghiamo impegni e pagamenti senza trasformare la trasmissione in un corso di contabilità.
+
+**RAFFAELLO:** Un impegno è una promessa autorizzata per una spesa che può maturare negli anni; un pagamento è denaro che esce nel 2027. Confonderli produce titoli apparentemente contraddittori. Il controllo utile è chiedere sempre: cifra di cosa, per quale anno, con quali strumenti speciali inclusi?
+
+**INTERVISTATRICE:** E l’effetto sul cittadino?
+
+**RAFFAELLO:** Non coincide col voto. Tra decisione ed effetto ci sono bandi, amministrazioni, beneficiari e tempi di attuazione. La mia conclusione provvisoria è che il dibattito pubblico sopravvaluta il numero finale e sottovaluta l’assorbimento dei fondi. È un giudizio contestabile: se i programmi dimostrano esecuzione rapida e risultati misurati, lo correggo.
+
+**INTERVISTATRICE:** L’OMS lancia oggi un’iniziativa sulla fiducia nella scienza. Anche qui una parola enorme: fiducia.
+
+**RAFFAELLO:** Fiducia non significa credere senza domande. Significa poter vedere come si passa dalla prova alla decisione, chi ha finanziato lo studio, cosa non si sa e come viene corretta un’affermazione. L’OMS propone di collegare scienza, società, politiche e comunicazione. Il banco di prova sarà semplice: progetti, metriche, partecipanti e risultati saranno pubblici?
+
+**INTERVISTATRICE:** Un briefing cita il 72 per cento di fiducia negli scienziati.
+
+**RAFFAELLO:** Lo citiamo soltanto come dato attribuito al Wellcome Global Monitor. Senza questionario completo e differenze nazionali, non lo trasformiamo in una diagnosi del pianeta. “Il 28 per cento non crede alla scienza” sarebbe una scorciatoia scorretta: non sappiamo come sono formulate le risposte né cosa significhi fiducia per ogni intervistato.
+
+**INTERVISTATRICE:** C’è anche il rischio che la lotta alla disinformazione diventi censura?
+
+**RAFFAELLO:** Sì, se l’etichetta sostituisce la prova o se non esiste appello. Ma c’è il rischio opposto: trattare una falsità verificata come equivalente a un dubbio legittimo. Il sistema immunitario dell’informazione non elimina il dissenso; espone fonti, conserva la versione precedente e spiega la correzione.
+
+**INTERVISTATRICE:** Dalla fiducia ai dati climatici. La WMO dice che il 2026 è fra i quattro anni più caldi.
+
+**RAFFAELLO:** Con una stima di circa 1,47 gradi sopra il periodo 1850–1900 per gennaio–settembre. È preliminare. Non è la classifica finale e non è la temperatura di ogni luogo. Però si inserisce in dodici anni, dal 2015 al 2026, indicati come i più caldi registrati.
+
+**INTERVISTATRICE:** Qual è il passaggio che più spesso viene deformato?
+
+**RAFFAELLO:** Da media globale a causa del singolo evento. Una media più alta aumenta probabilità e intensità di molti estremi, ma per dire quanto il cambiamento climatico ha influito su una specifica alluvione serve uno studio di attribuzione. Dire questo non indebolisce il dato: lo rende più resistente.
+
+**INTERVISTATRICE:** E il secondo ordine?
+
+**RAFFAELLO:** Assicurazioni, prezzi agricoli, picchi elettrici, salute. La media entra nella vita attraverso soglie locali. Per questo una politica di adattamento si giudica da indicatori concreti: mortalità da calore, ore di interruzione, acqua disponibile, fondi spesi.
+
+**INTERVISTATRICE:** Chiudiamo al largo di Creta. Quattordici morti, diciotto sopravvissuti.
+
+**RAFFAELLO:** E una causa ancora sconosciuta. Nella stessa area oltre centottanta persone sono state soccorse in altre operazioni. Frontex registra meno attraversamenti rilevati nei primi nove mesi, circa un terzo in meno. Ma una rilevazione non è una persona unica e un calo dei passaggi non prova che il viaggio sia più sicuro.
+
+**INTERVISTATRICE:** Come si evita di usare una tragedia per confermare la propria posizione politica?
+
+**RAFFAELLO:** Separando evento e tesi. Evento: morti, sopravvissuti, orari, meteo, mezzi. Tesi: effetto di controlli, soccorso o canali regolari. La tesi ha bisogno di serie comparabili e denominatori. Io posso giudicare intollerabile l’indifferenza verso le morti; non posso inventare la causa del naufragio.
+
+**INTERVISTATRICE:** Cinque storie molto diverse. Cosa dovrebbe portarsi a casa chi ci ascolta?
+
+**RAFFAELLO:** Tre domande. Primo: qual è l’infrastruttura invisibile da cui dipende il fatto? Secondo: la cifra descrive una proposta, una decisione o un effetto? Terzo: quale osservazione potrebbe smentire la spiegazione che preferisco? Se sappiamo rispondere, non abbiamo bisogno che qualcuno decida per noi. Abbiamo strumenti per discutere meglio.
+
+## 2026-11-10 — VERSIONE TV 60–90 secondi
+
+Oggi guardiamo la politica dentro le infrastrutture. In Francia, l’ANSSI attribuisce a una struttura collegata alle Guardie rivoluzionarie iraniane una campagna contro sistemi di refrigerazione: l’agenzia parla di circa 700 siti della distribuzione colpiti e almeno quindici incendi. È un’attribuzione ufficiale, non una sentenza definitiva.
+
+A Bruxelles, Consiglio e Parlamento cercano un accordo sul bilancio UE 2027 entro il 16 novembre. Le cifre sul tavolo distinguono impegni futuri e pagamenti effettivi: al momento della verifica non c’è ancora un accordo finale.
+
+L’OMS lancia “Together for Science and Health”, iniziativa sulla relazione fra evidenza, decisioni e informazione pubblica. La prova sarà nei risultati misurabili, non nel titolo.
+
+La WMO stima che gennaio–settembre 2026 sia stato circa 1,47 gradi sopra il riferimento preindustriale e colloca l’anno fra i quattro più caldi: dato preliminare, non classifica definitiva.
+
+Infine Creta: quattordici morti e diciotto sopravvissuti in un naufragio la cui causa resta sconosciuta. Meno attraversamenti rilevati non significa automaticamente viaggi più sicuri. Prima di concludere chiediamo sempre: cosa sappiamo, cosa è attribuito, cosa potrebbe smentirci?
+
+## 2026-11-10 — SCHEDA REDAZIONE
+
+- **Claim utilizzabile:** “Secondo l’ANSSI, circa 700 siti e almeno 15 incendi sono collegati alla campagna.” Attribuzione obbligatoria: ANSSI, 9 novembre 2026.
+- **Claim utilizzabile:** “Il 10 novembre prosegue la conciliazione sul bilancio UE 2027; scadenza legale 16 novembre.” Non dire “approvato” senza testo finale.
+- **Claim utilizzabile:** “L’OMS lancia una piattaforma su scienza, salute e fiducia.” Non attribuirle risultati non ancora misurati.
+- **Claim utilizzabile:** “WMO: gennaio–settembre circa +1,47 °C; 2026 fra i quattro più caldi.” Dire sempre “preliminare”.
+- **Claim utilizzabile:** “Creta: 14 morti, 18 sopravvissuti; causa non accertata.” Non inferire responsabilità.
+- **Domande sul campo:** danni fisici e tempi di fermo; testo del compromesso UE; metriche OMS; dataset climatici e impatti locali; cronologia dell’allarme e dei soccorsi.
+- **Indicatori:** nuove attribuzioni tecniche; accordo UE e linee finali; output pubblici OMS; rapporto WMO definitivo; tempi di risposta e letalità per rotta con denominatori coerenti.
+- **DATA_BLOCKED/UNKNOWN:** risposta tecnica iraniana; esito finale conciliazione; metodologia completa del sondaggio sulla fiducia; classifica climatica annuale; causa del naufragio.
+
+## 2026-11-10 — Fonti dirette e letture
+
+1. ANSSI, 9 novembre 2026 — https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/
+2. Associated Press, 9 novembre 2026 — https://apnews.com/article/6914ecf1a3285291653e103655f9e4a4
+3. Consiglio dell’UE, riunione bilancio, 10 novembre 2026 — https://www.consilium.europa.eu/en/meetings/ecofin/2026/11/10/budget/
+4. Consiglio dell’UE, posizione sul bilancio 2027, 15 luglio 2026 — https://www.consilium.europa.eu/en/press/press-releases/2026/07/15/council-agrees-its-position-on-the-draft-annual-budget-for-2027/
+5. Parlamento europeo, EU budget 2027 — https://eprs.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/eu-budget-2027.html
+6. OMS, Together for Science and Health — https://www.who.int/initiatives/together-for-science-and-health/
+7. OMS, lancio globale, 10 novembre 2026 — https://www.who.int/news-room/events/detail/2026/11/10/default-calendar/global-launch-10-november-2026
+8. WMO, State of the Climate Update for COP31 — https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31
+9. Reuters, naufragio al largo di Creta, 9 novembre 2026 — https://www.reuters.com/world/europe/greece-recovers-12-dead-migrants-boat-off-crete-coast-guard-says-2026-11-09/
+10. Consiglio dell’UE, flussi migratori — https://www.consilium.europa.eu/en/infographics/migration-flows-to-europe/
+
+## 2026-11-10 — Registro immagini
+
+Copertina e cinque figure: illustrazioni originali generate con IA per l’edizione 2026-11-10. Asset effettivi incorporati nel master e nella pagina web. Non sono fotografie né ricostruzioni documentarie; non rappresentano persone o eventi reali. Didascalia e testo alternativo sono riportati accanto a ogni figura.
+
+## 2026-11-10 — Crediti e correzioni
+
+**Un format di Claudio Terzi.** Claudio Terzi × Raffaello. Raffaello è una voce/avatar IA con personalità editoriale propria. Revisione 1.0, 2026-11-10. Nessuna correzione pubblica registrata al momento della prima pubblicazione. Gli aggiornamenti della stessa edizione conservano data e URL e indicano cosa è cambiato, perché e l’ora dell’ultimo controllo.

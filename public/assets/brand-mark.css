@@ -1,0 +1,13 @@
+.brand-cube-eye{position:relative;display:inline-block;flex:none;width:64px;height:64px;isolation:isolate;vertical-align:middle}
+.brand-cube-eye img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.brand-cube-eye .eye-open{opacity:1}
+.brand-cube-eye .eye-closed{clip-path:ellipse(22% 14% at 49% 48%);opacity:0;animation:eye-closed-cycle 9s ease-in-out infinite}
+@keyframes eye-open-cycle{0%,43%,48%,100%{opacity:1}45%,46%{opacity:0}}
+@keyframes eye-closed-cycle{0%,43%,48%,100%{opacity:0}45%,46%{opacity:1}}
+.topbar .brand-cube-eye{width:44px;height:44px}
+@media(max-width:560px){.masthead .brand-cube-eye{width:42px;height:42px}.topbar .brand-cube-eye{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.brand-cube-eye .eye-open,.brand-cube-eye .eye-closed{animation:none}.brand-cube-eye .eye-open{opacity:1}.brand-cube-eye .eye-closed{opacity:0}}
+
+/* More prominent eye-cube masthead, without changing the readable name. */
+.masthead .brand-cube-eye{width:96px;height:96px}.topbar .brand-cube-eye{width:60px;height:60px}
+@media(max-width:560px){.masthead .brand-cube-eye{width:64px;height:64px}.topbar .brand-cube-eye{width:48px;height:48px}}
