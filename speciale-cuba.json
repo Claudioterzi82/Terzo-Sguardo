@@ -1,0 +1,277 @@
+[
+ {
+  "path": "scripts/cuba28/AGGIORNAMENTI.md",
+  "bytes": 2671,
+  "sha256": "60c158ae62b1c02e5afb15670f9dd4632d7245ba0ffe376f15bedd66d5ad9e1b"
+ },
+ {
+  "path": "scripts/cuba28/article.css",
+  "bytes": 4185,
+  "sha256": "c44fa7051278f2af0a8291f403140ba076fa44f4a4d6b0c8ed50b72ed554e2de"
+ },
+ {
+  "path": "scripts/cuba28/channels.py",
+  "bytes": 1411,
+  "sha256": "1c4d2a204b25c68966661b9bbb249e2ffc505b79aecb27f15687e686172acde4"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/en.speech",
+  "bytes": 786,
+  "sha256": "0c62506151b5225e3c8b7bbaa153d2136786dbb9b9ab7d88d58d5f3a49d2ce0a"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/en.txt",
+  "bytes": 2021,
+  "sha256": "e2427de99345746b143dd3ecb50f6ba08a7c323518e600a05e95cdc1a573110d"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/es.speech",
+  "bytes": 727,
+  "sha256": "c2f0157c187c5fc53641be1e0239c7223d8ddac7e50ddf0511c216dc6db44fe4"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/es.txt",
+  "bytes": 2261,
+  "sha256": "89257fd8d3293a54deeaf2cd36b2ee332c5d873dec8c9267b96d95bddb7f5e4a"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/fr.speech",
+  "bytes": 753,
+  "sha256": "b2620673cd0062e0f3e44f91493b27b3e3cd03162299fabfce6044234dbc427d"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/fr.txt",
+  "bytes": 2511,
+  "sha256": "eb2cbe8ed94d807cea5fe26693d53101e1917d7f4408ad316e154899eb9efa23"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/it.speech",
+  "bytes": 767,
+  "sha256": "333bc474318baefe41f896cab1c0c1e44be6a21708df807cb8ab3a54db3626a2"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/it.txt",
+  "bytes": 2238,
+  "sha256": "491d2c8439f6f0a97307abfcb201fcdcc37a1cc132ee88717b3f1d4684326716"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/ru.speech",
+  "bytes": 1063,
+  "sha256": "97d24b5e2e899f9c34ea59e612b10bc3fc57b1fe64c4841912bb39eb51d8e3d0"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/ru.txt",
+  "bytes": 3836,
+  "sha256": "2c7fafbf186a08a79b52b8c80a1692c24db7cd9f754ea33f3c860d12d6242aca"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/sources.json",
+  "bytes": 1069,
+  "sha256": "cf5d85899132251d47bbd0907ca9878f7469937d9b51cdc678234eedd839e3af"
+ },
+ {
+  "path": "scripts/cuba28/chapters/mosca-pechino/utc.txt",
+  "bytes": 26,
+  "sha256": "eda2b1159e8bb7c75aae0926b40f4540c1a10a4d4d4a8ffdc88f3bde5450b24b"
+ },
+ {
+  "path": "scripts/cuba28/chapters.css",
+  "bytes": 1757,
+  "sha256": "634fb06ececb609c34ead82fdb2166baf28564c5b760bef7a5d70b255e97c535"
+ },
+ {
+  "path": "scripts/cuba28/chapters.js",
+  "bytes": 1328,
+  "sha256": "3605e1718e7701e4890c1bba0db8534d6c800101e97ed2e757f1e133f73faa49"
+ },
+ {
+  "path": "scripts/cuba28/chapters.py",
+  "bytes": 5196,
+  "sha256": "85aec3b0278d7cfb566af49538fbf0c0ebb09f5d94617136b36239cc4026aa40"
+ },
+ {
+  "path": "scripts/cuba28/check.py",
+  "bytes": 3222,
+  "sha256": "2f3af6a56399fd7976c63ca6c5e70bef2d5c653f32a6791fce92e9b2270d6dd8"
+ },
+ {
+  "path": "scripts/cuba28/desk.js",
+  "bytes": 73096,
+  "sha256": "aad26d82bdba9a6951a89853efada591c06e6cb70b76db781fa951e563d6475f"
+ },
+ {
+  "path": "scripts/cuba28/en.txt",
+  "bytes": 7528,
+  "sha256": "c363bd03718760f6c92aefd2baa76da423e81f664614eedb1a1de33f5e92ba99"
+ },
+ {
+  "path": "scripts/cuba28/episodes.json",
+  "bytes": 13209,
+  "sha256": "85a81a07afb9020ad87732f11ec055ff08c4c750449e125c6db5305dd01cb4de"
+ },
+ {
+  "path": "scripts/cuba28/es.txt",
+  "bytes": 8009,
+  "sha256": "0997f33093da1938e13b4b0f9ff6a516e9c84d328f032550715e6d0e342e1c04"
+ },
+ {
+  "path": "scripts/cuba28/fr.txt",
+  "bytes": 8580,
+  "sha256": "ed0e430ee03661c094712c53b3416278b0afe2afa3f463a7cdc2c11e1437a63b"
+ },
+ {
+  "path": "scripts/cuba28/it.txt",
+  "bytes": 7741,
+  "sha256": "c510a3d0c3bde19a8a0ce725785af3669e9f23858ef4bf0ac5b1401aa0bfc56f"
+ },
+ {
+  "path": "scripts/cuba28/live.py",
+  "bytes": 8260,
+  "sha256": "7bf140969b36a7e5885ed5cb6d55996d3027d860072af82943d5f058a449b79e"
+ },
+ {
+  "path": "scripts/cuba28/publish.py",
+  "bytes": 8444,
+  "sha256": "423f784939b78c43bbf381893227073b8bddc04c706297dc4ba095a33898051c"
+ },
+ {
+  "path": "scripts/cuba28/ru.txt",
+  "bytes": 13422,
+  "sha256": "e0b6ea59b4e1b4343d247e5fe6fd330c589e6e3c2cda0046dc53a83c59e62c10"
+ },
+ {
+  "path": "scripts/cuba28/sources.txt",
+  "bytes": 1889,
+  "sha256": "0ed2b43a39570c7fbf839296f5596719e39bf6ca7704b6b0b43c53ccb127c90e"
+ },
+ {
+  "path": "scripts/cuba28/time.txt",
+  "bytes": 26,
+  "sha256": "114d637a0a9bd0d3fb15c1c6049b9e01e0f60607ef833c8022ad10ba092da477"
+ },
+ {
+  "path": "scripts/cuba28/video.css",
+  "bytes": 4583,
+  "sha256": "2f3107f45700f0fc7bf200d43573adb4bdee05540699cc54d60d0364a8ce72a1"
+ },
+ {
+  "path": "scripts/cuba28/video.js",
+  "bytes": 2153,
+  "sha256": "4ee71888149864c5ffd6d99c80acafd1c290942c1dbd15636d6170fd4cab6cea"
+ },
+ {
+  "path": "scripts/cuba28/video.json",
+  "bytes": 4557,
+  "sha256": "88f4573b510ddb5e3f3b9ecfb87bf6d793d4e9a78dbbbe3ed4814108f2041f65"
+ },
+ {
+  "path": "scripts/cuba28/video.py",
+  "bytes": 7832,
+  "sha256": "e0879ffea603b6b58a9c67fe76481adb05664be4e4a42205863ed150d5c64711"
+ },
+ {
+  "path": "speciale-cuba/Cuba-Edicion-Extraordinaria.gif",
+  "bytes": 1466206,
+  "sha256": "a90f07d17a24e2a2aa04db45f5213b8bca5779955eb9c4f9cb0fcfc458c4c647"
+ },
+ {
+  "path": "speciale-cuba/Cuba-Edizione-Straordinaria.gif",
+  "bytes": 1439136,
+  "sha256": "23167647f61f3c9dbafdf124b27bd2b9112c9608d7dd835a1e2607d752cff712"
+ },
+ {
+  "path": "speciale-cuba/Cuba-Ultima-Hora-Logo.png",
+  "bytes": 66774,
+  "sha256": "ca1bca1fdf101c789f6129b88bcbed9219d1333b21619540deefc76e4bcf673f"
+ },
+ {
+  "path": "speciale-cuba/Cuba-Ultima-Hora-Portada.jpg",
+  "bytes": 107446,
+  "sha256": "f3c0d6b202fc6747d92a1e503b181498d920bb805bb206df4cb8d5dcc0cb058a"
+ },
+ {
+  "path": "speciale-cuba/notiziario/.openai/hosting.json",
+  "bytes": 62,
+  "sha256": "c8bdd3291ad860421d8ba97fa80c38fff2abc35b029fd8b48fce286035627d21"
+ },
+ {
+  "path": "speciale-cuba/notiziario/drizzle/0000_traffic.sql",
+  "bytes": 781,
+  "sha256": "df71030127a9cb9078d992d086fa7c5a7083c89c416345d0f9b65c381f8499f4"
+ },
+ {
+  "path": "speciale-cuba/notiziario/drizzle/0001_branches.sql",
+  "bytes": 651,
+  "sha256": "71b0b2d676a1199055c6ce1f8244bc2b14c3b82952f465ae5cec4d834dadc686"
+ },
+ {
+  "path": "speciale-cuba/notiziario/package.json",
+  "bytes": 191,
+  "sha256": "5314513e9a77e1bf5602ae4db24ef674bbaf6e6dbc9a006eccd852b33b66f5a5"
+ },
+ {
+  "path": "speciale-cuba/notiziario/scripts/build.sh",
+  "bytes": 366,
+  "sha256": "76bddebeb2accb38b37de0673778d7bf3119bc7da7ed5ae4c1d4c9884969848f"
+ },
+ {
+  "path": "speciale-cuba/notiziario/scripts/validate-artifact.mjs",
+  "bytes": 953,
+  "sha256": "39d9df53ac2461962466d5965c5f4d06f08024ceca40605952d8b753b88d41fd"
+ },
+ {
+  "path": "speciale-cuba/notiziario/worker/index.js",
+  "bytes": 1472419,
+  "sha256": "57b5113fabb36eb37214741a23717568b958081520b4a4c6e635ae5348c143d5"
+ },
+ {
+  "path": "speciale-cuba/Papi-Terzo-Sguardo.gif",
+  "bytes": 3362931,
+  "sha256": "5c59d627f6be04da97f8e7a93d47b03843c0dee682a2450e8ada57c6cc46f367"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/en.mp3",
+  "bytes": 105740,
+  "sha256": "535f9e5c66d21b102ac321d47bd67fd1a7e64f56f48065693807b8a360d623e6"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/es.mp3",
+  "bytes": 141452,
+  "sha256": "13ee14d43d372f1c021a2dfcab5cdfc8ca755b5f0c75d029fce5284fa96a8f44"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/fr.mp3",
+  "bytes": 141452,
+  "sha256": "5bbb970527bf96e2e95d3ffbddb643c79fe97a8c9bc93b73fa6bbcbf4f695f59"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/it.mp3",
+  "bytes": 126188,
+  "sha256": "cb1171896b80283043ee57d200299c31d3deb5d265ddfb8fcaa5448b016f6153"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/prima-edizione.json",
+  "bytes": 2090,
+  "sha256": "dfd131e5425b60be7f35081e73f55d45dc5828144fcd5bf1b059bb9e36c440c6"
+ },
+ {
+  "path": "speciale-cuba/raffaello/2026-12-28/ru.mp3",
+  "bytes": 140012,
+  "sha256": "9b862ff87479815cb432b843c161407afb450a8c7de44f211c015cc36aeee664"
+ },
+ {
+  "path": "speciale-cuba/raffaello/raffaello-fermo.webp",
+  "bytes": 6370,
+  "sha256": "2dd5410dc0a1959d76167581ba381d2a9fab07837ff03724a9fb2220a567776f"
+ },
+ {
+  "path": "speciale-cuba/raffaello/raffaello-vivo.webp",
+  "bytes": 25602,
+  "sha256": "1c8fe216b1a5eacae024210f24cd90b3d3d9b6aa8a93f67c229dc39a35fbd2cc"
+ },
+ {
+  "path": "speciale-cuba/README.md",
+  "bytes": 1212,
+  "sha256": "297937c645983353b718e0275ed2856273cc316155fe32cb30b0cca4e0aa4d79"
+ }
+]
